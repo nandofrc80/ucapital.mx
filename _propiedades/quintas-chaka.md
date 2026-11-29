@@ -1,0 +1,113 @@
+---
+nombre: "Quintas Chaká"
+publicado: true
+destacado: false
+datos_de_ejemplo: false
+orden: 89
+tipo: "Casa"
+estatus: "Entrega inmediata"
+zona: "Conkal"
+ciudad: "Mérida, Yucatán"
+mapa: "https://maps.app.goo.gl/uN2CiDsKJJoVnzdE9"
+precio: 0
+precio_desde: true
+entrega: "Inmediata a abril 2027"
+resumen: "Casas de una planta con 2 recámaras o de dos plantas con 3 recámaras en Conkal, en terrenos desde 192 m², con techos a 3 m de altura y cocina con carpintería. Hay casas listas para entregar y otras con entrega hasta abril de 2027."
+precios_actualizados: "29 de noviembre de 2026"
+apartado: "Se aparta con el 10% del precio de la casa."
+financiamiento: "Crédito bancario, Infonavit Total, Cofinavit o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
+portada: /fotos/quintas-chaka/flex-fachada-1.jpg
+fotos:
+  - /fotos/quintas-chaka/flex-fachada-1.jpg
+  - /fotos/quintas-chaka/acceso.jpg
+  - /fotos/quintas-chaka/aerea.jpg
+  - /fotos/quintas-chaka/plus-fachada-1.jpg
+  - /fotos/quintas-chaka/sala-comedor-cocina.jpg
+  - /fotos/quintas-chaka/flex-patio.jpg
+  - /fotos/quintas-chaka/flex-fachada-2.jpg
+  - /fotos/quintas-chaka/plus-fachada-3.jpg
+  - /fotos/quintas-chaka/planta-flex.jpg
+amenidades:
+  - Acceso con jardinería
+  - Calles pavimentadas con camellones arbolados
+modelos:
+  - nombre: "Flex"
+    niveles: "1 planta"
+    plantas: 1
+    recamara_pb: "si"
+    alberca: "no"
+    cochera_techada: "no"
+    recamaras: 2
+    banos: 2
+    construccion: 86.95
+    terreno: 192
+    terreno_max: 339.22
+    estacionamientos: 2
+    precio: 2260000
+    precio_max: 2850000
+    entrega: "Inmediata a abril 2027"
+    disponibles: 14
+    descripcion: "Casa de una planta: cochera para 2 autos, sala-comedor, cocina con alacena y barra de granito con carpintería de caobilla, recámara al frente con clóset y acceso al baño completo de visitas, segunda recámara con clóset y baño completo, separada por un cubo de luz con jardín, y área de lavado al exterior. Techos a 3 m de altura, pisos cerámicos Interceramic de 50 × 50, cancelería negra con cristal de 6 mm, preparaciones para aire acondicionado en recámaras y sala, cisterna, tinaco con bomba, biodigestor y barda perimetral de 2 m."
+    adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,260,000; lotes más amplios, de 232 a 339 m², de $2,400,000 a $2,850,000."
+    fotos:
+      - "/fotos/quintas-chaka/flex-fachada-1.jpg"
+      - "/fotos/quintas-chaka/flex-fachada-2.jpg"
+      - "/fotos/quintas-chaka/flex-fachada-3.jpg"
+      - "/fotos/quintas-chaka/sala-comedor-cocina.jpg"
+      - "/fotos/quintas-chaka/flex-patio.jpg"
+      - "/fotos/quintas-chaka/planta-flex.jpg"
+  - nombre: "Plus"
+    niveles: "2 plantas"
+    plantas: 2
+    recamara_pb: "si"
+    alberca: "no"
+    cochera_techada: "no"
+    recamaras: 3
+    banos: 3
+    construccion: 122.56
+    terreno: 192
+    terreno_max: 287.17
+    estacionamientos: 2
+    precio: 2700000
+    precio_max: 3193000
+    entrega: "Inmediata a marzo 2027"
+    disponibles: 6
+    descripcion: "Casa de dos plantas. Planta baja: cochera para 2 autos, sala-comedor, cocina con barra, dos recámaras y dos baños completos. Planta alta: tercera recámara con baño completo. Techos a 3 m de altura y cocina con carpintería."
+    adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,700,000; lotes de 245 a 287 m², de $2,980,000 a $3,193,000."
+    fotos:
+      - "/fotos/quintas-chaka/plus-fachada-1.jpg"
+      - "/fotos/quintas-chaka/plus-fachada-2.jpg"
+      - "/fotos/quintas-chaka/plus-fachada-3.jpg"
+      - "/fotos/quintas-chaka/plus-patio.jpg"
+      - "/fotos/quintas-chaka/planta-plus-baja.jpg"
+      - "/fotos/quintas-chaka/planta-plus-alta.jpg"
+# ---- Traducción al inglés (páginas /en/) ----
+"en":
+  "entrega": "Move-in ready to April 2027"
+  "apartado": "Reserve with 10% of the home's price."
+  "financiamiento": "Bank mortgage, Infonavit Total, Cofinavit or your own funds. We'll walk you through the options and requirements at no cost."
+  "resumen": "Single-story 2-bedroom homes or two-story 3-bedroom homes in Conkal, on lots from 192 m², with 3 m ceilings and fitted kitchen cabinetry. Some homes are move-in ready and others deliver through April 2027."
+  "amenidades":
+  - "Landscaped entrance"
+  - "Paved streets with tree-lined medians"
+  "modelos":
+  - "niveles": "1 floor"
+    "entrega": "Move-in ready to April 2027"
+    "descripcion": "Single-story home: parking for 2 cars, living and dining room, kitchen with pantry and granite bar with caobilla wood cabinetry, front bedroom with closet and access to the full guest bathroom, second bedroom with closet and full bathroom, separated by a garden light well, and outdoor laundry area. 3 m ceilings, 50 × 50 Interceramic floor tiles, black window frames with 6 mm glass, A/C prep in bedrooms and living room, cistern, water tank with pump, septic biodigester and 2 m perimeter wall."
+    "adicionales": "Price depends on the lot: 192 m² lots (8 × 24 m) from $2,260,000 MXN; larger lots of 232 to 339 m² from $2,400,000 to $2,850,000."
+  - "niveles": "2 floors"
+    "entrega": "Move-in ready to March 2027"
+    "descripcion": "Two-story home. Ground floor: parking for 2 cars, living and dining room, kitchen with bar, two bedrooms and two full bathrooms. Upstairs: third bedroom with full bathroom. 3 m ceilings and fitted kitchen cabinetry."
+    "adicionales": "Price depends on the lot: 192 m² lots (8 × 24 m) from $2,700,000 MXN; lots of 245 to 287 m² from $2,980,000 to $3,193,000."
+  "descripcion": |-
+    Quintas Chaká is a development of single- and two-story homes in Conkal, northeast of Mérida, with access toward the north of the city and close to shopping centers, supermarkets, hospitals and universities. Its first phase has 38 lots, most of them 8 × 24 m (192 m²).
+
+    There are two models: Flex, single-story with 2 bedrooms and 2 full bathrooms (87 m² of construction), and Plus, two-story with 3 bedrooms and 3 full bathrooms (123 m²). Both have 3 m ceilings, parking for 2 cars, a back garden and kitchen cabinetry.
+
+    Good to know: prices do not include closing costs or appraisal. Schedule a visit and we'll help you choose the model and lot that best fit you.
+---
+Quintas Chaká es un desarrollo de casas de una y dos plantas en Conkal, al nororiente de Mérida, con salida hacia el norte de la ciudad y cerca de plazas comerciales, supermercados, hospitales y universidades. Su primera etapa tiene 38 lotes, la mayoría de 8 × 24 m (192 m²).
+
+Hay dos modelos: Flex, de una planta con 2 recámaras y 2 baños completos (87 m² de construcción), y Plus, de dos plantas con 3 recámaras y 3 baños completos (123 m²). Los dos tienen techos a 3 m de altura, cochera para 2 autos, jardín trasero y cocina con carpintería.
+
+Toma en cuenta: los precios no incluyen gastos de escrituración ni avalúo. Agenda una visita y te ayudamos a elegir el modelo y el lote que mejor te convienen.
