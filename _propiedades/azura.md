@@ -12,9 +12,9 @@ mapa: "https://maps.app.goo.gl/1UMKeduhmMXkHQrr9"
 precio: 0
 precio_desde: true
 entrega: "Diciembre 2026, abril y julio 2027"
-resumen: "Privada de 107 casas en Conkal Norte con parque central, a 15 minutos de la costa. Casas de una planta con 2 recámaras, o de dos plantas con 3 recámaras, en terrenos desde 204 m²."
+resumen: "Fraccionamiento cerrado de 107 casas en Conkal Norte, sin caseta de vigilancia, con parque central, a 15 minutos de la costa. Casas de una planta con 2 recámaras, o de dos plantas con 3 recámaras, en terrenos desde 204 m²."
 precios_actualizados: "25 de noviembre de 2026"
-financiamiento: "Crédito bancario, Fovissste o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
+financiamiento: "Crédito bancario, Infonavit, Fovissste, Banjercito, Pemex, ISSFAM o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/azura/fachada-1.jpg
 fotos:
   - /fotos/azura/fachada-1.jpg
@@ -95,8 +95,8 @@ modelos:
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
   "entrega": "December 2026, April and July 2027"
-  "financiamiento": "Bank mortgage, Fovissste or your own funds. We'll walk you through the options and requirements at no cost."
-  "resumen": "A gated community of 107 homes in north Conkal with a central park, 15 minutes from the coast. Single-story 2-bedroom homes or two-story 3-bedroom homes on lots from 204 m²."
+  "financiamiento": "Bank mortgage, Infonavit, Fovissste, Banjercito, Pemex, ISSFAM or your own funds. We'll walk you through the options and requirements at no cost."
+  "resumen": "A walled subdivision of 107 homes in north Conkal, with no guardhouse, and a central park, 15 minutes from the coast. Single-story 2-bedroom homes or two-story 3-bedroom homes on lots from 204 m²."
   "amenidades":
   - "Central park"
   - "Internal streets"
@@ -112,14 +112,14 @@ modelos:
     "descripcion": "The same single-story home with a second floor: upstairs adds a bedroom with full bathroom and a family room (56 m² more). Ground floor with parking for 2 cars, living room, dining room, fitted kitchen, primary bedroom with full bathroom, second bedroom and shared full bathroom. Available on any of the open lots."
     "adicionales": "Price depends on the lot: 204 m² lots from $3,200,000 MXN; 220 m² from $3,210,600; 240 m² from $3,280,600; corner and larger lots from $3,430,610 to $3,805,000. Same upgrades as the single-story home."
   "descripcion": |-
-    Azura Residencial is a gated community of 107 homes and 2 commercial lots in north Conkal, on the Conkal–Chablekal road, about 15 minutes from the Yucatán coast and 10 minutes from Faro del Mayab hospital and La Isla mall, close to universities, supermarkets and restaurants.
+    Azura Residencial is a walled subdivision (no guardhouse or security staff) of 107 homes and 2 commercial lots in north Conkal, on the Conkal–Chablekal road, about 15 minutes from the Yucatán coast and 10 minutes from Faro del Mayab hospital and La Isla mall, close to universities, supermarkets and restaurants.
 
-    The community is laid out around a central park. Homes are single-story with 2 bedrooms and 2 full bathrooms (90 m² of construction), with the option of adding a second floor with a third bedroom, full bathroom and family room.
+    The subdivision is laid out around a central park. Homes are single-story with 2 bedrooms and 2 full bathrooms (90 m² of construction), with the option of adding a second floor with a third bedroom, full bathroom and family room.
 
     78 lots remain available, from 204 m², in three delivery stages: December 2026, April 2027 and July 2027. A pool and covered carport can be added.
 ---
-Azura Residencial es una privada de 107 casas y 2 lotes comerciales en Conkal Norte, sobre la carretera Conkal–Chablekal, a unos 15 minutos de la costa yucateca y a 10 minutos del hospital Faro del Mayab y de La Isla, cerca de universidades, supermercados y restaurantes.
+Azura Residencial es un fraccionamiento cerrado, sin caseta ni personal de vigilancia, de 107 casas y 2 lotes comerciales en Conkal Norte, sobre la carretera Conkal–Chablekal, a unos 15 minutos de la costa yucateca y a 10 minutos del hospital Faro del Mayab y de La Isla, cerca de universidades, supermercados y restaurantes.
 
-La privada se organiza alrededor de un parque central. Las casas son de una planta con 2 recámaras y 2 baños completos (90 m² de construcción), con la opción de agregar un segundo nivel con tercera recámara, baño completo y family room.
+El fraccionamiento se organiza alrededor de un parque central. Las casas son de una planta con 2 recámaras y 2 baños completos (90 m² de construcción), con la opción de agregar un segundo nivel con tercera recámara, baño completo y family room.
 
 Quedan 78 lotes disponibles, desde 204 m², en tres etapas de entrega: diciembre 2026, abril 2027 y julio 2027. Se pueden agregar piscina y cochera techada.
