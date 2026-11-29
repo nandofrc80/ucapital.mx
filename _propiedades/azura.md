@@ -14,7 +14,7 @@ precio_desde: true
 entrega: "Diciembre 2026, abril y julio 2027"
 resumen: "Privada de 107 casas en Conkal Norte con parque central, a 15 minutos de la costa. Casas de una planta con 2 recámaras, o de dos plantas con 3 recámaras, en terrenos desde 204 m²."
 precios_actualizados: "25 de noviembre de 2026"
-financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
+financiamiento: "Crédito bancario, Fovissste o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/azura/fachada-1.jpg
 fotos:
   - /fotos/azura/fachada-1.jpg
@@ -95,7 +95,7 @@ modelos:
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
   "entrega": "December 2026, April and July 2027"
-  "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
+  "financiamiento": "Bank mortgage, Fovissste or your own funds. We'll walk you through the options and requirements at no cost."
   "resumen": "A gated community of 107 homes in north Conkal with a central park, 15 minutes from the coast. Single-story 2-bedroom homes or two-story 3-bedroom homes on lots from 204 m²."
   "amenidades":
   - "Central park"
