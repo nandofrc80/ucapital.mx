@@ -12,9 +12,10 @@ mapa: "https://maps.app.goo.gl/A8pwKECxj4tzSF7m9"
 precio: 0
 precio_desde: true
 entrega: "Inmediata"
-resumen: "Fraccionamiento cerrado en Cholul con parque central, gimnasio al aire libre, pista de jogging, juegos infantiles y cancha de usos múltiples. Casas de entrega inmediata de una y dos plantas, con 2 o 3 recámaras y clóset vestidor."
+resumen: "Fraccionamiento cerrado en Cholul, sin cuota de mantenimiento, con parque central, gimnasio al aire libre, pista de jogging, juegos infantiles y cancha de usos múltiples. Casas de entrega inmediata de una y dos plantas, con 2 o 3 recámaras y clóset vestidor."
 precios_actualizados: "29 de noviembre de 2026"
 apartado: "Aparta con $10,000 MXN."
+financiamiento: "Recursos propios, crédito bancario o Infonavit Total. Te asesoramos sin costo con las opciones y requisitos."
 enganche: "Como las casas son de entrega inmediata, se puede evaluar ir directo a escritura sin firmar promesa de compraventa."
 portada: /fotos/bosques-de-cholul/davalia-fachada.jpg
 fotos:
@@ -134,8 +135,9 @@ modelos:
 "en":
   "entrega": "Immediate"
   "apartado": "Reserve with $10,000 MXN."
+  "financiamiento": "Your own funds, bank mortgage or Infonavit Total. We'll walk you through the options and requirements at no cost."
   "enganche": "Since the homes are move-in ready, going straight to the deed without signing a purchase agreement can be considered."
-  "resumen": "A walled subdivision in Cholul with a central park, outdoor gym, jogging track, playground and multi-purpose court. Move-in ready single- and two-story homes with 2 or 3 bedrooms and a walk-in closet."
+  "resumen": "A walled subdivision in Cholul with no maintenance fee, a central park, outdoor gym, jogging track, playground and multi-purpose court. Move-in ready single- and two-story homes with 2 or 3 bedrooms and a walk-in closet."
   "amenidades":
   - "Single entrance"
   - "Central park"
@@ -158,12 +160,12 @@ modelos:
   "descripcion": |-
     Bosques de Cholul is a walled subdivision in Cholul, northeast of Mérida, off the Mérida–Motul road, close to shopping centers, schools, hospitals and about 25 minutes from the beach. It has a single entrance and exit but is not a gated community: there is no gate arm or security staff.
 
-    At its heart is a central park with an outdoor gym, jogging track, playground and multi-purpose court. Services are handed over to the municipality and there is fiber-optic internet.
+    At its heart is a central park with an outdoor gym, jogging track, playground and multi-purpose court. Services are handed over to the municipality, there is no maintenance fee and there is fiber-optic internet.
 
     All three models are move-in ready: Amelia Plus (single-story, 2 bedrooms), Bianca Plus (two-story, 2 bedrooms) and Davalia Plus (two-story, 3 bedrooms, one on the ground floor). Schedule a visit and we'll help you choose the one that fits you best.
 ---
 Bosques de Cholul es un fraccionamiento cerrado en Cholul, al nororiente de Mérida, junto a la carretera Mérida–Motul, cerca de plazas comerciales, escuelas y hospitales, y a unos 25 minutos de la playa. Tiene un solo acceso y salida, pero no es privada: no hay pluma ni vigilancia.
 
-Su corazón es un parque central con gimnasio al aire libre, pista de jogging, juegos infantiles y cancha de usos múltiples. Los servicios están municipalizados y cuenta con internet de fibra óptica.
+Su corazón es un parque central con gimnasio al aire libre, pista de jogging, juegos infantiles y cancha de usos múltiples. Los servicios están municipalizados, no se paga cuota de mantenimiento y cuenta con internet de fibra óptica.
 
 Los tres modelos son de entrega inmediata: Amelia Plus (una planta, 2 recámaras), Bianca Plus (dos plantas, 2 recámaras) y Davalia Plus (dos plantas, 3 recámaras, una en planta baja). Agenda una visita y te ayudamos a elegir el que mejor te conviene.
