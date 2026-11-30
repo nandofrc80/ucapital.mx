@@ -13,7 +13,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a noviembre 2027"
 resumen: "Casas de 2 y 3 recámaras a unos metros del periférico en Caucel, alrededor de un gran parque central con canchas de pádel, skate park, yoga park, pet park y juegos infantiles. Casas listas para entregar en Privada Zamná y en preventa en Privada Balám."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "30 de noviembre de 2026"
 promociones:
   - texto: "Buen Mes en Privada Zamná: te regalamos los clósets de las recámaras y la carpintería inferior de la cocina en los modelos participantes. En los modelos A y A2, además, te construimos la cochera sin costo."
     en: "Buen Mes promo at Privada Zamná: bedroom closets and lower kitchen cabinets free on participating models. On models A and A2, the carport is also built at no cost."

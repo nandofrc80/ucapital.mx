@@ -20,7 +20,7 @@ promociones:
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor de la casa."
 financiamiento: "Crédito bancario, recursos propios, Infonavit Total o Cofinavit. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "30 de noviembre de 2026"
 portada: /fotos/gran-bosco/acceso.jpg
 fotos:
   - /fotos/gran-bosco/acceso.jpg
@@ -86,9 +86,9 @@ modelos:
     terreno: 225
     terreno_desde: true
     estacionamientos: 2
-    precio: 2655000
+    precio: 2710000
     entrega: "Inmediata"
-    disponibles: 2
+    disponibles: 1
     descripcion: "Planta baja: cochera semitechada para 2 autos, sala, comedor, medio baño de visitas, cocina, terraza descubierta, área de lavado techada y alberca. Planta alta: recámara principal con clóset vestidor y baño completo, y recámara secundaria con área de clóset y baño completo."
     fotos:
       - "/fotos/gran-bosco/a-126-1.jpg"
