@@ -8,6 +8,7 @@ orden: 77
 tipo: "Terreno"
 estatus: "Entrega inmediata"
 zona: "Telchac Puerto"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Costa de Yucatán"
 mapa: "https://www.google.com/maps?q=21.34421730041504,-89.25922393798828"
 precio: 0

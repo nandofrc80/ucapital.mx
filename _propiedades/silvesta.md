@@ -7,6 +7,7 @@ orden: 68
 tipo: "Terreno"
 estatus: "Entrega inmediata"
 zona: "Conkal"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/CLR8zuir7WMQSaSB8"
 precio: 0

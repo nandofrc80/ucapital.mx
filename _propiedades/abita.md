@@ -7,6 +7,7 @@ orden: 20
 tipo: "Departamento"
 estatus: "Preventa"
 zona: "Colonia Maya"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/H5tYw9LZzFadWtVA6"
 precio: 0

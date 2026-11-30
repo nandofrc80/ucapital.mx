@@ -7,6 +7,7 @@ orden: 73
 tipo: "Casa"
 estatus: "Preventa"
 zona: "Dzityá"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/WezsK3rey3gfeQ4z5"
 precio: 0

@@ -7,6 +7,7 @@ orden: 75
 tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Conkal"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://goo.gl/maps/ScQXPqhSFzBqs5Wp9"
 precio: 0

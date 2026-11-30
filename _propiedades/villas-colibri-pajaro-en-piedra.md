@@ -7,6 +7,7 @@ orden: 80
 tipo: "Casa"
 estatus: "Preventa"
 zona: "Paseo Norte"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/omry2PeD61tdVY587"
 precio: 0

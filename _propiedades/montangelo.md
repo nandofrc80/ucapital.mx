@@ -7,6 +7,7 @@ orden: 88
 tipo: "Departamento"
 estatus: "Preventa"
 zona: "Montes de Amé"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/HGeT4FdVzZwahYNFA"
 precio: 0

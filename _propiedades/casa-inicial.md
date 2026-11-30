@@ -7,6 +7,7 @@ orden: 7
 tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Cholul"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapas:
   - nombre: "Priv. Tres Lunas"

@@ -7,6 +7,7 @@ orden: 47
 tipo: "Casa"
 estatus: "Preventa"
 zona: "Chablekal (zona Country Club)"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/vkxPpdcN5ER3U7aR7"
 precio: 0

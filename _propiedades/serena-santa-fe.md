@@ -7,6 +7,7 @@ orden: 69
 tipo: "Terreno"
 estatus: "Preventa"
 zona: "Santa Fe Norte"
+privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.google.com/?q=21.021212,-89.672295"
 precio: 0
