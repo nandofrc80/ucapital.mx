@@ -7,7 +7,7 @@ orden: 50
 tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Norte de Mérida"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/MQqGZu1APet7mzaX8"
 precio: 0

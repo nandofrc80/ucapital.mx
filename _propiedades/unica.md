@@ -7,7 +7,7 @@ orden: 52
 tipo: "Casa"
 estatus: "Preventa"
 zona: "Zona Country"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/Z5B2JfonT5DJfoB7A"
 precio: 0

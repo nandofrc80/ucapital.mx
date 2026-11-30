@@ -7,7 +7,7 @@ orden: 61
 tipo: "Terreno"
 estatus: "Preventa"
 zona: "Cholul"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/zKFLxxM49u6CK4w58"
 precio: 0

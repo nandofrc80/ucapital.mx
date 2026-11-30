@@ -7,7 +7,7 @@ orden: 71
 tipo: "Casa"
 estatus: "Preventa"
 zona: "Rincón Paraíso"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://www.google.com/maps/search/?api=1&query=Alena+Residencial+Rinc%C3%B3n+Para%C3%ADso+M%C3%A9rida+Yucat%C3%A1n"
 precio: 0

@@ -7,7 +7,7 @@ orden: 72
 tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Dzidzilché"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://www.google.com/maps/search/?api=1&query=Dzidzil-H%C3%A1+Privada+Residencial+Dzidzilch%C3%A9+Yucat%C3%A1n"
 precio: 0

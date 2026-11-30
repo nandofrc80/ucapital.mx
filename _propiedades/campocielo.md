@@ -7,7 +7,7 @@ orden: 54
 tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Dzityá"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://share.google/phTTl9Z2bpZGCdVXz"
 precio: 0

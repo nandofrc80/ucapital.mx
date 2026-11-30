@@ -8,7 +8,7 @@ orden: 74
 tipo: "Departamento"
 estatus: "Preventa"
 zona: "San Benito"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Costa de Yucatán"
 mapa: "https://www.google.com/maps/search/?api=1&query=21.323460,-89.423838"
 precio: 0

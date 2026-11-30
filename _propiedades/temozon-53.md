@@ -7,7 +7,7 @@ orden: 40
 tipo: "Departamento"
 estatus: "Entrega inmediata"
 zona: "Temozón Norte"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/87BGLLhHkg117BB46"
 precio: 0

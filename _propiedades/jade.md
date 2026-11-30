@@ -7,7 +7,7 @@ orden: 46
 tipo: "Casa"
 estatus: "Preventa"
 zona: "Chichí Suárez"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "no"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/X988xcZB2tFDNSeQ6"
 precio: 0
