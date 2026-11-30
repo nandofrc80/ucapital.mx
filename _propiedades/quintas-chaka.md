@@ -8,7 +8,7 @@ tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Conkal"
 ciudad: "Mérida, Yucatán"
-mapa: "https://maps.app.goo.gl/uN2CiDsKJJoVnzdE9"
+mapa: "https://maps.app.goo.gl/93v4JUyDTe32nXRJ9"
 precio: 0
 precio_desde: true
 entrega: "Inmediata a abril 2027"
