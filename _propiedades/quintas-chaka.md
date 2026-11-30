@@ -16,17 +16,21 @@ resumen: "Fraccionamiento cerrado en Conkal, sin cuota de mantenimiento, con cas
 precios_actualizados: "29 de noviembre de 2026"
 apartado: "Se aparta con el 10% del precio de la casa."
 financiamiento: "Crédito bancario, Infonavit Total, Cofinavit o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
-portada: /fotos/quintas-chaka/flex-fachada-1.jpg
+portada: /fotos/quintas-chaka/flex-fachada.jpg
 fotos:
-  - /fotos/quintas-chaka/flex-fachada-1.jpg
+  - /fotos/quintas-chaka/flex-fachada.jpg
   - /fotos/quintas-chaka/acceso.jpg
   - /fotos/quintas-chaka/aerea.jpg
-  - /fotos/quintas-chaka/plus-fachada-1.jpg
-  - /fotos/quintas-chaka/sala-comedor-cocina.jpg
-  - /fotos/quintas-chaka/flex-patio.jpg
-  - /fotos/quintas-chaka/flex-fachada-2.jpg
-  - /fotos/quintas-chaka/plus-fachada-3.jpg
-  - /fotos/quintas-chaka/planta-flex.jpg
+  - /fotos/quintas-chaka/plus-fachada.jpg
+  - /fotos/quintas-chaka/flex-comedor-cocina.jpg
+  - /fotos/quintas-chaka/flex-cocina.jpg
+  - /fotos/quintas-chaka/plus-sala-comedor.jpg
+  - /fotos/quintas-chaka/flex-recamara-1.jpg
+  - /fotos/quintas-chaka/plus-recamara-1.jpg
+  - /fotos/quintas-chaka/flex-bano-1.jpg
+  - /fotos/quintas-chaka/calle-1.jpg
+  - /fotos/quintas-chaka/calle-3.jpg
+  - /fotos/quintas-chaka/aerea-2.jpg
 amenidades:
   - Un solo acceso, con jardinería
   - Calles pavimentadas con camellones arbolados
@@ -50,11 +54,21 @@ modelos:
     descripcion: "Casa de una planta: cochera para 2 autos, sala-comedor, cocina con alacena y barra de granito con carpintería de caobilla, recámara al frente con clóset y acceso al baño completo de visitas, segunda recámara con clóset y baño completo, separada por un cubo de luz con jardín, y área de lavado al exterior. Techos a 3 m de altura, pisos cerámicos Interceramic de 50 × 50, cancelería negra con cristal de 6 mm, preparaciones para aire acondicionado en recámaras y sala, cisterna, tinaco con bomba, biodigestor y barda perimetral de 2 m."
     adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,260,000; lotes más amplios, de 232 a 339 m², de $2,400,000 a $2,850,000."
     fotos:
-      - "/fotos/quintas-chaka/flex-fachada-1.jpg"
-      - "/fotos/quintas-chaka/flex-fachada-2.jpg"
-      - "/fotos/quintas-chaka/flex-fachada-3.jpg"
-      - "/fotos/quintas-chaka/sala-comedor-cocina.jpg"
+      - "/fotos/quintas-chaka/flex-fachada.jpg"
+      - "/fotos/quintas-chaka/flex-comedor-cocina.jpg"
+      - "/fotos/quintas-chaka/flex-comedor.jpg"
+      - "/fotos/quintas-chaka/flex-sala.jpg"
+      - "/fotos/quintas-chaka/flex-cocina.jpg"
+      - "/fotos/quintas-chaka/flex-cocina-2.jpg"
+      - "/fotos/quintas-chaka/flex-recamara-1.jpg"
+      - "/fotos/quintas-chaka/flex-recamara-1b.jpg"
+      - "/fotos/quintas-chaka/flex-recamara-1c.jpg"
+      - "/fotos/quintas-chaka/flex-recamara-2.jpg"
+      - "/fotos/quintas-chaka/flex-bano-1.jpg"
+      - "/fotos/quintas-chaka/flex-bano-2.jpg"
+      - "/fotos/quintas-chaka/flex-cubo-luz.jpg"
       - "/fotos/quintas-chaka/flex-patio.jpg"
+      - "/fotos/quintas-chaka/flex-patio-2.jpg"
       - "/fotos/quintas-chaka/planta-flex.jpg"
   - nombre: "Plus"
     niveles: "2 plantas"
@@ -75,9 +89,15 @@ modelos:
     descripcion: "Casa de dos plantas. Planta baja: cochera para 2 autos, sala-comedor, cocina con barra, dos recámaras y dos baños completos. Planta alta: tercera recámara con baño completo. Techos a 3 m de altura y cocina con carpintería."
     adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,700,000; lotes de 245 a 287 m², de $2,980,000 a $3,193,000."
     fotos:
-      - "/fotos/quintas-chaka/plus-fachada-1.jpg"
-      - "/fotos/quintas-chaka/plus-fachada-2.jpg"
-      - "/fotos/quintas-chaka/plus-fachada-3.jpg"
+      - "/fotos/quintas-chaka/plus-fachada.jpg"
+      - "/fotos/quintas-chaka/plus-sala-comedor.jpg"
+      - "/fotos/quintas-chaka/plus-cocina.jpg"
+      - "/fotos/quintas-chaka/plus-cocina-2.jpg"
+      - "/fotos/quintas-chaka/plus-recamara-1.jpg"
+      - "/fotos/quintas-chaka/plus-recamara-1b.jpg"
+      - "/fotos/quintas-chaka/plus-recamara-2.jpg"
+      - "/fotos/quintas-chaka/plus-bano-1.jpg"
+      - "/fotos/quintas-chaka/plus-bano-2.jpg"
       - "/fotos/quintas-chaka/plus-patio.jpg"
       - "/fotos/quintas-chaka/planta-plus-baja.jpg"
       - "/fotos/quintas-chaka/planta-plus-alta.jpg"
