@@ -8,6 +8,7 @@ tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Cholul"
 ciudad: "Mérida, Yucatán"
+mapa: "https://maps.app.goo.gl/A8pwKECxj4tzSF7m9"
 precio: 0
 precio_desde: true
 entrega: "Inmediata"
