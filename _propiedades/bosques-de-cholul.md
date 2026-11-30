@@ -39,7 +39,6 @@ amenidades:
   - Juegos infantiles
   - Cancha de usos múltiples
   - Áreas verdes
-  - Internet de fibra óptica
 modelos:
   - nombre: "Amelia Plus"
     niveles: "1 planta"
@@ -146,7 +145,6 @@ modelos:
   - "Playground"
   - "Multi-purpose court"
   - "Green areas"
-  - "Fiber-optic internet"
   "modelos":
   - "niveles": "1 floor"
     "entrega": "Immediate"
@@ -160,12 +158,12 @@ modelos:
   "descripcion": |-
     Bosques de Cholul is a walled subdivision in Cholul, northeast of Mérida, off the Mérida–Motul road, close to shopping centers, schools, hospitals and about 25 minutes from the beach. It has a single entrance and exit but is not a gated community: there is no gate arm or security staff.
 
-    At its heart is a central park with an outdoor gym, jogging track, playground and multi-purpose court. Services are handed over to the municipality, there is no maintenance fee and there is fiber-optic internet.
+    At its heart is a central park with an outdoor gym, jogging track, playground and multi-purpose court. Services are handed over to the municipality and there is no maintenance fee.
 
     All three models are move-in ready: Amelia Plus (single-story, 2 bedrooms), Bianca Plus (two-story, 2 bedrooms) and Davalia Plus (two-story, 3 bedrooms, one on the ground floor). Schedule a visit and we'll help you choose the one that fits you best.
 ---
 Bosques de Cholul es un fraccionamiento cerrado en Cholul, al nororiente de Mérida, junto a la carretera Mérida–Motul, cerca de plazas comerciales, escuelas y hospitales, y a unos 25 minutos de la playa. Tiene un solo acceso y salida, pero no es privada: no hay pluma ni vigilancia.
 
-Su corazón es un parque central con gimnasio al aire libre, pista de jogging, juegos infantiles y cancha de usos múltiples. Los servicios están municipalizados, no se paga cuota de mantenimiento y cuenta con internet de fibra óptica.
+Su corazón es un parque central con gimnasio al aire libre, pista de jogging, juegos infantiles y cancha de usos múltiples. Los servicios están municipalizados y no se paga cuota de mantenimiento.
 
 Los tres modelos son de entrega inmediata: Amelia Plus (una planta, 2 recámaras), Bianca Plus (dos plantas, 2 recámaras) y Davalia Plus (dos plantas, 3 recámaras, una en planta baja). Agenda una visita y te ayudamos a elegir el que mejor te conviene.
