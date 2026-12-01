@@ -471,7 +471,8 @@
 (function () {
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-compartir]"); if (!b) return;
-    var url = location.origin + location.pathname + "#" + b.getAttribute("data-compartir");
+    var ancla = b.getAttribute("data-compartir");
+    var url = location.origin + location.pathname + (ancla ? "#" + ancla : "");
     var titulo = b.getAttribute("data-titulo");
     if (navigator.share) { navigator.share({ title: titulo, text: titulo, url: url }).catch(function () {}); return; }
     function listo() {

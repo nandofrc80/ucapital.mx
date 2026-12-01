@@ -875,4 +875,6 @@ p { margin: 0 0 1em; }
 .modelo__disp .modelo__share svg { width: 15px; height: 15px; color: currentColor; }
 [data-theme="dark"] .modelo__share { color: var(--gold); }
 [data-theme="dark"] .modelo__share:hover, [data-theme="dark"] .modelo__share.is-ok { color: #0F1A2E; }
+.ficha__share { margin-top: 14px; font-size: .88rem; padding: 7px 16px; }
+.ficha__share svg { width: 16px; height: 16px; color: currentColor; }
 .modelo.is-compartido { box-shadow: 0 0 0 2px var(--gold), var(--shadow); }
