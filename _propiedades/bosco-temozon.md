@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2027 (Etapa 1) y diciembre 2028 (Etapa 2)"
 resumen: "Departamentos de 1 y 2 recámaras en Temozón Norte, en un conjunto de edificios rodeados de un bosque central, con alberca, cancha de pádel, gimnasio, sala de cine, coworking, ludoteca, elevador y recepción. Planta baja con terraza."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "1 de diciembre de 2026"
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/bosco-temozon/01-fachada.jpg
 fotos:

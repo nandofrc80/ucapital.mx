@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Marzo 2027"
 resumen: "Edificio de 53 departamentos y estudios al norte de Mérida, rumbo a Dzibilchaltún, que se entregan equipados: estudios de 1 recámara, departamentos de 2 recámaras (algunos en planta baja con patio y alberca privada) y Duflex con área flex, con rooftop, alberca, coffee bar, coworking, elevador y social garden."
-precios_actualizados: "18 de noviembre de 2026"
+precios_actualizados: "1 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN (si solicitas la devolución, el reembolso tarda hasta 45 días naturales). La promesa de compraventa se firma dentro de los 7 días siguientes al apartado."
 enganche: "20% de enganche y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
