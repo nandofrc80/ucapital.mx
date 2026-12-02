@@ -15,14 +15,6 @@ precio_desde: true
 entrega: "Diciembre 2027 (Etapa 1) y diciembre 2028 (Etapa 2)"
 resumen: "Departamentos de 1 y 2 recámaras en Temozón Norte, en un conjunto de edificios rodeados de un bosque central, con alberca, cancha de pádel, gimnasio, sala de cine, coworking, ludoteca, elevador y recepción. Planta baja con terraza."
 precios_actualizados: "25 de noviembre de 2026"
-promociones:
-  - texto: "Beneficio inversionista (Etapa 1): da tu enganche del 10% en 6 pagos mensuales y recibe un ingreso equivalente al 4% del valor del departamento, o da el 15% en 12 pagos mensuales y recibe el 8%."
-    en: "Investor benefit (Phase 1): pay a 10% down payment in 6 monthly installments and receive income equal to 4% of the apartment's value, or pay 15% in 12 monthly installments and receive 8%."
-    hasta: "2026-11-30"
-  - texto: "Buen Mes: departamento desde $2,316,000 con muebles aéreos de cocina incluidos. Aplica solo para las primeras 4 unidades."
-    en: "Buen Mes promo: apartments from $2,316,000 with upper kitchen cabinets included. Valid only for the first 4 units."
-    hasta: "2026-11-30"
-enganche: "Con la promoción vigente (Etapa 1): 10% de enganche en 6 pagos mensuales o 15% en 12 pagos mensuales."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/bosco-temozon/01-fachada.jpg
 fotos:
@@ -117,7 +109,6 @@ modelos:
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
   "entrega": "December 2027 (Phase 1) and December 2028 (Phase 2)"
-  "enganche": "With the current promotion (Phase 1): 10% down payment in 6 monthly installments or 15% in 12 monthly installments."
   "financiamiento": "Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost."
   "resumen": "One- and two-bedroom apartments in Temozón Norte, in a complex of buildings around a central forest, with pool, padel court, gym, cinema room, coworking, kids' room, elevator and reception. Ground-floor units include a terrace."
   "amenidades":

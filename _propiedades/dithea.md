@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Octubre 2027"
 resumen: "Dos torres con 94 departamentos en Temozón Norte, entregados amueblados, con rooftop con alberca, cancha de pádel, guest room y pet park. De 1 y 2 recámaras, de 47 a 79 m²."
 precios_actualizados: "14 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: precio especial desde $1,987,000 y departamento 100% amueblado y equipado: refrigerador, microondas, calentador y parrilla eléctricos, TV de 50\", cama, cabecera y burós, sofá, mesa de centro, cortinas blackout, clósets y aires acondicionados (sin instalar)."
-    en: "Buen Mes promo: special price from $1,987,000 and the apartment fully furnished and equipped: refrigerator, microwave, electric water heater and cooktop, 50\" TV, bed, headboard and nightstands, sofa, coffee table, blackout curtains, closets and air conditioners (installation not included)."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor del departamento."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

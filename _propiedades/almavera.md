@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Inmediata"
 resumen: "Privada de solo 8 townhouses de 3 recámaras en la zona de Caucel, al norte poniente de Mérida, cada una con rooftop y alberca privada. Listas para entregar, cerca del periférico y a minutos del aeropuerto."
 precios_actualizados: "25 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: este noviembre te incluimos los 3 clósets (walk-in clóset en la recámara principal y clósets en las dos secundarias)."
-    en: "Buen Mes promo: this November all 3 closets are included (walk-in closet in the primary bedroom and closets in both secondary bedrooms)."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y el saldo a la escritura."
 financiamiento: "Infonavit Total, crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

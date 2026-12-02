@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Inmediata"
 resumen: "Edificio privado de solo 18 departamentos en Dzityá, con rooftop, alberca y área grill. Últimos departamentos de 1 y 2 recámaras listos para entregar, sin enganche y amueblados."
 precios_actualizados: "14 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: 0% de enganche apartando con $10,000 y el departamento incluye recámara (cama y burós), aires acondicionados, sala y comedor para 4."
-    en: "Buen Mes promo: 0% down payment with a $10,000 reservation, and the apartment comes with bedroom furniture (bed and nightstands), air conditioners, living room set and a 4-seat dining set."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN y pasas directo a escritura, sin enganche."
 enganche: "0% de enganche este mes; el pago es a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -49,7 +45,7 @@ modelos:
     precio: 1759000
     entrega: "Inmediata"
     disponibles: 1
-    descripcion: "Departamento de 44 m²: sala-comedor, cocina, área de lavado, recámara con clóset semi vestido y baño. Incluye 1 cajón de estacionamiento. Con la promoción de noviembre se entrega con cama matrimonial, 2 burós, 2 aires acondicionados, sala y comedor."
+    descripcion: "Departamento de 44 m²: sala-comedor, cocina, área de lavado, recámara con clóset semi vestido y baño. Incluye 1 cajón de estacionamiento."
     fotos:
       - "/fotos/zelesta/sala.jpg"
       - "/fotos/zelesta/planta-1r.jpg"
@@ -64,7 +60,7 @@ modelos:
     precio: 2375000
     entrega: "Inmediata"
     disponibles: 1
-    descripcion: "Departamento de 66 m²: sala-comedor, cocina, área de lavado y 2 recámaras con clósets semi vestidos y 2 baños completos. Incluye 1 cajón de estacionamiento. Con la promoción de noviembre se entrega con 2 camas matrimoniales, 4 burós, 3 aires acondicionados, sala y comedor."
+    descripcion: "Departamento de 66 m²: sala-comedor, cocina, área de lavado y 2 recámaras con clósets semi vestidos y 2 baños completos. Incluye 1 cajón de estacionamiento."
     fotos:
       - "/fotos/zelesta/sala.jpg"
       - "/fotos/zelesta/planta-2r.jpg"
@@ -86,10 +82,10 @@ modelos:
   "modelos":
   - "niveles": "1 bedroom"
     "entrega": "Immediate"
-    "descripcion": "44 m² apartment: living-dining room, kitchen, laundry area, bedroom with closet and bathroom. Includes 1 parking space. With the November promo it comes with a queen bed, 2 nightstands, 2 air conditioners, living room set and dining set."
+    "descripcion": "44 m² apartment: living-dining room, kitchen, laundry area, bedroom with closet and bathroom. Includes 1 parking space."
   - "niveles": "2 bedrooms"
     "entrega": "Immediate"
-    "descripcion": "66 m² apartment: living-dining room, kitchen, laundry area and 2 bedrooms with closets and 2 full bathrooms. Includes 1 parking space. With the November promo it comes with 2 queen beds, 4 nightstands, 3 air conditioners, living room set and dining set."
+    "descripcion": "66 m² apartment: living-dining room, kitchen, laundry area and 2 bedrooms with closets and 2 full bathrooms. Includes 1 parking space."
   "descripcion": |-
     Zelesta is a private building of just 18 apartments in Dzityá, north-west Mérida, 40 meters from the area's main avenue and connected to the whole city through the Periférico, with restaurants, shopping and entertainment minutes away.
 

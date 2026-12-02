@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Enero 2028"
 resumen: "Conjunto de 45 departamentos en Temozón Norte con terraza y alberca, bar climatizado, pet park, gimnasio y cowork. Departamentos de 2 recámaras con balcón o con jardín en planta baja."
 precios_actualizados: "25 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: da el 20% de enganche y recibe gratis un aire acondicionado de 12,000 BTU por recámara (no incluye instalación)."
-    en: "Buen Mes promo: put down 20% and get one 12,000 BTU air conditioner per bedroom at no cost (installation not included)."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa, 5% en 12 mensualidades y 5% en el mes 13; el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

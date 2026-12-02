@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Diciembre 2026 a marzo 2027 (estimada)"
 resumen: "Edificio boutique de 26 departamentos en Temozón Norte, rodeado de vegetación: departamentos de 1 y 2 recámaras con piso de mármol travertino, cocina equipada y estacionamiento techado, con azotea social, caseta de vigilancia y portón eléctrico."
 precios_actualizados: "25 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: $30,000 de descuento en tu departamento. Departamentos equipados desde $1,820,000."
-    en: "Buen Mes promo: $30,000 off your apartment. Equipped apartments from $1,820,000."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (válido por 10 días naturales; si solicitas la devolución, el reembolso tarda hasta 60 días naturales)."
 enganche: "10% de enganche y el 90% restante contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

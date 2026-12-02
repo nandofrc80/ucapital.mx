@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Diciembre 2031"
 resumen: "Privada de 262 lotes residenciales en Conkal, todos con orientación norte-sur, con casa club, alberca con canal de nado, parque acuático infantil, canchas de pádel, gimnasio y sport bar. Lotes de 205 a 338 m² con financiamiento hasta 48 meses sin intereses."
 precios_actualizados: "23 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: lotes de 212.96 m² a 60 meses, con 10% de enganche y mensualidades de $5,500; el saldo, contra entrega."
-    en: "Buen Mes promo: 212.96 m² lots over 60 months, with 10% down and monthly payments of $5,500; the balance on delivery."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "Planes a 12, 24, 36 o 48 meses sin intereses: 12% de enganche, mensualidades fijas y un saldo de alrededor del 40% contra entrega. A mayor plazo, mayor precio por m² (de $3,040 a $3,410). De contado: 80% a la firma y 20% contra entrega."
 financiamiento: "Recursos propios. Te asesoramos sin costo con el plan de pagos que más te convenga."
@@ -60,7 +56,7 @@ modelos:
     precio_max: 646565
     entrega: "Diciembre 2031"
     disponibles: 31
-    descripcion: "Lotes de 204.52 a 234.39 m², la mayoría de 212.96 m² (aplican a la promoción Buen Mes a 60 meses). Precio de contado a $2,758.50 por m²; a 12 meses sin intereses ($3,040 por m²), desde $621,741."
+    descripcion: "Lotes de 204.52 a 234.39 m², la mayoría de 212.96 m². Precio de contado a $2,758.50 por m²; a 12 meses sin intereses ($3,040 por m²), desde $621,741."
     fotos:
       - "/fotos/marzela/acceso.jpg"
       - "/fotos/marzela/jardin.jpg"
@@ -99,7 +95,7 @@ modelos:
   "modelos":
   - "niveles": "204 to 234 m²"
     "entrega": "December 2031"
-    "descripcion": "Lots from 204.52 to 234.39 m², most of them 212.96 m² (eligible for the 60-month Buen Mes promo). Cash price $2,758.50 per m²; over 12 interest-free months ($3,040 per m²), from $621,741."
+    "descripcion": "Lots from 204.52 to 234.39 m², most of them 212.96 m². Cash price $2,758.50 per m²; over 12 interest-free months ($3,040 per m²), from $621,741."
   - "niveles": "257 to 338 m²"
     "entrega": "December 2031"
     "descripcion": "Lots from 257.84 to 338.10 m², most of them 266.20 m². Cash price $2,758.50 per m²; over 12 interest-free months ($3,040 per m²), from $783,834."

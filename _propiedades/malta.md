@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Inmediata"
 resumen: "Conjunto de 41 departamentos en Temozón Norte con alberca y terraza grill. Últimos lofts de 1 recámara y un departamento de 2 recámaras, listos para estrenar."
 precios_actualizados: "14 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: estrena este noviembre desde $1,990,000 con tu departamento 100% amueblado y equipado: refrigerador, microondas, parrilla y calentador eléctricos, TV de 50\", cama, cabecera, burós, sofá, mesa de centro y aires acondicionados (sin instalar)."
-    en: "Buen Mes promo: move in this November from $1,990,000 with your apartment fully furnished and equipped: refrigerator, microwave, electric cooktop and water heater, 50\" TV, bed, headboard, nightstands, sofa, coffee table and air conditioners (installation not included)."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y el saldo a la entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

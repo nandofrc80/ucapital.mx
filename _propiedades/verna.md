@@ -19,6 +19,7 @@ promociones:
   - texto: "Bono de $75,000 MXN, más 3 aires acondicionados inverter incluidos. Tú eliges cómo usar el bono: carpintería, cancelería, paneles solares, equipamiento y adicionales, gastos de escrituración o descuento directo sobre el precio de la casa, según las condiciones del desarrollo. Los aires se colocan en los espacios que determine el desarrollador y no incluyen instalación. Limitado a 2 casas, sujeto a disponibilidad."
     en: "$75,000 MXN bonus, plus 3 inverter air conditioners included. You choose how to use the bonus: carpentry, window frames, solar panels, fixtures and upgrades, closing costs or a direct discount on the home's price, under the development's terms. The air conditioners go in the spaces the developer determines; installation not included. Limited to 2 homes, subject to availability."
     hasta: "2026-12-31"
+    imagen: /fotos/verna/promo-2026-12.jpg
   - texto: "Descuento de $150,000 sobre el precio de lista en todas las casas disponibles."
     en: "$150,000 MXN off the list price on every available home."
 apartado: "Aparta con $10,000 MXN por 3 días naturales."

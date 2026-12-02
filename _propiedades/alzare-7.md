@@ -19,9 +19,7 @@ promociones:
   - texto: "Bono de $75,000 MXN, más 3 aires acondicionados inverter incluidos. Tú eliges cómo usar el bono: carpintería, cancelería, paneles solares, equipamiento y adicionales, gastos de escrituración o descuento directo sobre el precio de la casa, según las condiciones del desarrollo. Los aires se colocan en los espacios que determine el desarrollador y no incluyen instalación. Limitado a 2 casas, sujeto a disponibilidad."
     en: "$75,000 MXN bonus, plus 3 inverter air conditioners included. You choose how to use the bonus: carpentry, window frames, solar panels, fixtures and upgrades, closing costs or a direct discount on the home's price, under the development's terms. The air conditioners go in the spaces the developer determines; installation not included. Limited to 2 homes, subject to availability."
     hasta: "2026-12-31"
-  - texto: "Nos adelantamos al Buen Fin: te regalamos los aires acondicionados de todas las recámaras (18,000 BTU en la principal y 12,000 BTU en las secundarias; no incluye instalación, no aplica con otras promociones)."
-    en: "Early Buen Fin deal: free air conditioners for every bedroom (18,000 BTU in the primary and 12,000 BTU in the secondary bedrooms; installation not included, cannot be combined with other offers)."
-    hasta: "2026-11-30"
+    imagen: /fotos/alzare-7/promo-2026-12.jpg
 apartado: "Aparta con $10,000 MXN por 7 días naturales."
 enganche: "10% a la firma de la promesa, a más tardar 7 días después del apartado (15% si agregas algún adicional)."
 financiamiento: "Crédito bancario (Banamex, BBVA, Banorte, Santander, Scotiabank y otros), Infonavit Total, Cofinavit, Fovissste para Todos, Banjercito (no aplica ISSFAM), Pemex o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

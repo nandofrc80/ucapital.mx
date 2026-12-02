@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Febrero 2027"
 resumen: "Conjunto de 21 departamentos de 2 recámaras en Dzityá, con alberca, bar climatizado y rooftop amueblado. Todos con 2 baños completos, de 62 a 63 m²."
 precios_actualizados: "14 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: aparta con 10% de enganche y llévate tu departamento amueblado: 2 aires acondicionados de 12,000 BTU, refrigerador de 11 pies, microondas y campana extractora (no incluye instalación de aires)."
-    en: "Buen Mes promo: reserve with a 10% down payment and get your apartment furnished: 2 12,000 BTU air conditioners, 11 cu ft refrigerator, microwave and range hood (AC installation not included)."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor del departamento."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Junio 2028"
 resumen: "Edificio de 31 departamentos en la Colonia Maya, al norte de Mérida, con elevador y rooftop con alberca. De 1 y 2 recámaras, de 40 a 92 m²."
 precios_actualizados: "14 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: 10% de enganche y otro 10% en 15 meses sin intereses, y te regalan los aires acondicionados (instalación no incluida)."
-    en: "Buen Mes promo: 10% down payment plus another 10% over 15 interest-free months, and the air conditioners are included (installation not included)."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y otro 10% en 15 mensualidades."
 financiamiento: "Recursos propios, crédito bancario o Infonavit (Infonavit solo en los modelos C y D). Te asesoramos sin costo con las opciones y requisitos."

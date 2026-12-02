@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Inmediata a marzo 2027"
 resumen: "Privada de 75 residencias de 3 y 4 recámaras en Temozón Norte, todas con alberca y paneles solares. Ocho modelos, de una y dos plantas."
 precios_actualizados: "25 de noviembre de 2026"
-promociones:
-  - texto: "Este noviembre te regalamos 4 aires acondicionados inverter (uno de 18,000 BTU y tres de 12,000 BTU)."
-    en: "This November we include 4 inverter air conditioners (one 18,000 BTU and three 12,000 BTU units)."
-    hasta: "2026-11-30"
 apartado: "Aparta con $25,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor de la casa. No se aceptan enganches en efectivo."
 financiamiento: "Crédito bancario o recursos propios mediante transferencia. Te asesoramos sin costo con las opciones y requisitos."

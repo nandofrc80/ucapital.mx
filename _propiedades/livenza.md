@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Marzo 2027 a junio 2028"
 resumen: "Desarrollo de 132 departamentos en Chuburná de Hidalgo con alberca, cancha de pádel, gimnasio y casa club. De 1 y 2 recámaras, de 55 a 76 m², y aceptan Infonavit y Fovissste."
 precios_actualizados: "25 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes, exclusivo de la Etapa 1: en la compra de tu departamento te regalan un kit de equipamiento (TV de 50\", refrigerador, lavadora y cafetera), aires acondicionados y carpintería de clósets y baños."
-    en: "Buen Mes promo, Phase 1 only: buy your apartment and get an appliance kit (50\" TV, refrigerator, washer and coffee maker), air conditioners and closet and bathroom cabinetry included."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y el 90% restante a la entrega."
 financiamiento: "Crédito bancario, Infonavit, Fovissste o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Junio–julio 2029"
 resumen: "Edificio de 31 departamentos de lujo en El Triunfo, zona Paseo Norte, con departamentos de 1, 2 y 3 recámaras, algunos con jardín en planta baja, lobby, 2 elevadores y rooftop con piscina, bar con aire acondicionado y área grill."
 precios_actualizados: "25 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: tu departamento de 1 o 2 recámaras con 10% de enganche y 90% contra entrega. Válido para 5 unidades."
-    en: "Buen Mes promo: your one- or two-bedroom apartment with 10% down and 90% at delivery. Valid for 5 units."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (si solicitas la devolución, el reembolso tarda hasta 60 días naturales)."
 enganche: "Esquema de lista: 20% de enganche, 20% en mensualidades y 60% contra entrega. Si pagas más antes de la entrega (40%, 60% u 80%), el departamento incluye amueblado básico, plus o premium."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

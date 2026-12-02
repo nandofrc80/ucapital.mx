@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Junio 2028"
 resumen: "Departamentos de 1 y 2 recámaras dentro de Fulgora Residencial, en Dzityá, con rooftop con asadores y elevador, más acceso a las amenidades de la privada: canchas de pádel y pickleball, casa club con piscina y canal de nado, gimnasio y pet park."
 precios_actualizados: "14 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes: 10% de enganche, 15% en 19 meses y el 75% restante contra entrega."
-    en: "Buen Mes promo: 10% down payment, 15% over 19 months and the remaining 75% at delivery."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma, 15% en mensualidades y el 75% restante contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

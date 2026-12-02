@@ -15,10 +15,6 @@ precio_desde: true
 entrega: "Inmediata a abril 2027"
 resumen: "Tres torres con 45 departamentos en Dzityá y rooftop con dos albercas, grill zone y terraza social. Departamentos de 1 y 2 recámaras, con entrega inmediata o en abril de 2027."
 precios_actualizados: "14 de noviembre de 2026"
-promociones:
-  - texto: "Buen Mes en las torres Amanecer y Atardecer (entrega inmediata): 0% de enganche apartando con $10,000 y el departamento se entrega amueblado y equipado: 2 aires acondicionados instalados, refrigerador, microondas, 2 TVs de 50\", cama matrimonial, burós, ventiladores y cortinas. En la torre Anochecer: 10% de enganche, sin amueblado."
-    en: "Buen Mes promo in the Amanecer and Atardecer towers (move-in ready): 0% down payment with a $10,000 reservation, and the apartment comes furnished and equipped: 2 installed air conditioners, refrigerator, microwave, 2 50\" TVs, queen bed, nightstands, ceiling fans and curtains. Anochecer tower: 10% down payment, unfurnished."
-    hasta: "2026-11-30"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor del departamento (este mes, 0% en las torres de entrega inmediata)."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

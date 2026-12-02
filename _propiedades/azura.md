@@ -15,6 +15,9 @@ precio_desde: true
 entrega: "Diciembre 2026, abril y julio 2027"
 resumen: "Fraccionamiento cerrado de 107 casas en Conkal Norte, sin caseta de vigilancia, con parque central, a 15 minutos de la costa. Casas de una planta con 2 recámaras, o de dos plantas con 3 recámaras, en terrenos desde 204 m²."
 precios_actualizados: "25 de noviembre de 2026"
+promociones:
+  - texto: "Elige un paquete de equipamiento de regalo. Opción A: aires acondicionados (18,000 BTU en la sala y 12,000 BTU en cada una de las 2 recámaras). Opción B: clósets tipo vestidor en 2 recámaras."
+    en: "Choose a free equipment package. Option A: air conditioners (18,000 BTU in the living room and 12,000 BTU in each of the 2 bedrooms). Option B: walk-in style closets in 2 bedrooms."
 financiamiento: "Crédito bancario, Infonavit, Fovissste, Banjercito, Pemex, ISSFAM o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/azura/fachada-1.jpg
 fotos:
