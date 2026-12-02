@@ -3,7 +3,16 @@
 <html lang="{{ T.html_lang }}">
 <head>
   <!-- Google tag (Analytics) -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WJ5QPDKS"></script>
+  <script>
+    // Bots: los navegadores automatizados (navigator.webdriver) no cargan Analytics,
+    // para que robots y rastreadores no inflen las visitas.
+    if (!navigator.webdriver) {
+      var _g = document.createElement('script');
+      _g.async = true;
+      _g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WJ5QPDKS';
+      document.head.appendChild(_g);
+    }
+  </script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
