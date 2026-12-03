@@ -15,6 +15,10 @@ precio_desde: true
 entrega: "Inmediata a abril 2027"
 resumen: "Casas de 3 recámaras con alberca en una privada al norte de Mérida, a 500 m de la carretera a Progreso, con casa club, canal de nado, gimnasio, pádel y kids club."
 precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Esta Navidad, la casa de entrega inmediata tiene $300,000 de descuento (ya aplicado en el precio publicado) y además equipamiento de regalo: ventiladores de techo, mosquiteros, refrigerador, parrilla de gas, boiler, carpintería en cocina, sistema de riego automático y jardinería."
+    en: "This Christmas, the move-in ready home has a $300,000 MXN discount (already reflected in the listed price) plus free equipment: ceiling fans, window screens, refrigerator, gas grill, water heater, kitchen cabinetry, automatic irrigation system and landscaping."
+    hasta: "2026-12-31"
 apartado: "Desde $10,000 MXN, según la casa (el detalle está en cada modelo)."
 enganche: "10% en las casas de entrega inmediata; 30% en las de preventa, con el 70% restante a la entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

@@ -14,7 +14,14 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a noviembre 2027"
 resumen: "Casas de 2 y 3 recámaras a unos metros del periférico en Caucel, alrededor de un gran parque central con canchas de pádel, skate park, yoga park, pet park y juegos infantiles. Casas listas para entregar en Privada Zamná y en preventa en Privada Balám."
-precios_actualizados: "30 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Descuento en la Privada Zamná: modelo A a $2,699,000 (antes $2,910,000) y modelo A2 a $2,799,000 (antes $2,975,000)."
+    en: "Discount in Privada Zamná: model A at $2,699,000 MXN (was $2,910,000) and model A2 at $2,799,000 MXN (was $2,975,000)."
+    hasta: "2026-12-31"
+  - texto: "En la Privada Zamná, con tu casa recibes gratis 2 aires acondicionados inverter (no incluye instalación), clósets en recámaras y carpintería inferior en cocina."
+    en: "In Privada Zamná, your home comes with 2 free inverter air conditioners (installation not included), bedroom closets and lower kitchen cabinets."
+    hasta: "2026-12-31"
 apartado: "Aparta con $20,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% en Privada Zamná (entrega inmediata) y 15% en Privada Balám (entrega 2027); el saldo a la escritura."
 financiamiento: "Crédito bancario, Infonavit o recursos propios; pregunta por las condiciones de Fovissste. Con BBVA, el trámite del crédito es sin costo y con tasa preferencial."

@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a abril 2027"
 resumen: "Tres torres con 45 departamentos en Dzityá y rooftop con dos albercas, grill zone y terraza social. Departamentos de 1 y 2 recámaras, con entrega inmediata o en abril de 2027."
-precios_actualizados: "14 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Departamentos de entrega inmediata con 0% de enganche y totalmente amueblados: 2 aires acondicionados de 12,000 BTU, 2 ventiladores, calentador eléctrico, parrilla eléctrica y microondas, refrigerador de 14 pies, cama matrimonial, 2 burós, 2 TVs de 50\" y mueble de TV, espejo y fijo de cancel en baños, y cortinas en sala-comedor y recámara principal."
+    en: "Move-in ready apartments with 0% down payment, fully furnished: two 12,000 BTU air conditioners, 2 fans, electric water heater, electric cooktop and microwave, 14 cu ft refrigerator, double bed, 2 nightstands, two 50\" TVs and TV stand, bathroom mirrors and fixed shower glass, and curtains in the living-dining room and primary bedroom."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor del departamento (este mes, 0% en las torres de entrega inmediata)."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

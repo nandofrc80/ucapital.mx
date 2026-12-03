@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Últimas unidades de un conjunto de 28 departamentos en Temozón Norte, con alberca, social room, gimnasio y co-work. Departamento de 2 recámaras listo para entregar."
-precios_actualizados: "14 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Gratis 4 paneles solares de 605 W con inversor, instalados, firmando este año con el 10% de enganche. Entrega inmediata; últimas unidades."
+    en: "4 free 605 W solar panels with inverter, installed, when you sign this year with a 10% down payment. Move-in ready; last units available."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

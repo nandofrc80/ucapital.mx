@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Junio 2027"
 resumen: "11 residencias de 3 recámaras en San Ramón Norte, una de las zonas más consolidadas del norte de Mérida, con alberca con acabado chukum, jardín con riego y sin cuota de mantenimiento."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Promoción navideña: 6 paneles solares de regalo con la compra de tu casa."
+    en: "Christmas promotion: 6 free solar panels with the purchase of your home."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor de la casa."
 financiamiento: "Crédito bancario o recursos propios mediante transferencia. Te asesoramos sin costo con las opciones y requisitos."

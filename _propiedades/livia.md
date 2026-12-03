@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Mayo 2027"
 resumen: "Complejo de 36 departamentos en Santa Rita Cholul con sports bar y cava privada para cada departamento, green de golf, rooftop con alberca y zona zen. Departamentos de 2 recámaras y 60 m²."
-precios_actualizados: "30 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Tu Livia Duo equipado: TV de 50\", cama matrimonial con base, 2 burós, 3 aires acondicionados de 12,000 BTU, sala, comedor con 4 sillas y refrigerador de 11 pies."
+    en: "Your Livia Duo comes equipped: 50\" TV, double bed with base, 2 nightstands, three 12,000 BTU air conditioners, living room set, dining table with 4 chairs and 11 cu ft refrigerator."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor del departamento."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

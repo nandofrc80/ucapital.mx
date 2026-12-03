@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Dos torres con 40 departamentos amplios en Temozón Norte, con elevador, alberca y gimnasio. Últimos departamentos Prime de 104 m² y penthouses de 3 recámaras con rooftop, listos para entregar."
-precios_actualizados: "14 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Aparta tu departamento y recibe 3 minisplits inverter con instalación incluida: 2 de 12,000 BTU y 1 de 18,000 o 24,000 BTU, según el modelo."
+    en: "Reserve your apartment and get 3 inverter mini-splits with installation included: two 12,000 BTU and one 18,000 or 24,000 BTU, depending on the model."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor del departamento."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
