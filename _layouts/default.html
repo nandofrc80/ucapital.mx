@@ -6,7 +6,14 @@
   <script>
     // Bots: los navegadores automatizados (navigator.webdriver) no cargan Analytics,
     // para que robots y rastreadores no inflen las visitas.
-    if (!navigator.webdriver) {
+    // Solo México: Analytics solo mide dispositivos con zona horaria de México
+    // (100% de las ventas son nacionales). La página se ve igual para todos.
+    var _mx = true;
+    try {
+      var _tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+      if (_tz) _mx = /^(America\/(Mexico_City|Merida|Cancun|Monterrey|Matamoros|Chihuahua|Ciudad_Juarez|Ojinaga|Hermosillo|Mazatlan|Bahia_Banderas|Tijuana|Ensenada|Santa_Isabel)|Mexico\/.+)$/.test(_tz);
+    } catch (e) {}
+    if (!navigator.webdriver && _mx) {
       var _g = document.createElement('script');
       _g.async = true;
       _g.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WJ5QPDKS';
