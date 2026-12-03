@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Abril 2027"
 resumen: "Casas de 3 recámaras de una y dos plantas a pie de calle en Real Montejo, Dzityá, a 3 minutos del Periférico. Alberca, terraza y cochera techadas como adicionales."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 promociones:
   - texto: "Bono de $75,000 MXN, más 3 aires acondicionados inverter incluidos. Tú eliges cómo usar el bono: carpintería, cancelería, paneles solares, equipamiento y adicionales, gastos de escrituración o descuento directo sobre el precio de la casa, según las condiciones del desarrollo. Los aires se colocan en los espacios que determine el desarrollador y no incluyen instalación. Limitado a 2 casas, sujeto a disponibilidad."
     en: "$75,000 MXN bonus, plus 3 inverter air conditioners included. You choose how to use the bonus: carpentry, window frames, solar panels, fixtures and upgrades, closing costs or a direct discount on the home's price, under the development's terms. The air conditioners go in the spaces the developer determines; installation not included. Limited to 2 homes, subject to availability."

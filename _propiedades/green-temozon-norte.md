@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (etapa 2) y preventa (etapa 3)"
 resumen: "Departamentos de 1 y 2 recámaras en Temozón Norte, en una privada de 125 unidades rodeada de más de 50 especies de plantas, con tres albercas, carril de nado, cancha de pádel, bar, gimnasio y cowork. Algunos con alberca privada swim up."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN, reembolsable si cambias de opinión. Al apartar se bloquea la unidad y tienes 7 días para firmar contrato."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/green-temozon-norte/piscina-principal.jpg

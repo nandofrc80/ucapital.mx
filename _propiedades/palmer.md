@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Abril 2027"
 resumen: "Conjunto de 36 departamentos en Temozón Norte con piscina, cancha de pickleball, terraza bar y grill y TV room. 52 m² más terraza o balcón; en planta baja con jardín privado."
-precios_actualizados: "26 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (el apartado tiene vigencia de 7 días naturales)."
 enganche: "20% de enganche y 80% a la entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

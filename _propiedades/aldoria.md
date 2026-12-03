@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a abril 2027"
 resumen: "Casas en privada con casa club y tres parques con más de 15 amenidades. Cuatro modelos de 2 a 4 recámaras al norte de Mérida."
-precios_actualizados: "22 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 promociones:
   - texto: "Bono de $75,000 MXN en casas de la Etapa 2.4, más 3 aires acondicionados inverter incluidos. Tú eliges cómo usar el bono: carpintería, cancelería, paneles solares, equipamiento y adicionales, gastos de escrituración o descuento directo sobre el precio de la casa, según las condiciones del desarrollo. Los aires se colocan en los espacios que determine el desarrollador y no incluyen instalación. Limitado a 2 casas, sujeto a disponibilidad."
     en: "$75,000 MXN bonus on Phase 2.4 homes, plus 3 inverter air conditioners included. You choose how to use the bonus: carpentry, window frames, solar panels, fixtures and upgrades, closing costs or a direct discount on the home's price, under the development's terms. The air conditioners go in the spaces the developer determines; installation not included. Limited to 2 homes, subject to availability."
@@ -83,7 +83,7 @@ modelos:
     terreno: 248
     estacionamientos: 2
     precio: 3210000
-    disponibles: 4
+    disponibles: 3
     entrega: "Inmediata a abril 2027"
     terreno_desde: true
     descripcion: "Sala, comedor y cocina con barra de granito, medio baño de visitas, terraza, área de lavado y espacio para bodega en planta baja; en planta alta, recámara con clóset vestidor y baño, y recámara secundaria con baño."

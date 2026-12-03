@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Marzo 2027"
 resumen: "Torre boutique de 24 departamentos en Montes de Amé, junto al Corredor San Angelo, con elevador. 1 recámara + estudio, 65 m² con balcón."
-precios_actualizados: "26 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN."
 enganche: "Firma con 10% de enganche y el saldo en marzo de 2027."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

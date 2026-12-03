@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2028"
 resumen: "Resort residencial en Temozón Norte con amenidades por etapas: cancha de pádel, gym, salón con bar y, más adelante, piscina con carril de nado. Departamentos de 1 y 2 recámaras y lofts, de 51 a 76 m²."
-precios_actualizados: "26 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (el apartado tiene vigencia de 7 días naturales)."
 enganche: "Cinco esquemas a elegir, todos con 18 meses para el pago financiado: desde 15% de enganche, 10% en mensualidades y 75% contra entrega, hasta 90% de enganche y 10% contra entrega. A mayor enganche, mayor descuento: 1%, 2.5%, 4% o 7% (con 20%, 25%, 40% o 90% de enganche), aplicado al saldo final."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

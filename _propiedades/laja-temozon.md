@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (Kaua) y abril 2028 (Caliza)"
 resumen: "Departamentos en dos niveles de 2 y 3 recámaras en Temozón Norte, a 100 metros de la carretera Mérida–Progreso, con piscina, gimnasio, salón-bar, cowork, terraza y área grill. Unidades con entrega inmediata en la etapa Kaua y en preventa en la nueva etapa Caliza."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN, con vigencia de 7 días naturales y reembolsable."
 enganche: "Etapa Caliza (preventa): 20% de enganche y 80% contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

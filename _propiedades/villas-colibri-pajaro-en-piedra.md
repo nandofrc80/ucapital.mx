@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Febrero 2027"
 resumen: "Villas de 2 recámaras y 2.5 baños con jardín de 82 a 106 m², dentro de la privada Pájaro en Piedra sobre la avenida Paseo Norte, con opción de recámara en planta baja."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN por 15 días naturales; si cancelas dentro de ese plazo, se te devuelve completo."
 enganche: "Esquema de lista 20 / 20 / 60: 20% de enganche, 20% durante la obra y 60% contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

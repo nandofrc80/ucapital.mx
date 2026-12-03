@@ -17,7 +17,7 @@ resumen: "Casas de 2 y 3 recámaras en un gran complejo residencial con áreas v
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor total al firmar la promesa de compraventa, 7 días después del apartado."
 financiamiento: "El saldo se cubre con recursos propios, crédito bancario o Infonavit Total. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 portada: /fotos/estela-nativa/portada.jpg
 fotos:
   - /fotos/estela-nativa/portada.jpg
@@ -77,7 +77,7 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 3049000
-    disponibles: 14
+    disponibles: 13
     entrega: "Inmediata a diciembre 2026"
     descripcion: "La versión de 3 recámaras del Quetzal: sala, comedor, cocina, medio baño, jardín interior y terraza techada en planta baja; recámara principal con baño completo, segunda recámara con balcón y tercera recámara con baño completo en planta alta."
     adicionales: "Algunas casas se entregan con piscina y cochera techada, según disponibilidad."

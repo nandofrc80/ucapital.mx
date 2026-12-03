@@ -17,7 +17,7 @@ resumen: "Casas de 2 plantas y 3 recámaras a pie de calle en la zona de Real Mo
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor de la casa."
 financiamiento: "Recursos propios, crédito bancario o Infonavit Total. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 portada: /fotos/amaral/malva-1.jpg
 fotos:
   - /fotos/amaral/malva-1.jpg
@@ -69,7 +69,7 @@ modelos:
     estacionamientos: 2
     precio: 3605145
     entrega: "Julio 2027"
-    disponibles: 4
+    disponibles: 3
     descripcion: "Casa en esquina, pensada para aprovechar la luz natural. Planta baja: cochera para 2 autos, sala-comedor corridos, cocina con granito y gabinetes, baño de visitas, área de servicio y lavado, y terraza trasera techada. Planta alta: recámara principal con vestidor, 2 recámaras más y 3 baños completos con canceles; aire acondicionado en la recámara principal. Terrenos de 256.93 a 265.55 m²."
     fotos:
       - "/fotos/amaral/loto-1.jpg"

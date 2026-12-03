@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Villas de 3 recámaras frente al mar en Telchac Puerto, con alberca privada y terraza techada con vista al mar, listas para escriturar. Un conjunto de solo 18 villas a la orilla de la playa, a unos 50 minutos de Mérida."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $25,000 MXN."
 enganche: "10% del valor de la villa."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

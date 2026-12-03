@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a julio 2027"
 resumen: "Casas en la privada Sierra Madre, dentro de una comunidad planeada de 35 hectáreas en Conkal con gran parque central. Siete modelos de 1 y 2 plantas."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 portada: /fotos/cumbres-novonorte/portada.jpg
 fotos:
   - /fotos/cumbres-novonorte/portada.jpg
@@ -68,8 +68,8 @@ modelos:
     terreno: 225
     estacionamientos: 2
     precio: 3085000
-    disponibles: 5
-    entrega: "Inmediata a julio 2027"
+    disponibles: 4
+    entrega: "Inmediata a junio 2027"
     descripcion: "Sala y comedor a doble altura, cocina con meseta de granito, pasillo de servicio, área de lavado y jardín frontal. Dos recámaras."
     fotos:
       - /fotos/cumbres-novonorte/cervino-1.jpg
@@ -87,7 +87,7 @@ modelos:
     terreno: 225
     estacionamientos: 2
     precio: 3090000
-    disponibles: 6
+    disponibles: 8
     entrega: "Inmediata a julio 2027"
     descripcion: "Tres recámaras, sala, comedor, cocina con meseta de granito, terraza techada, área de servicios, jardín frontal, bodega y alacena."
     fotos:
@@ -106,8 +106,8 @@ modelos:
     terreno: 225
     estacionamientos: 2
     precio: 3140000
-    disponibles: 2
-    entrega: "Junio a julio 2027"
+    disponibles: 1
+    entrega: "Junio 2027"
     descripcion: "Tres recámaras: una en planta baja y dos en planta alta. Sala-comedor, cocina con meseta de granito, terraza, patio de servicio y alacena."
     fotos:
       - /fotos/cumbres-novonorte/guna-1.jpg
@@ -143,7 +143,8 @@ modelos:
     terreno: 225
     estacionamientos: 2
     precio: 3415000
-    disponibles: 3
+    precio_max: 3760000
+    disponibles: 4
     entrega: "Febrero a julio 2027"
     descripcion: "Tres recámaras, la principal con clóset vestidor. Sala y comedor, cocina con meseta de granito, área de lavado, pasillo de servicio y jardín frontal."
     fotos:

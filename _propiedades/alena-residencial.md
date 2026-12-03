@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Agosto 2027"
 resumen: "Casas de una planta con 3 recámaras y alberca, en terrenos de 600 a 755 m², dentro de una privada con casa club, canchas de pádel y futbol. A unos 13 minutos del Periférico, rumbo a Progreso."
-precios_actualizados: "23 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días naturales)."
 enganche: "30% durante la preventa (10 meses) y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

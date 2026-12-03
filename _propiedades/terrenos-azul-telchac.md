@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Siete terrenos frente al mar en Telchac Puerto, junto a las villas Azul Telchac, para construir tu casa de playa. Lotes de 139 a 151 m² con 30% de enganche y el saldo hasta en 12 meses sin intereses."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN por 7 días naturales."
 enganche: "30% a la firma de la promesa, a más tardar 7 días después del apartado; el saldo hasta en 12 meses sin intereses."
 portada: /fotos/terrenos-azul-telchac/lotes.jpg

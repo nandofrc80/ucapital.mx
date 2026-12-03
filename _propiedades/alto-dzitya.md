@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Abril 2027"
 resumen: "Casas de 3 recámaras en Dzityá, con recámara en planta baja, alberca propia y cuarto de servicio. Calle abierta, sin cuota de mantenimiento."
-precios_actualizados: "23 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días naturales)."
 enganche: "30% del valor de la casa; el plan de pagos es de hasta 10 meses a partir de la firma de la promesa."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

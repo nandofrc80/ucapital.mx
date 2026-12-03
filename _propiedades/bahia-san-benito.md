@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Julio 2028 a julio 2029"
 resumen: "Departamentos de 1 a 3 recámaras y villas con alberca propia a unos pasos del mar en San Benito, en la costa de Yucatán, a 15–20 minutos de Progreso. Alberca con bar, cancha de volleyball playero, pickleball y kids club. Preventa."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución durante los primeros 10 días hábiles)."
 enganche: "Departamentos: desde 10% de enganche, pagos parciales durante la obra y 60% contra escritura. Villas: 20% de enganche, pagos parciales y 60% contra escritura."
 financiamiento: "Pagos con recursos propios durante la obra y el saldo a la firma de la escritura. Pregúntanos por las opciones de crédito para el saldo; te asesoramos sin costo."

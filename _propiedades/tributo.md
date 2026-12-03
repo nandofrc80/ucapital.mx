@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Junio–julio 2029"
 resumen: "Edificio de 31 departamentos de lujo en El Triunfo, zona Paseo Norte, con departamentos de 1, 2 y 3 recámaras, algunos con jardín en planta baja, lobby, 2 elevadores y rooftop con piscina, bar con aire acondicionado y área grill."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (si solicitas la devolución, el reembolso tarda hasta 60 días naturales)."
 enganche: "Esquema de lista: 20% de enganche, 20% en mensualidades y 60% contra entrega. Si pagas más antes de la entrega (40%, 60% u 80%), el departamento incluye amueblado básico, plus o premium."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

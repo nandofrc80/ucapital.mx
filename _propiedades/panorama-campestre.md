@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "2028"
 resumen: "Edificio boutique de 26 departamentos en la colonia Campestre, con diseño escalonado que aprovecha vistas y privacidad, piscina, carril de nado semiolímpico, gimnasio, cowork, terraza bar y pet park. Departamentos de 1 y 2 recámaras, garden y penthouse."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN por 15 días naturales; si cancelas dentro de ese plazo, se te devuelve completo."
 enganche: "Esquema de lista 15 / 15 / 70: 15% de enganche, 15% durante la obra y 70% contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

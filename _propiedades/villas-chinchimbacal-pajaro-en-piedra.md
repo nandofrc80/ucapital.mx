@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Villas de 3 recámaras y 290 m² en tres plantas, con estudio, terraza y cuarto de servicio, dentro de la privada Pájaro en Piedra sobre la avenida Paseo Norte. Entrega inmediata."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN por 15 días naturales; si cancelas dentro de ese plazo, se te devuelve completo."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/villas-chinchimbacal-pajaro-en-piedra/fachada.jpg

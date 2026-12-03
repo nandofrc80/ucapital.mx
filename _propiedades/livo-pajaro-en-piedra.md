@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Departamentos casi listos de 3 recámaras y 3.5 baños dentro de la privada Pájaro en Piedra, sobre la avenida Paseo Norte, con parque central de 4,000 m², piscina con carril de nado, terraza bar y cancha de pádel."
-precios_actualizados: "24 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN por 15 días naturales; si cancelas dentro de ese plazo, se te devuelve completo."
 enganche: "10% de enganche, 5% diferido en algunos meses mientras se terminan de acondicionar los departamentos, y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -57,8 +57,8 @@ modelos:
     estacionamientos: 2
     precio: 4430000
     entrega: "Inmediata"
-    disponibles: 3
-    descripcion: "Departamento en planta baja de 135 m² (128 m² techados y 7 m² de patio): recámara principal con baño completo, clóset vestidor y patio interior; segunda recámara con baño completo, clóset vestidor y patio interior; tercera recámara con baño completo y clóset; cocina abierta, sala y comedor corridos, área de lavado y bodega, espacio para clóset de blancos y medio baño de visitas. Dos cajones de estacionamiento techados. Disponibles: 11, 12 y 13."
+    disponibles: 2
+    descripcion: "Departamento en planta baja de 135 m² (128 m² techados y 7 m² de patio): recámara principal con baño completo, clóset vestidor y patio interior; segunda recámara con baño completo, clóset vestidor y patio interior; tercera recámara con baño completo y clóset; cocina abierta, sala y comedor corridos, área de lavado y bodega, espacio para clóset de blancos y medio baño de visitas. Dos cajones de estacionamiento techados. Disponibles: 11 y 13."
     adicionales: "Cuota de mantenimiento de referencia: $2,900 mensuales."
     fotos:
       - "/fotos/livo-pajaro-en-piedra/sala-comedor.jpg"
@@ -103,7 +103,7 @@ modelos:
   - "Guardhouse with access control, CCTV and perimeter wall"
   "modelos":
   - "niveles": "Ground floor with patio"
-    "descripcion": "135 m² ground-floor apartment (128 m² covered plus a 7 m² patio): primary bedroom with full bathroom, walk-in closet and interior patio; second bedroom with full bathroom, walk-in closet and interior patio; third bedroom with full bathroom and closet; open kitchen, living-dining room, laundry and storage, linen-closet space and a guest half bath. Two covered parking spaces. Available: 11, 12 and 13."
+    "descripcion": "135 m² ground-floor apartment (128 m² covered plus a 7 m² patio): primary bedroom with full bathroom, walk-in closet and interior patio; second bedroom with full bathroom, walk-in closet and interior patio; third bedroom with full bathroom and closet; open kitchen, living-dining room, laundry and storage, linen-closet space and a guest half bath. Two covered parking spaces. Available: 11 and 13."
     "adicionales": "Reference HOA fee: $2,900 MXN per month."
     "entrega": "Immediate"
   - "niveles": "First floor"

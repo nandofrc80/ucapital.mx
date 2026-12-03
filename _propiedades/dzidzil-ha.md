@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a junio 2027"
 resumen: "Casas de una planta con 3 recámaras, alberca y cuarto de servicio, en terrenos de 890 a 1,000 m², dentro de una privada con lago, casa club y canchas sobre la carretera a Progreso. Hay casas listas para entregar y en preventa."
-precios_actualizados: "23 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
 apartado: "Aparta con $25,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días naturales)."
 enganche: "30% del valor de la casa."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
