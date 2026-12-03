@@ -13,7 +13,7 @@ mapa: "https://maps.app.goo.gl/1shdjjknVpFEK8iy8"
 precio: 0
 precio_desde: true
 entrega: "Inmediata a julio 2027"
-resumen: "Casas en la privada Sierra Madre, dentro de una comunidad planeada de 35 hectáreas en Conkal con gran parque central. Siete modelos de 1 y 2 plantas."
+resumen: "Casas en la privada Sierra Madre, dentro de una comunidad planeada de 35 hectáreas en Conkal con gran parque central. Ocho modelos de 1 y 2 plantas."
 precios_actualizados: "2 de diciembre de 2026"
 portada: /fotos/cumbres-novonorte/portada.jpg
 fotos:
@@ -37,6 +37,30 @@ amenidades:
   - Caseta de vigilancia y control de acceso
   - Parque y lounge club en la privada
 modelos:
+  - nombre: "Kita"
+    niveles: "1 planta"
+    plantas: 1
+    recamara_pb: "si"
+    alberca: "no"
+    cochera_techada: "no"
+    recamaras: 2
+    banos: 1
+    construccion: 79
+    terreno: 225
+    estacionamientos: 2
+    precio: 2300000
+    disponibles: 1
+    entrega: "Enero 2027"
+    descripcion: "Casa de una planta: sala, comedor, cocina con meseta de granito, dos recámaras, baño con meseta de mármol, jardín frontal, pasillo de servicios y área de lavado. Preparaciones para aire acondicionado, TV, telefonía e internet, y estacionamiento para dos autos."
+    fotos:
+      - /fotos/cumbres-novonorte/kita-1.jpg
+      - /fotos/cumbres-novonorte/kita-2.jpg
+      - /fotos/cumbres-novonorte/kita-3.jpg
+      - /fotos/cumbres-novonorte/kita-4.jpg
+      - /fotos/cumbres-novonorte/kita-5.jpg
+      - /fotos/cumbres-novonorte/kita-6.jpg
+      - /fotos/cumbres-novonorte/kita-7.jpg
+      - /fotos/cumbres-novonorte/kita-plano.jpg
   - nombre: "Abi 2"
     niveles: "2 plantas"
     plantas: 2
@@ -172,7 +196,7 @@ modelos:
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
   "entrega": "Immediate to July 2027"
-  "resumen": "Homes in the Sierra Madre gated community, within a 35-hectare master-planned community in Conkal with a large central park. Seven one- and two-story models."
+  "resumen": "Homes in the Sierra Madre gated community, within a 35-hectare master-planned community in Conkal with a large central park. Eight one- and two-story models."
   "amenidades":
   - "Large central park"
   - "Pergola area"
@@ -187,6 +211,7 @@ modelos:
   - "Security booth with controlled access"
   - "Park and lounge club within the community"
   "modelos":
+  - "descripcion": "Single-story home: living room, dining room, kitchen with granite countertop, two bedrooms, bathroom with marble vanity top, front garden, service walkway and laundry area. Pre-wired for air conditioning, TV, phone and internet, with parking for two cars."
   - "descripcion": "Living room, dining room and kitchen with granite countertop, front garden, service patio, terrace area, storage room and pantry. Two bedrooms upstairs."
   - "descripcion": "Double-height living and dining room, kitchen with granite countertop, service walkway, laundry area and front garden. Two bedrooms."
   - "descripcion": "Three bedrooms, living room, dining room, kitchen with granite countertop, covered terrace, utility area, front garden, storage room and pantry."
@@ -199,10 +224,10 @@ modelos:
 
     Sierra Madre is the newest of these neighborhoods. Each one has a security booth with controlled access, its own park and lounge club. All homes include parking for two cars and pre-installations for air conditioning, TV, phone and internet.
 
-    There are seven models to choose from, one or two stories, with 2 and 3 bedrooms. Some homes are ready for immediate delivery and others have deliveries scheduled through July 2027.
+    There are eight models to choose from, one or two stories, with 2 and 3 bedrooms. Some homes are ready for immediate delivery and others have deliveries scheduled through July 2027.
 ---
 La primera comunidad planeada de Conkal: 35 hectáreas bardeadas con pórtico de acceso, donde más del 64% del terreno son áreas verdes y comunes. Al centro está el gran parque central, rodeado de nueve privadas residenciales con avenidas de baja velocidad, andadores y ciclovías.
 
 Sierra Madre es la privada más reciente. Cada privada tiene caseta de vigilancia con control de acceso, su propio parque y lounge club. Todas las casas incluyen cochera para dos autos y preparaciones para aire acondicionado, TV, telefonía e internet.
 
-Hay siete modelos para elegir, de una y dos plantas, de 2 y 3 recámaras. Hay casas con entrega inmediata y otras con entregas programadas hasta julio de 2027.
+Hay ocho modelos para elegir, de una y dos plantas, de 2 y 3 recámaras. Hay casas con entrega inmediata y otras con entregas programadas hasta julio de 2027.

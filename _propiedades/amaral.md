@@ -12,8 +12,8 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/J86Cx3K3BSuN7xAG9"
 precio: 0
 precio_desde: true
-entrega: "Julio 2027"
-resumen: "Casas de 2 plantas y 3 recámaras a pie de calle en la zona de Real Montejo, al norte de Mérida. Dos modelos disponibles, con recámara en planta baja o en esquina."
+entrega: "Enero a julio 2027"
+resumen: "Casas de 2 plantas y 2 o 3 recámaras a pie de calle en la zona de Real Montejo, al norte de Mérida. Tres modelos disponibles: con recámara en planta baja, en esquina o con balcón al frente."
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor de la casa."
 financiamiento: "Recursos propios, crédito bancario o Infonavit Total. Te asesoramos sin costo con las opciones y requisitos."
@@ -81,27 +81,53 @@ modelos:
       - "/fotos/amaral/loto-7.jpg"
       - "/fotos/amaral/loto-8.jpg"
       - "/fotos/amaral/loto-9.jpg"
+  - nombre: "Iris"
+    niveles: "2 plantas"
+    plantas: 2
+    recamara_pb: "no"
+    alberca: "no"
+    cochera_techada: "no"
+    recamaras: 2
+    banos: 2.5
+    construccion: 124.8
+    terreno: 213.92
+    estacionamientos: 2
+    precio: 2640000
+    entrega: "Enero 2027"
+    disponibles: 1
+    descripcion: "Casa de dos plantas con fachada minimalista. Planta baja: sala y comedor corridos, cocina con barra desayunadora, meseta de granito y gabinetes, baño de visitas, área de servicio y área de guardado. Planta alta: 2 recámaras con área de clóset, 2 baños completos con canceles y mesetas de mármol, y balcón al frente; aire acondicionado en la recámara principal. Se puede ampliar a una tercera recámara como paquete adicional."
+    fotos:
+      - /fotos/amaral/iris-1.jpg
+      - /fotos/amaral/iris-2.jpg
+      - /fotos/amaral/iris-3.jpg
+      - /fotos/amaral/iris-4.jpg
+      - /fotos/amaral/iris-5.jpg
+      - /fotos/amaral/iris-6.jpg
+      - /fotos/amaral/iris-7.jpg
+      - /fotos/amaral/iris-plano.jpg
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "July 2027"
+  "entrega": "January to July 2027"
   "apartado": "Reserve with $10,000 MXN."
   "enganche": "10% of the home's price."
   "financiamiento": "Your own funds, bank mortgage or Infonavit Total. We'll walk you through the options and requirements at no cost."
-  "resumen": "Two-story, 3-bedroom street-front homes in the Real Montejo area, north Mérida. Two models available: one with a ground-floor bedroom, one on a corner lot."
+  "resumen": "Two-story, 2- and 3-bedroom street-front homes in the Real Montejo area, north Mérida. Three models available: one with a ground-floor bedroom, one on a corner lot and one with a front balcony."
   "modelos":
   - "entrega": "July 2027"
     "descripcion": "Double-height living and dining room. Ground floor: carport for 2 cars, living room, dining room, kitchen with breakfast bar, granite countertop and cabinets, guest half bath, service area and a bedroom with closet and full bathroom. Upstairs: 2 bedrooms with closet areas and 2 full bathrooms with shower panels; air conditioning in the main bedroom. Lots from 200.43 to 222.70 m²."
   - "entrega": "July 2027"
     "descripcion": "Corner home designed to make the most of natural light. Ground floor: carport for 2 cars, open living-dining room, kitchen with granite and cabinets, guest half bath, service and laundry area, and a covered back terrace. Upstairs: main bedroom with walk-in closet, 2 more bedrooms and 3 full bathrooms with shower panels; air conditioning in the main bedroom. Lots from 256.93 to 265.55 m²."
+  - "entrega": "January 2027"
+    "descripcion": "Two-story home with a minimalist facade. Ground floor: open living-dining room, kitchen with breakfast bar, granite countertop and cabinets, guest half bath, service area and storage. Upstairs: 2 bedrooms with closet space, 2 full bathrooms with shower doors and marble vanity tops, and a front balcony; air conditioning in the main bedroom. Can be expanded to a third bedroom as an add-on package."
   "descripcion": |-
-    Amaral offers two-story, 3-bedroom homes in the Real Montejo area, in north Mérida, with quick access to the Periférico, Av. Real Montejo and the north beltway.
+    Amaral offers two-story, 2- and 3-bedroom homes in the Real Montejo area, in north Mérida, with quick access to the Periférico, Av. Real Montejo and the north beltway.
 
-    These are street-front homes (not a gated community and without shared amenities). There are two models available: Malva, with a double-height living room and a ground-floor bedroom with its own bathroom, and Loto, a larger corner home with a covered back terrace.
+    These are street-front homes (not a gated community and without shared amenities). There are three models available: Malva, with a double-height living room and a ground-floor bedroom with its own bathroom; Loto, a larger corner home with a covered back terrace; and Iris, a 2-bedroom home with a front balcony.
 
-    Both models have 3.5 bathrooms, a carport for 2 cars and air conditioning in the main bedroom. Pre-sale with estimated delivery in July 2027. Reserve with $10,000 MXN and a 10% down payment.
+    Malva and Loto have 3 bedrooms and 3.5 bathrooms; Iris has 2 bedrooms and 2.5 bathrooms. All have a carport for 2 cars and air conditioning in the main bedroom. The available Iris home will be finished in January 2027; the rest are delivered in July 2027. Reserve with $10,000 MXN and a 10% down payment.
 ---
-Amaral ofrece casas de dos plantas y 3 recámaras en la zona de Real Montejo, al norte de Mérida, con acceso rápido al Periférico, a la avenida Real Montejo y al Arco Vial Norte.
+Amaral ofrece casas de dos plantas y 2 o 3 recámaras en la zona de Real Montejo, al norte de Mérida, con acceso rápido al Periférico, a la avenida Real Montejo y al Arco Vial Norte.
 
-Son casas a pie de calle (no es una privada residencial ni tiene amenidades). Hay dos modelos disponibles: Malva, con sala y comedor a doble altura y recámara en planta baja con baño propio, y Loto, una casa más amplia en esquina con terraza trasera techada.
+Son casas a pie de calle (no es una privada residencial ni tiene amenidades). Hay tres modelos disponibles: Malva, con sala y comedor a doble altura y recámara en planta baja con baño propio; Loto, una casa más amplia en esquina con terraza trasera techada, e Iris, de 2 recámaras con balcón al frente.
 
-Los dos modelos tienen 3.5 baños, cochera para 2 autos y aire acondicionado en la recámara principal. Preventa con entrega estimada en julio de 2027. Aparta con $10,000 y un enganche del 10%.
+Malva y Loto tienen 3 recámaras y 3.5 baños; Iris, 2 recámaras y 2.5 baños. Todos tienen cochera para 2 autos y aire acondicionado en la recámara principal. La casa Iris disponible se termina en enero de 2027 y el resto se entrega en julio de 2027. Aparta con $10,000 y un enganche del 10%.
