@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a julio 2027"
 resumen: "Privada de 99 lotes residenciales en Cholul, rodeada de vegetación, con acceso controlado 24/7, piscina familiar, cancha de pádel, salón de eventos climatizado y pet park. Lotes urbanizados de 265 a 323 m² para construir tu casa a tu gusto."
-precios_actualizados: "23 de noviembre de 2026"
+precios_actualizados: "2 de diciembre de 2026"
+promociones:
+  - texto: "Paga de contado y ahorra más del 12% frente al precio a plazos: terrenos desde $1,126,675 de contado (desde $1,280,000 a plazos). El precio de contado también se puede pagar en 12 mensualidades."
+    en: "Pay in cash and save more than 12% compared with the installment price: lots from $1,126,675 MXN in cash (from $1,280,000 MXN in installments). The cash price can also be paid in 12 monthly payments."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "Plan a 12 o 18 meses: 15% de enganche a la firma de la promesa, 10% en mensualidades y el 75% restante contra entrega. De contado ($4,250 por m²) pagas el 100% después del apartado o en 12 mensualidades."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
