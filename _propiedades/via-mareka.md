@@ -17,18 +17,20 @@ precios_actualizados: "3 de diciembre de 2026"
 apartado: "Aparta con $30,000 MXN y congela el precio."
 enganche: "30% a la firma de la promesa de compraventa y el 70% contra entrega, a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
-portada: /fotos/via-mareka/fachada-serena.jpg
+portada: /fotos/via-mareka/serena-10.jpg
 fotos:
-  - /fotos/via-mareka/fachada-serena.jpg
+  - /fotos/via-mareka/serena-10.jpg
   - /fotos/via-mareka/area-deportiva.jpg
   - /fotos/via-mareka/area-recreativa.jpg
   - /fotos/via-mareka/canchas.jpg
-  - /fotos/via-mareka/zentiva-jardin.jpg
+  - /fotos/via-mareka/zentiva-01.jpg
+  - /fotos/via-mareka/serena-01.jpg
+  - /fotos/via-mareka/zentiva-02.jpg
+  - /fotos/via-mareka/serena-05.jpg
   - /fotos/via-mareka/amena-sala-render.jpg
+  - /fotos/via-mareka/serena-03.jpg
+  - /fotos/via-mareka/zentiva-05.jpg
   - /fotos/via-mareka/amena-terraza.jpg
-  - /fotos/via-mareka/serena-cocina.jpg
-  - /fotos/via-mareka/serena-posterior.jpg
-  - /fotos/via-mareka/zentiva-recamara.jpg
 amenidades:
   - Caseta de vigilancia 24/7 con control de acceso
   - Cámaras de vigilancia en acceso y amenidades
@@ -60,8 +62,18 @@ modelos:
     descripcion: "Planta baja: cochera techada para 2 autos, vestíbulo, sala de doble altura, comedor, cocina equipada, alacena, recámara con clóset y baño completo, terraza techada, piscina de 3 x 5 m, área de lavado y tendido y pasillo de servicio. Planta alta: family room, recámara principal y recámara secundaria con clóset vestidor y baño completo cada una, y espacio para clóset de blancos."
     adicionales: "Versión del modelo Amena adaptada a terrenos de 8 m de frente. Incluye cocina con gavetas, parrilla, campana, monomando y tarja doble, clósets, fijos de cristal templado y piscina con acabado de chukum; pisos, mesetas y tonos de carpintería a elegir. Mantenimiento aproximado de $2,000 al mes."
     fotos:
-      - "/fotos/via-mareka/zentiva-jardin.jpg"
-      - "/fotos/via-mareka/zentiva-recamara.jpg"
+      - "/fotos/via-mareka/zentiva-01.jpg"
+      - "/fotos/via-mareka/zentiva-02.jpg"
+      - "/fotos/via-mareka/zentiva-03.jpg"
+      - "/fotos/via-mareka/zentiva-04.jpg"
+      - "/fotos/via-mareka/zentiva-05.jpg"
+      - "/fotos/via-mareka/zentiva-06.jpg"
+      - "/fotos/via-mareka/zentiva-07.jpg"
+      - "/fotos/via-mareka/zentiva-08.jpg"
+      - "/fotos/via-mareka/zentiva-09.jpg"
+      - "/fotos/via-mareka/zentiva-10.jpg"
+      - "/fotos/via-mareka/zentiva-11.jpg"
+      - "/fotos/via-mareka/zentiva-12.jpg"
   - nombre: "Casa Serena (lote 34)"
     niveles: "2 plantas"
     recamaras: 3
@@ -79,10 +91,16 @@ modelos:
     descripcion: "Planta baja: cochera techada para 2 autos, vestíbulo, sala-comedor de doble altura, cocina con isla, alacena, medio baño de visitas, cuarto de servicio y área de lavado con baño completo, piscina de 3 x 5 m, terraza techada y pasillo de servicio. Planta alta: 3 recámaras con clóset vestidor y baño completo cada una y balcón."
     adicionales: "Modelo nuevo. Mantenimiento aproximado de $2,000 al mes."
     fotos:
-      - "/fotos/via-mareka/fachada-serena.jpg"
-      - "/fotos/via-mareka/serena-posterior.jpg"
-      - "/fotos/via-mareka/serena-cocina.jpg"
-      - "/fotos/via-mareka/serena-bano.jpg"
+      - "/fotos/via-mareka/serena-01.jpg"
+      - "/fotos/via-mareka/serena-02.jpg"
+      - "/fotos/via-mareka/serena-03.jpg"
+      - "/fotos/via-mareka/serena-04.jpg"
+      - "/fotos/via-mareka/serena-05.jpg"
+      - "/fotos/via-mareka/serena-06.jpg"
+      - "/fotos/via-mareka/serena-07.jpg"
+      - "/fotos/via-mareka/serena-08.jpg"
+      - "/fotos/via-mareka/serena-09.jpg"
+      - "/fotos/via-mareka/serena-10.jpg"
   - nombre: "Casa Amena (lote 54)"
     niveles: "2 plantas"
     recamaras: 3
