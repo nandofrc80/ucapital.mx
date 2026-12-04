@@ -17,10 +17,10 @@ precios_actualizados: "3 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (reserva por 10 días) o $50,000 MXN (reserva por 20 días)."
 enganche: "10% de enganche en casas y 20% en el townhouse en preventa; el saldo a la escrituración."
 financiamiento: "Crédito hipotecario bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
-portada: /fotos/macora-86/c1-01.jpg
+portada: /fotos/macora-86/acceso.jpg
 fotos:
-  - /fotos/macora-86/c1-01.jpg
   - /fotos/macora-86/acceso.jpg
+  - /fotos/macora-86/c1-01.jpg
   - /fotos/macora-86/alberca.jpg
   - /fotos/macora-86/padel.jpg
   - /fotos/macora-86/terraza.jpg
