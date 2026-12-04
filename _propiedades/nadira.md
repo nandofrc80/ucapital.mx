@@ -55,8 +55,7 @@ modelos:
     precio: 3969900
     entrega: "Inmediata"
     disponibles: 3
-    descripcion: "Planta baja: sala, comedor, cocina separada con isla de granito, medio baño de visitas, habitación que puede usarse como estudio, terraza techada y área de lavado. Planta alta: 3 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum."
-    adicionales: "Lotes 15, 52 y 53. Pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares. Imágenes de referencia (renders)."
+    descripcion: "Planta baja: sala, comedor, cocina separada con isla de granito, medio baño de visitas, habitación que puede usarse como estudio, terraza techada y área de lavado. Planta alta: 3 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum. Disponibles los lotes 15, 52 y 53. Incluye pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares. Imágenes de referencia (renders)."
     fotos:
       - "/fotos/nadira/nazaret-01.jpg"
       - "/fotos/nadira/nazaret-02.jpg"
@@ -78,8 +77,7 @@ modelos:
     precio: 4049900
     entrega: "Diciembre 2026"
     disponibles: 1
-    descripcion: "Planta baja: sala, comedor, cocina separada con isla de granito, recámara, medio baño de visitas, terraza techada y área de lavado. Planta alta: 3 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum."
-    adicionales: "Lote 51. Pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares."
+    descripcion: "Planta baja: sala, comedor, cocina separada con isla de granito, recámara, medio baño de visitas, terraza techada y área de lavado. Planta alta: 3 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum. Disponible el lote 51. Incluye pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares."
     fotos:
       - "/fotos/nadira/nazaret-plus-01.jpg"
       - "/fotos/nadira/nazaret-plus-02.jpg"
@@ -109,8 +107,7 @@ modelos:
     precio: 3969900
     entrega: "Preventa: 8 meses después de la firma de la promesa"
     disponibles: 1
-    descripcion: "Casa de una sola planta: sala y comedor a altura y media, cocina con granito y gaveteros superiores e inferiores, 3 recámaras, 3 baños completos y medio baño de visitas, área de lavado, cochera techada para 2 autos y alberca de 2.5 x 5 m con acabado de chukum."
-    adicionales: "Pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares. Las fotos son de una casa del mismo modelo; el equipamiento puede variar."
+    descripcion: "Casa de una sola planta: sala y comedor a altura y media, cocina con granito y gaveteros superiores e inferiores, 3 recámaras, 3 baños completos y medio baño de visitas, área de lavado, cochera techada para 2 autos y alberca de 2.5 x 5 m con acabado de chukum. Incluye pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares. Las fotos son de una casa del mismo modelo; el equipamiento puede variar."
     fotos:
       - "/fotos/nadira/belem-plus-01.jpg"
       - "/fotos/nadira/belem-plus-02.jpg"
@@ -146,8 +143,7 @@ modelos:
     precio: 4129900
     entrega: "Preventa: 8 meses después de la firma de la promesa"
     disponibles: 1
-    descripcion: "Planta baja: sala a doble altura, comedor, cocina con isla de granito y carpintería, recámara, medio baño de visitas, terraza techada y área de lavado. Planta alta: 2 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum."
-    adicionales: "Terreno de 340 m². Pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares. Las fotos son de una casa del mismo modelo; el equipamiento puede variar."
+    descripcion: "Planta baja: sala a doble altura, comedor, cocina con isla de granito y carpintería, recámara, medio baño de visitas, terraza techada y área de lavado. Planta alta: 2 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum. Incluye pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares. Las fotos son de una casa del mismo modelo; el equipamiento puede variar."
     fotos:
       - "/fotos/nadira/doble-altura-01.jpg"
       - "/fotos/nadira/doble-altura-02.jpg"
@@ -188,20 +184,16 @@ modelos:
   "modelos":
   - "niveles": "2 floors"
     "entrega": "Move-in ready"
-    "descripcion": "Ground floor: living room, dining room, separate kitchen with granite island, guest half bath, a room that can be used as a study, covered terrace and laundry area. Upstairs: 3 bedrooms with full bathrooms. Covered carport for 2 cars and a 3 x 5 m pool with chukum finish."
-    "adicionales": "Lots 15, 52 and 53. 60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels. Reference images (renders)."
+    "descripcion": "Ground floor: living room, dining room, separate kitchen with granite island, guest half bath, a room that can be used as a study, covered terrace and laundry area. Upstairs: 3 bedrooms with full bathrooms. Covered carport for 2 cars and a 3 x 5 m pool with chukum finish. Lots 15, 52 and 53 available. Includes 60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels. Reference images (renders)."
   - "niveles": "2 floors"
     "entrega": "December 2026"
-    "descripcion": "Ground floor: living room, dining room, separate kitchen with granite island, bedroom, guest half bath, covered terrace and laundry area. Upstairs: 3 bedrooms with full bathrooms. Covered carport for 2 cars and a 3 x 5 m pool with chukum finish."
-    "adicionales": "Lot 51. 60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels."
+    "descripcion": "Ground floor: living room, dining room, separate kitchen with granite island, bedroom, guest half bath, covered terrace and laundry area. Upstairs: 3 bedrooms with full bathrooms. Covered carport for 2 cars and a 3 x 5 m pool with chukum finish. Lot 51 available. Includes 60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels."
   - "niveles": "1 floor"
     "entrega": "Pre-sale: 8 months after signing the purchase agreement"
-    "descripcion": "Single-story home: living and dining room with 1.5-height ceiling, kitchen with granite countertops and upper and lower cabinets, 3 bedrooms, 3 full bathrooms plus a guest half bath, laundry area, covered carport for 2 cars and a 2.5 x 5 m pool with chukum finish."
-    "adicionales": "60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels. Photos show a home of the same model; fixtures and equipment may vary."
+    "descripcion": "Single-story home: living and dining room with 1.5-height ceiling, kitchen with granite countertops and upper and lower cabinets, 3 bedrooms, 3 full bathrooms plus a guest half bath, laundry area, covered carport for 2 cars and a 2.5 x 5 m pool with chukum finish. Includes 60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels. Photos show a home of the same model; fixtures and equipment may vary."
   - "niveles": "2 floors"
     "entrega": "Pre-sale: 8 months after signing the purchase agreement"
-    "descripcion": "Ground floor: double-height living room, dining room, kitchen with granite island and cabinetry, bedroom, guest half bath, covered terrace and laundry area. Upstairs: 2 bedrooms with full bathrooms. Covered carport for 2 cars and a 3 x 5 m pool with chukum finish."
-    "adicionales": "340 m² lot. 60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels. Photos show a home of the same model; fixtures and equipment may vary."
+    "descripcion": "Ground floor: double-height living room, dining room, kitchen with granite island and cabinetry, bedroom, guest half bath, covered terrace and laundry area. Upstairs: 2 bedrooms with full bathrooms. Covered carport for 2 cars and a 3 x 5 m pool with chukum finish. Includes 60 x 60 ceramic floors, marble bathroom countertops, single-lever faucets, pre-wiring for air conditioning and solar panels. Photos show a home of the same model; fixtures and equipment may vary."
   "descripcion": |-
     Nadira is a residential gated community in Conkal, north of Mérida, with a guardhouse and controlled access, jogging track, soccer field, half basketball court, kids' playground, a covered terrace with restroom for 40 people, green areas and 30 visitor parking spaces.
 
