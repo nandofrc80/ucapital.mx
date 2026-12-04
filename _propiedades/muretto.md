@@ -12,7 +12,7 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/4R28sDY1C1itbDrDA"
 precio: 0
 precio_desde: true
-entrega: "Etapa 1: julio 2026 · Etapa 2: marzo 2027"
+entrega: "Etapa 1: diciembre 2026 · Etapa 2: marzo 2027"
 resumen: "Conjunto de 70 departamentos de 1 y 2 recámaras en Temozón Norte, cerca de la Universidad Anáhuac Mayab, La Isla y The Harbor. Alberca con solárium, rooftop con bar-grill, sala de proyección, pet park y área de calistenia. Últimas unidades disponibles."
 precios_actualizados: "3 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
@@ -47,7 +47,7 @@ modelos:
     construccion: 61.9
     precio: 1999000
     precio_max: 2150000
-    entrega: "Etapa 1: julio 2026 · Etapa 2: marzo 2027"
+    entrega: "Etapa 1: diciembre 2026 · Etapa 2: marzo 2027"
     disponibles: 7
     descripcion: "Departamento de 58 a 67.62 m² en dos plantas: en el primer nivel sala-comedor, cocina y medio baño; arriba la recámara con baño completo."
     adicionales: "Disponibles: 60, 64 y 68 (61.9 m², $1,999,000), 65 (58 m², $1,999,000) y 63 (67.62 m², $2,150,000) en etapa 1; 41 y 45 (61.9 m², $1,999,000) en etapa 2."
@@ -72,7 +72,7 @@ modelos:
       - "/fotos/muretto/recamara.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "Phase 1: July 2026 · Phase 2: March 2027"
+  "entrega": "Phase 1: December 2026 · Phase 2: March 2027"
   "apartado": "Reserve with $20,000 MXN."
   "enganche": "5% when signing the purchase agreement and the balance on the deed signing date."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
@@ -88,7 +88,7 @@ modelos:
   - "Restrooms in common areas"
   "modelos":
   - "niveles": "Levels 2 and 3 (two floors)"
-    "entrega": "Phase 1: July 2026 · Phase 2: March 2027"
+    "entrega": "Phase 1: December 2026 · Phase 2: March 2027"
     "descripcion": "58 to 67.62 m² two-story apartment: living-dining room, kitchen and half bath on the lower floor; bedroom with full bathroom upstairs."
     "adicionales": "Available: 60, 64 and 68 (61.9 m², $1,999,000 MXN), 65 (58 m², $1,999,000 MXN) and 63 (67.62 m², $2,150,000 MXN) in phase 1; 41 and 45 (61.9 m², $1,999,000 MXN) in phase 2."
   - "niveles": "Level 1"
