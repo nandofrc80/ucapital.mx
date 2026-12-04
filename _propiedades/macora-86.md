@@ -6,13 +6,14 @@ datos_de_ejemplo: false
 orden: 102
 tipo: "Casa"
 estatus: "Preventa"
-zona: "Altabrisa"
+zona: "Santa Rita Cholul"
 privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
+mapa: "https://maps.app.goo.gl/sdkLYzSQm1xkbT4M8"
 precio: 0
 precio_desde: true
 entrega: "Inmediata (lotes 9 y 24) · Marzo 2027 a diciembre 2027"
-resumen: "Privada residencial en la zona de Altabrisa, a 5 minutos de Plaza Altabrisa y cerca del Periférico. Casas de 3 y 4 recámaras con family room y cuarto de servicio, y townhouse de 2 recámaras. Dos casas listas para escriturar. Alberca, cancha de pádel, terraza y juegos infantiles."
+resumen: "Privada residencial en Santa Rita Cholul, zona de Altabrisa, a 5 minutos de Plaza Altabrisa y cerca del Periférico. Casas de 3 y 4 recámaras con family room y cuarto de servicio, y townhouse de 2 recámaras. Dos casas listas para escriturar. Alberca, cancha de pádel, terraza y juegos infantiles."
 precios_actualizados: "3 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (reserva por 10 días) o $50,000 MXN (reserva por 20 días)."
 enganche: "10% de enganche en casas y 20% en el townhouse en preventa; el saldo a la escrituración."
@@ -157,7 +158,7 @@ modelos:
   "apartado": "Reserve with $10,000 MXN (held for 10 days) or $50,000 MXN (held for 20 days)."
   "enganche": "10% down on houses and 20% on the pre-sale townhouse; the balance at the deed signing."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
-  "resumen": "Gated community in the Altabrisa area, 5 minutes from Plaza Altabrisa and close to the ring road. 3- and 4-bedroom homes with family room and maid's room, plus a 2-bedroom townhouse. Two homes ready to close. Pool, padel court, terrace and kids' playground."
+  "resumen": "Gated community in Santa Rita Cholul, in the Altabrisa area, 5 minutes from Plaza Altabrisa and close to the ring road. 3- and 4-bedroom homes with family room and maid's room, plus a 2-bedroom townhouse. Two homes ready to close. Pool, padel court, terrace and kids' playground."
   "amenidades":
   - "24/7 security"
   - "Access control"
@@ -185,13 +186,13 @@ modelos:
     "descripcion": "Ground floor: double-height entry, living room, dining room, kitchen, guest bathroom, bedroom with closet and bathroom, maid's room with bathroom and laundry area, drying patio, storage room and back patio. Upstairs: family room, primary bedroom with walk-in closet and bathroom, and two bedrooms with walk-in closet and bathroom. Covered carport for 2 cars."
     "adicionales": "Corner lot with extra land (337 m²)."
   "descripcion": |-
-    Macora 86 is a residential gated community in the Altabrisa area of northern Mérida, 5 minutes from Plaza Altabrisa and close to the Manuel Berzunza ring road, Uptown, La Isla, The Harbor, Star Médica, CÉNIT Medical Center and Faro del Mayab Hospital.
+    Macora 86 is a residential gated community in Santa Rita Cholul, in the Altabrisa area of northern Mérida, 5 minutes from Plaza Altabrisa and close to the Manuel Berzunza ring road, Uptown, La Isla, The Harbor, Star Médica, CÉNIT Medical Center and Faro del Mayab Hospital.
 
     It offers 24/7 security, access control, a perimeter wall with electric fence, pool, padel court, terrace and kids' playground, with underground power, phone and data lines.
 
     Available homes include a 2-bedroom townhouse and 3- and 4-bedroom houses with family room and maid's room, from 162 to 241 m² of construction. Two of them are ready to close. Homes include granite kitchen countertops, marble bathroom countertops, 60 x 60 ceramic floors, cistern, water tank and LED lighting.
 ---
-Macora 86 es una privada residencial en la zona de Altabrisa, al norte de Mérida, a 5 minutos de Plaza Altabrisa y muy cerca del Periférico, de Uptown, La Isla, The Harbor, Star Médica, CÉNIT Medical Center y el Hospital Faro del Mayab.
+Macora 86 es una privada residencial en Santa Rita Cholul, en la zona de Altabrisa, al norte de Mérida, a 5 minutos de Plaza Altabrisa y muy cerca del Periférico, de Uptown, La Isla, The Harbor, Star Médica, CÉNIT Medical Center y el Hospital Faro del Mayab.
 
 Cuenta con vigilancia 24/7, control de acceso, barda perimetral con cerca electrificada, alberca, cancha de pádel, terraza y juegos infantiles, además de instalación subterránea de electricidad, voz y datos.
 
