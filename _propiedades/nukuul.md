@@ -7,7 +7,7 @@ orden: 105
 tipo: "Casa"
 estatus: "Entrega inmediata"
 zona: "Temozón Norte"
-privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
+privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/CXmCF4e6tMgdJ2dp8"
 precio: 0
