@@ -9,6 +9,7 @@ estatus: "Preventa"
 zona: "Conkal"
 privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
+mapa: "https://maps.app.goo.gl/gEWMMBdQPULNyPar8"
 precio: 0
 precio_desde: true
 entrega: "De abril a septiembre de 2027"
