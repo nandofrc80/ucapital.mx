@@ -6,20 +6,19 @@ datos_de_ejemplo: false
 orden: 73
 tipo: "Casa"
 estatus: "Preventa"
-zona: "Dzityá"
+zona: "Real Montejo"
 privada: "no"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/WezsK3rey3gfeQ4z5"
 precio: 0
 precio_desde: true
 entrega: "Abril 2027"
-resumen: "Casas de 3 recámaras de una y dos plantas a pie de calle en Real Montejo, Dzityá, a 3 minutos del Periférico. Alberca, terraza y cochera techadas como adicionales."
+resumen: "Casas de 3 recámaras de una y dos plantas a pie de calle en Real Montejo, en la zona de Dzityá, a 3 minutos del Periférico. Alberca, terraza y cochera techadas como adicionales."
 precios_actualizados: "2 de diciembre de 2026"
 promociones:
   - texto: "Bono de $75,000 MXN, más 3 aires acondicionados inverter incluidos. Tú eliges cómo usar el bono: carpintería, cancelería, paneles solares, equipamiento y adicionales, gastos de escrituración o descuento directo sobre el precio de la casa, según las condiciones del desarrollo. Los aires se colocan en los espacios que determine el desarrollador y no incluyen instalación. Limitado a 2 casas, sujeto a disponibilidad."
     en: "$75,000 MXN bonus, plus 3 inverter air conditioners included. You choose how to use the bonus: carpentry, window frames, solar panels, fixtures and upgrades, closing costs or a direct discount on the home's price, under the development's terms. The air conditioners go in the spaces the developer determines; installation not included. Limited to 2 homes, subject to availability."
     hasta: "2026-12-31"
-    imagen: /fotos/alzare-7/promo-2026-12.jpg
 apartado: "Aparta con $10,000 MXN por 7 días naturales."
 enganche: "10% a la firma de la promesa, a más tardar 7 días después del apartado (15% si agregas algún adicional)."
 financiamiento: "Crédito bancario (Banamex, BBVA, Banorte, Santander, Scotiabank y otros), Infonavit Total, Cofinavit, Fovissste para Todos, Banjercito (no aplica ISSFAM), Pemex o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -98,7 +97,7 @@ modelos:
   "apartado": "Reserve with $10,000 MXN for 7 calendar days."
   "enganche": "10% when signing the purchase agreement, no later than 7 days after reserving (15% if you add any upgrade)."
   "financiamiento": "Bank mortgage (Banamex, BBVA, Banorte, Santander, Scotiabank and others), Infonavit Total, Cofinavit, Fovissste para Todos, Banjercito (ISSFAM not accepted), Pemex or your own funds. We'll walk you through the options and requirements at no cost."
-  "resumen": "One- and two-story 3-bedroom homes on an open street in Real Montejo, Dzityá, 3 minutes from the ring road. Pool, covered terrace and covered carport available as upgrades."
+  "resumen": "One- and two-story 3-bedroom homes on an open street in Real Montejo, in the Dzityá area, 3 minutes from the ring road. Pool, covered terrace and covered carport available as upgrades."
   "amenidades":
   - "Homes on an open street in Real Montejo"
   - "3 minutes from the ring road"
@@ -112,13 +111,13 @@ modelos:
     "adicionales": "3 x 2.50 m pool with outdoor access to the ground-floor bathroom ($117,500 MXN), covered terrace ($73,500), covered carport ($156,500), kitchen island with granite ($20,500), balcony ($80,500), upper cabinets ($31,500), closets ($29,500 to $51,500 per bedroom) and shower panels ($5,500 to $6,000 each)."
     "entrega": "April 2027"
   "descripcion": |-
-    Alzáre 7 is a new phase of Alzáre Residencial in Real Montejo, Dzityá, about 3 minutes from Mérida's ring road and close to schools, pharmacies, parks and restaurants. The homes face an open street, not a gated community.
+    Alzáre 7 is a new phase of Alzáre Residencial in Real Montejo, in the Dzityá area, about 3 minutes from Mérida's ring road and close to schools, pharmacies, parks and restaurants. The homes face an open street, not a gated community.
 
     There are two 3-bedroom models: one-story (132.6 m²) and two-story (151.5 m², with a ground-floor bedroom), both on lots of about 261 m² with parking for 2 cars. You can add a pool, covered terrace and covered carport, among other upgrades.
 
     14 homes are available, delivering in April 2027. Ask us about visiting the model home.
 ---
-Alzáre 7 es una nueva etapa de Alzáre Residencial en Real Montejo, Dzityá, a unos 3 minutos del Periférico y cerca de escuelas, farmacias, parques y restaurantes. Son casas a pie de calle, no una privada.
+Alzáre 7 es una nueva etapa de Alzáre Residencial en Real Montejo, en la zona de Dzityá, a unos 3 minutos del Periférico y cerca de escuelas, farmacias, parques y restaurantes. Son casas a pie de calle, no una privada.
 
 Hay dos modelos de 3 recámaras: de una planta (132.6 m²) y de dos plantas (151.5 m², con recámara en planta baja), ambos en terrenos de unos 261 m² con cochera para 2 autos. Puedes agregar alberca, terraza techada y cochera techada, entre otros adicionales.
 

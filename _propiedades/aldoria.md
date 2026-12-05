@@ -19,7 +19,6 @@ promociones:
   - texto: "Bono de $75,000 MXN en casas de la Etapa 2.4, más 3 aires acondicionados inverter incluidos. Tú eliges cómo usar el bono: carpintería, cancelería, paneles solares, equipamiento y adicionales, gastos de escrituración o descuento directo sobre el precio de la casa, según las condiciones del desarrollo. Los aires se colocan en los espacios que determine el desarrollador y no incluyen instalación. Limitado a 2 casas, sujeto a disponibilidad."
     en: "$75,000 MXN bonus on Phase 2.4 homes, plus 3 inverter air conditioners included. You choose how to use the bonus: carpentry, window frames, solar panels, fixtures and upgrades, closing costs or a direct discount on the home's price, under the development's terms. The air conditioners go in the spaces the developer determines; installation not included. Limited to 2 homes, subject to availability."
     hasta: "2026-12-31"
-    imagen: /fotos/aldoria/promo-2026-12.jpg
   - texto: "Descuento especial en todas las etapas: pregúntanos por el monto vigente para el modelo que te interesa."
     en: "Special discount across all phases: ask us about the current amount for the model you're interested in."
 apartado: "Aparta con $10,000 MXN (7 días; 3 días en casas con escrituración inmediata)."
