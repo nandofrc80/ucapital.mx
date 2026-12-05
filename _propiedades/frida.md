@@ -196,7 +196,7 @@ modelos:
   precio_max: 4672790
   entrega: Diciembre 2027
   disponibles: 9
-  descripcion: 'Casa con dos recámaras en planta baja y cochera pergolada para 2 autos. 1 recámara, una planta (60 m² techados): $2,418,300. 2 recámaras, una planta (85 m²): $2,632,300. 3 recámaras, dos plantas con sala de TV (125 m²): $2,953,300. 4 recámaras (147 m²): $3,274,300. Incluye alberca y pergolado frontal y trasero. Precios en lotes de 190 m² (9, 10, 11, 12, 26, 27 y 28); lote 13 (308.54 m²) desde $2,974,345 y lote 22 (495.75 m²) desde $3,816,790. Los mismos 9 lotes se pueden construir con el modelo A o C.'
+  descripcion: 'Casa con recámaras en planta baja (dos en las versiones de 2 a 4 recámaras) y cochera pergolada para 2 autos. 1 recámara, una planta (60 m² techados): $2,418,300. 2 recámaras, una planta (85 m²): $2,632,300. 3 recámaras, dos plantas con sala de TV (125 m²): $2,953,300. 4 recámaras (147 m²): $3,274,300. Incluye alberca y pergolado frontal y trasero. Precios en lotes de 190 m² (9, 10, 11, 12, 26, 27 y 28); lote 13 (308.54 m²) desde $2,974,345 y lote 22 (495.75 m²) desde $3,816,790. Los mismos 9 lotes se pueden construir con el modelo A o C.'
   fotos:
   - /fotos/frida/b-fachada-3r-4r.jpg
   - /fotos/frida/b-fachada-1r-2r.jpg
@@ -275,7 +275,7 @@ en:
     descripcion: 'Two-story home with one bedroom and bathroom on the ground floor and the rest upstairs. 2 bedrooms (88 m² under roof): $2,656,000 MXN. 3 bedrooms (114 m²): $2,871,000 MXN. 4 bedrooms (140 m²): $3,086,000 MXN. Includes a pool, front and rear pergolas and parking for 2 cars. Prices on 190 m² lots (9, 10, 11, 12, 26, 27 and 28); lot 13 (308.54 m²) from $3,212,045 MXN and lot 22 (495.75 m²) from $4,054,490 MXN. The same 9 lots can be built with model B or C.'
   - niveles: 1 or 2 floors
     entrega: December 2027
-    descripcion: 'Home with two ground-floor bedrooms and a pergola carport for 2 cars. 1 bedroom, single story (60 m² under roof): $2,418,300 MXN. 2 bedrooms, single story (85 m²): $2,632,300 MXN. 3 bedrooms, two stories with TV room (125 m²): $2,953,300 MXN. 4 bedrooms (147 m²): $3,274,300 MXN. Includes a pool and front and rear pergolas. Prices on 190 m² lots (9, 10, 11, 12, 26, 27 and 28); lot 13 (308.54 m²) from $2,974,345 MXN and lot 22 (495.75 m²) from $3,816,790 MXN. The same 9 lots can be built with model A or C.'
+    descripcion: 'Home with ground-floor bedrooms (two in the 2- to 4-bedroom versions) and a pergola carport for 2 cars. 1 bedroom, single story (60 m² under roof): $2,418,300 MXN. 2 bedrooms, single story (85 m²): $2,632,300 MXN. 3 bedrooms, two stories with TV room (125 m²): $2,953,300 MXN. 4 bedrooms (147 m²): $3,274,300 MXN. Includes a pool and front and rear pergolas. Prices on 190 m² lots (9, 10, 11, 12, 26, 27 and 28); lot 13 (308.54 m²) from $2,974,345 MXN and lot 22 (495.75 m²) from $3,816,790 MXN. The same 9 lots can be built with model A or C.'
   - niveles: 2 floors
     entrega: December 2027
     descripcion: 'Two-story home with all bedrooms upstairs. 2 bedrooms with balcony (123 m²): $2,813,000 MXN. 2 bedrooms with walk-in closet (128 m²): $2,896,000 MXN. 3 bedrooms (139 m²): $3,104,000 MXN. Includes a pool, front and rear pergolas and parking for 2 cars. Prices on 190 m² lots (9, 10, 11, 12, 26, 27 and 28); lot 13 (308.54 m²) from $3,369,045 MXN and lot 22 (495.75 m²) from $4,211,490 MXN. The same 9 lots can be built with model A or B.'
