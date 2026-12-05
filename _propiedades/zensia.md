@@ -8,7 +8,7 @@ tipo: "Casa"
 estatus: "Preventa"
 zona: "Conkal"
 privada: "si"  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
-ciudad: "Conkal, Yucatán"
+ciudad: "Mérida, Yucatán"
 mapa: "https://www.google.com/maps/place/Zensia+Parque+Residencial/@21.0665845,-89.53192,17z"
 precio: 0
 precio_desde: true
