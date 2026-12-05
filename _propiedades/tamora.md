@@ -53,7 +53,7 @@ modelos:
     construccion: 253
     terreno: 300
     estacionamientos: 2
-    precio: 4200000
+    precio: 4380000
     entrega: "Diciembre 2026"
     disponibles: 1
     descripcion: "Planta baja: sala, comedor, cocina separada con isla de granito y barra de 4 m, estudio u oficina que también funciona como cuarto de TV, medio baño de visitas, terraza techada, cuarto de lavado, cochera techada para 2 autos y alberca de 2.5 x 5 m con acabado de chukum e iluminación. Planta alta: recámara principal con clóset vestidor, 2 recámaras con clóset y 3 baños completos. Terreno de 12 x 25 m. Incluye pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, canceles de cristal templado en baños y preparación para paneles solares. Imágenes de la casa: renders."
