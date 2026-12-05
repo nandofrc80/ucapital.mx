@@ -62,10 +62,11 @@ modelos:
     disponibles: 9
     descripcion: "Residencia de 234 m² interiores más 95 m² de terraza (330 m² en total, más 37.5 m² de estacionamiento), con vista al poniente: social room, sala de TV, comedor, cocina, 3 recámaras, flex room, 4.5 baños, plunge pool, terraza, cuarto de lavado y cuarto de servicio. Disponibles las unidades 501, 601, 701, 801, 901, 1001, 1101, 1201 y 1301; el precio sube con el nivel, de $18,100,000 a $19,700,000. Imágenes de referencia (renders)."
     fotos:
-      - "/fotos/aantik/plano-unidad-501.jpg"
       - "/fotos/aantik/recamara.jpg"
       - "/fotos/aantik/bano.jpg"
+      - "/fotos/aantik/torre-elevated.jpg"
       - "/fotos/aantik/rooftop.jpg"
+      - "/fotos/aantik/plano-unidad-501.jpg"
   - nombre: "Residencias oriente"
     niveles: "3 recámaras · niveles 5 a 12"
     recamaras: 3
@@ -79,10 +80,12 @@ modelos:
     disponibles: 7
     descripcion: "Residencias de 3 recámaras con vista al oriente, 4.5 baños, social room, comedor, cocina, plunge pool, terraza, cuarto de lavado y cuarto de servicio; la superficie cambia por nivel (la torre se escalona). Disponibles: 502 (233 m² interiores, $17,100,000), 503 (233 m², $17,300,000), 802 (175 m², $13,500,000), 803 (175 m², $13,700,000), 902 (154 m², $12,300,000), 1102 (228 m², $19,100,000) y 1202 (186 m², $16,400,000). Imágenes de referencia (renders)."
     fotos:
-      - "/fotos/aantik/plano-unidad-902.jpg"
-      - "/fotos/aantik/plano-unidad-1102.jpg"
+      - "/fotos/aantik/torre-elevated.jpg"
       - "/fotos/aantik/recamara.jpg"
       - "/fotos/aantik/bano.jpg"
+      - "/fotos/aantik/sky-bar.jpg"
+      - "/fotos/aantik/plano-unidad-902.jpg"
+      - "/fotos/aantik/plano-unidad-1102.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
   "entrega": "2029 (estimated)"
