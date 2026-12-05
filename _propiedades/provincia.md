@@ -12,7 +12,7 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/Hv4EJMnXtMasxLRT7"
 precio: 0
 precio_desde: true
-entrega: "8 meses a partir de la firma de la promesa de compraventa"
+entrega: "Lote 131: 8 meses a partir de la firma de la promesa · Lote 355: marzo 2027"
 resumen: "Residencias de lujo en Provincia, desarrollo residencial con golf sobre la carretera Mérida–Progreso (km 19.5): casas de 420 y 491 m² de construcción en terrenos de 463 y 584 m², con alberca, recámaras con baño propio y estacionamiento para 4 a 6 autos."
 precios_actualizados: "4 de diciembre de 2026"
 apartado: "Aparta con $150,000 MXN."
@@ -51,7 +51,7 @@ modelos:
     terreno: 584.22
     estacionamientos: 6
     precio: 14000000
-    entrega: "8 meses a partir de la firma de la promesa de compraventa"
+    entrega: "Marzo 2027"
     disponibles: 1
     descripcion: "3 recámaras y estudio, 4 baños completos y 2 medios baños. Planta baja: estacionamiento para hasta 6 autos (3 techados) con acabado de chukum, acceso peatonal independiente con puerta a doble altura, vestíbulo a doble altura con piedra natural, medio baño de visitas, sala y comedor integrados con vista a la alberca, cocina equipada (parrilla, campana, microondas y horno de convección) con carpintería de encino americano, recámara con baño completo, cuarto de servicio o bodega con baño, terraza techada, alberca con chapoteadero y jardín. Planta alta: suite principal con vestidor de casi 20 m², baño tipo spa y balcón, 2 recámaras con vestidor o clóset y baño propio, estancia con vista a la doble altura y baño común. Imágenes de referencia (render y planos)."
     fotos:
@@ -60,7 +60,7 @@ modelos:
       - "/fotos/provincia/lote-355-planta-alta.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "8 months after signing the purchase agreement"
+  "entrega": "Lot 131: 8 months after signing the purchase agreement · Lot 355: March 2027"
   "apartado": "Reserve with $150,000 MXN."
   "enganche": "20% when signing the purchase agreement and the balance on delivery."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
@@ -70,7 +70,7 @@ modelos:
     "entrega": "8 months after signing the purchase agreement"
     "descripcion": "4-bedroom home with 4 full bathrooms and 2 half baths, private pool, appliances included, custom American oak cabinetry and parking for up to 4 cars. Reference image (render)."
   - "niveles": "2 floors"
-    "entrega": "8 months after signing the purchase agreement"
+    "entrega": "March 2027"
     "descripcion": "3 bedrooms plus study, 4 full bathrooms and 2 half baths. Ground floor: parking for up to 6 cars (3 covered) with chukum finish, separate pedestrian entrance with a double-height door, double-height foyer with natural stone, guest half bath, open living and dining room facing the pool, equipped kitchen (cooktop, hood, microwave and convection oven) with American oak cabinetry, bedroom with full bathroom, maid's room or storage with bathroom, covered terrace, pool with wading area and garden. Upstairs: primary suite with a nearly 20 m² walk-in closet, spa-style bathroom and balcony, 2 bedrooms with walk-in or wall closet and private bathroom, a lounge overlooking the double height and a shared bathroom. Reference images (render and floor plans)."
   "descripcion": |-
     Provincia is a golf residential community on the Mérida–Progreso highway, at km 19.5, north of Mérida.
