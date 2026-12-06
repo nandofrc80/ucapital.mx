@@ -491,3 +491,25 @@
   window.addEventListener("load", function () { el.scrollIntoView({ block: "start" }); });
   setTimeout(function () { el.classList.remove("is-compartido"); }, 4000);
 })();
+
+(function () {
+  "use strict";
+  /* Buscador listo para escribir: en computadora (mouse/trackpad), al entrar a la portada o al catálogo
+     el cursor queda en el campo "Busca por desarrollo o modelo" sin tener que darle clic.
+     En celular no se activa para no abrir el teclado encima de la página. */
+  var enfocarBuscador = function () {
+    try {
+      if (!window.matchMedia || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+      if (location.hash) return;
+      var a = document.activeElement;
+      if (a && a !== document.body && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName)) return;
+      var campo = document.querySelector('.buscar-rapido input[type="search"], .filtros__buscar input[type="search"]');
+      if (!campo) return;
+      campo.focus({ preventScroll: true });
+      var n = campo.value.length;
+      try { campo.setSelectionRange(n, n); } catch (e) {}
+    } catch (e) {}
+  };
+  enfocarBuscador();
+  window.addEventListener("pageshow", function (e) { if (e.persisted) enfocarBuscador(); });
+})();
