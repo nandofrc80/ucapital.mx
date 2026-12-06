@@ -89,7 +89,6 @@ modelos:
   fotos:
   - /fotos/hera/rooftop.jpg
   - /fotos/hera/nivel-3-modelo-b.jpg
-  - /fotos/hera/rooftop-render.jpg
   - /fotos/hera/planta-baja.jpg
   - /fotos/hera/nivel-2.jpg
   - /fotos/hera/alberca.jpg
@@ -111,9 +110,9 @@ modelos:
   entrega: Inmediata
   descripcion: 'El modelo más completo: a la distribución del modelo A suma en la azotea una cuarta recámara con baño completo y clóset, rooftop con meseta, tarja e iluminación, y área de lavado. 4 recámaras (una en planta baja), 4.5 baños, comedor de doble altura, family room, terraza techada y alberca. Se entrega con cocina con carpintería completa, parrilla de gas, campana, horno y microondas; clósets en recámaras, clóset de blancos, canceles de baño, muebles bajo lavabo, suavizador, presurizador, servicio eléctrico trifásico y preparación para paneles solares. Disponible en las casas 06, 07, 09 a 14 y 16 (terrenos de 176 a 185 m²).'
   fotos:
-  - /fotos/hera/rooftop-2.jpg
+  - /fotos/hera/rooftop-render.jpg
   - /fotos/hera/nivel-3-modelo-c.jpg
-  - /fotos/hera/rooftop.jpg
+  - /fotos/hera/rooftop-2.jpg
   - /fotos/hera/planta-baja.jpg
   - /fotos/hera/nivel-2.jpg
   - /fotos/hera/closet-vestidor.jpg
