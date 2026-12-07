@@ -1,0 +1,43 @@
+{%- comment -%}
+  Saludo de la tarjeta del hero: a los 1.5 s la tarjeta gira como rodillo y muestra una frase según la hora,
+  el día y la temporada (_data/saludos.yml); a los 6 s regresa al mensaje de la marca. Una vez por visita.
+  No toca la medición (site.js) ni los botones de WhatsApp.
+{%- endcomment -%}
+<script type="application/json" id="saludos-data">{{ site.data.saludos | jsonify }}</script>
+<script>
+(function () {
+  var card = document.querySelector('[data-saludo]'), datos = document.getElementById('saludos-data');
+  if (!card || !datos) return;
+  try { if (sessionStorage.getItem('uc_saludo')) return; sessionStorage.setItem('uc_saludo', '1'); } catch (e) {}
+  var S; try { S = JSON.parse(datos.textContent); } catch (e) { return; }
+  var L = card.getAttribute('data-lang') || 'es';
+  var d = new Date(), h = d.getHours(), mes = d.getMonth() + 1, dia = d.getDate();
+  var franja = h < 6 ? 'madrugada' : h < 12 ? 'manana' : h < 19 ? 'tarde' : 'noche';
+  var hoy = ['domingo', 'lunes', 'martes', 'miercoles', 'jueves', 'viernes', 'sabado'][d.getDay()];
+  var grupo = franja;
+  if (mes === 12 && (dia === 24 || dia === 25)) grupo = 'navidad';
+  else if ((mes === 12 && dia === 31) || (mes === 1 && dia === 1)) grupo = 'anio_nuevo';
+  else if (mes === 12 && Math.random() < 1 / 3) grupo = 'diciembre';
+  else if (franja !== 'madrugada' && S[hoy] && Math.random() < 0.5) grupo = hoy;
+  var lista = S[grupo]; if (!lista || !lista.length) return;
+  var ultima = null; try { ultima = localStorage.getItem('uc_saludo_ult'); } catch (e) {}
+  var ops = lista.filter(function (x) { return x.es[0] !== ultima; }); if (!ops.length) ops = lista;
+  var f = ops[Math.floor(Math.random() * ops.length)];
+  try { localStorage.setItem('uc_saludo_ult', f.es[0]); } catch (e) {}
+  var txt = f[L] || f.es;
+  var t1 = card.querySelector('strong'), t2 = card.querySelector('div > span');
+  if (!t1 || !t2) return;
+  var orig = [t1.textContent, t2.textContent];
+  var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function poner(a, b) {
+    if (quieto) { t1.textContent = a; t2.textContent = b; return; }
+    card.classList.add('rodando');
+    setTimeout(function () {
+      t1.textContent = a; t2.textContent = b;
+      card.classList.remove('rodando'); card.classList.add('llegando');
+      requestAnimationFrame(function () { requestAnimationFrame(function () { card.classList.remove('llegando'); }); });
+    }, 420);
+  }
+  setTimeout(function () { poner(txt[0], txt[1]); setTimeout(function () { poner(orig[0], orig[1]); }, 6000); }, 1500);
+})();
+</script>

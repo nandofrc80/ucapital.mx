@@ -44,12 +44,13 @@ body_class: pagina-inicio
     </div>
     <div class="hero__media">
       <img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="Bright interior of a home in Mérida" fetchpriority="high">
-      <div class="hero__card">
+      <div class="hero__card" data-saludo data-lang="en">
         <img src="{{ '/assets/img/simbolo-navy.png' | relative_url }}" alt="" width="34" height="53">
         <div><strong>With you from search to signing</strong><span>We compare the whole market for you</span></div>
       </div>
     </div>
   </div>
+  {% include saludo.html %}
 </section>
 
 <section class="metrics">

@@ -885,3 +885,10 @@ a.tab { text-decoration: none; text-align: center; display: inline-flex; align-i
 .catalogo--cta { align-items: center; }
 .catalogo--cta p { color: rgba(255,255,255,.82); }
 .catalogo--cta h2 { margin-bottom: 0; }
+
+/* Saludo del hero: la tarjeta gira como rodillo (ver _includes/saludo.html) */
+.hero__card { max-width: 380px; transform: perspective(700px) rotateX(0deg); transition: transform .5s cubic-bezier(.2,.9,.3,1.25), opacity .5s; }
+.hero__card.rodando { transform: perspective(700px) rotateX(90deg); opacity: .35; transition: transform .42s cubic-bezier(.55,0,.75,.2), opacity .42s; }
+.hero__card.llegando { transform: perspective(700px) rotateX(-90deg); opacity: .35; transition: none; }
+@media (max-width: 860px) { .hero__card { max-width: calc(100% - 28px); } }
+@media (prefers-reduced-motion: reduce) { .hero__card { transition: none; } }
