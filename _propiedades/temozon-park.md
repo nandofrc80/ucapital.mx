@@ -21,6 +21,7 @@ financiamiento: Crédito bancario o recursos propios. Te asesoramos sin costo co
 promociones:
 - texto: 'Precio especial con bono de descuento: Indra F-203 en $2,600,000 (antes $2,947,369), Prana F-326 en $2,300,000 (antes $2,632,000) y Lagu A-306 y E-322 en $3,990,000 (antes $4,527,000).'
   en: 'Special price with discount bonus: Indra F-203 at $2,600,000 MXN (was $2,947,369), Prana F-326 at $2,300,000 MXN (was $2,632,000) and Lagu A-306 and E-322 at $3,990,000 MXN (was $4,527,000).'
+  permanente: true  # sin fecha; Nando avisa si termina (dic 2026)
 portada: /fotos/temozon-park/parque.jpg
 fotos:
 - /fotos/temozon-park/parque.jpg

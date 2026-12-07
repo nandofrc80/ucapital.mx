@@ -21,6 +21,7 @@ financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo c
 promociones:
   - texto: "Precio especial en las casas de entrega inmediata (lotes 30 y 42): $7,780,000, antes $8,300,000."
     en: "Special price on the move-in ready homes (lots 30 and 42): $7,780,000, previously $8,300,000."
+    permanente: true  # sin fecha; Nando avisa si termina (dic 2026)
 portada: /fotos/nukuul/fachada-lote-30.jpg
 fotos:
   - /fotos/nukuul/fachada-lote-30.jpg

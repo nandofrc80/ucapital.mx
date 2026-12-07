@@ -18,6 +18,7 @@ precios_actualizados: "2 de diciembre de 2026"
 promociones:
   - texto: "Precio especial de $100,000 menos sobre el precio de lista: $3,450,000 (lista $3,550,000) en la casa 247 y $3,500,000 (lista $3,600,000) en las casas 250 y 251, junto al parque."
     en: "Special price, $100,000 off the list price: $3,450,000 (list $3,550,000) for home 247 and $3,500,000 (list $3,600,000) for homes 250 and 251, next to the park."
+    permanente: true  # sin fecha; Nando avisa si termina (dic 2026)
 apartado: "Aparta con $20,000 MXN (si solicitas la devolución, el reembolso tarda hasta 45 días naturales)."
 enganche: "20% de enganche."
 financiamiento: "Crédito bancario, Infonavit, Cofinavit, Pemex, Banjercito o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
