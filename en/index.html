@@ -11,13 +11,15 @@ body_class: pagina-inicio
 {%- if destacadas.size == 0 %}{% assign destacadas = publicadas %}{% endif -%}
 {%- assign tipos = publicadas | map: "tipo" | uniq | sort -%}
 {%- assign zonas = publicadas | map: "zona" | uniq | sort -%}
+{%- assign n_preventa = publicadas | where: "estatus", "Preventa" -%}
+{%- assign n_inmediata = publicadas | where: "estatus", "Entrega inmediata" -%}
 
 <section class="hero">
   <div class="shell hero__grid">
     <div class="hero__text">
       <p class="eyebrow">U·Capital Real Estate · Mérida, Yucatán, Mexico</p>
       <h1>The home you <em>deserve</em> to live in.</h1>
-      <p class="hero__sub">For families and investors looking for more than just a property. Access to more than 100 developments in Mérida and on the Yucatán coast, one single conversation, and no cost to the buyer.</p>
+      <p class="hero__sub">For families and investors looking for more than just a property. More than 100 properties in Mérida and on the Yucatán coast with up-to-date prices, and one single conversation to compare them.</p>
       <form class="buscar-rapido" action="{{ '/en/propiedades/' | relative_url }}" method="get" role="search">
         {% include icono.html n="buscar" %}
         <input type="search" name="q" list="lista-desarrollos-inicio" autocomplete="off" enterkeyhint="go" placeholder="Search by development or model" aria-label="Search development by name">
@@ -44,7 +46,7 @@ body_class: pagina-inicio
       <img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="Bright interior of a home in Mérida" fetchpriority="high">
       <div class="hero__card">
         <img src="{{ '/assets/img/simbolo-navy.png' | relative_url }}" alt="" width="34" height="53">
-        <div><strong>With you from search to signing</strong><span>At no cost to you</span></div>
+        <div><strong>With you from search to signing</strong><span>We compare the whole market for you</span></div>
       </div>
     </div>
   </div>
@@ -52,10 +54,10 @@ body_class: pagina-inicio
 
 <section class="metrics">
   <div class="shell metrics__grid">
-    <div><strong>100+</strong><span>Developments within reach in Mérida and on the coast</span></div>
-    <div><strong>$0</strong><span>Advisory cost for the buyer</span></div>
-    <div><strong>&lt;5h</strong><span>We answer your request in under 5 hours</span></div>
-    <div><strong>{{ publicadas.size }}</strong><span>Developments listed with up-to-date prices</span></div>
+    <div><strong>{{ publicadas.size }}</strong><span>Properties listed with up-to-date prices</span></div>
+    <div><strong>{{ n_preventa.size }}</strong><span>In pre-sale</span></div>
+    <div><strong>{{ n_inmediata.size }}</strong><span>Move-in ready</span></div>
+    <div><strong>100+</strong><span>Partners: developers and master brokers</span></div>
   </div>
 </section>
 
@@ -65,10 +67,10 @@ body_class: pagina-inicio
     <header class="section__head">
       <div>
         <p class="eyebrow">Featured properties</p>
-        <h2><em>Carefully</em> selected developments.</h2>
+        <h2>What we have <em>available</em> today.</h2>
       </div>
       <div class="section__head-side">
-        <p>Design, location and appreciation potential, evaluated before we present them to you.</p>
+        <p>Each visit shows you three different options. The full catalog has them all, with prices and availability.</p>
       </div>
     </header>
     {% include vitrina.html %}
@@ -126,17 +128,15 @@ body_class: pagina-inicio
 </section>
 
 <section class="section section--navy">
-  <div class="shell catalogo">
+  <div class="shell catalogo catalogo--cta">
     <div>
-      <p class="eyebrow eyebrow--light">Extended catalog</p>
-      <h2>Don't see what <em>you're looking for?</em></h2>
-      <p>We have access to more than 100 developments in Mérida and on the coast. These are just some of them; ask us about any of them.</p>
-      <a class="btn btn--gold" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Hi, I would like information about a development' | url_encode | replace: "+", "%20" }}" target="_blank" rel="noopener">{% include icono.html n="whatsapp" %}Ask about any of them</a>
+      <p class="eyebrow eyebrow--light">Don't see what you're looking for?</p>
+      <h2>If it's not listed, <em>just ask.</em></h2>
     </div>
-    <ul class="catalogo__chips">
-      {%- assign nombres = "Estela Nativa|Aldoria|NAIA|Cumbres Novonorte|Espiga Homes|Gran Bosco|KAUA by Laja|UKUM|OLMOS|Santa Loreto|Livenza|El Origen|Residencial Dzidzil-ha|Campocielo|Nadira|ANURA|PRANA|ETRO|VETA|Pájaro en Piedra|MACORA 86" | split: "|" -%}
-      {%- for n in nombres %}{% assign _pub = publicadas | where: "nombre", n | first %}<li>{% if _pub %}<a href="{{ B | append: _pub.url | relative_url }}">{{ n }}</a>{% else %}{{ n }}{% endif %}</li>{% endfor %}
-    </ul>
+    <div>
+      <p>We work with more than 100 developers and master brokers in Mérida and on the coast. Many projects aren't on the site yet: tell us what you're looking for and we'll tell you what's available.</p>
+      <a class="btn btn--gold" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Hi, I would like information about a development I did not see on the site' | url_encode | replace: "+", "%20" }}" target="_blank" rel="noopener">{% include icono.html n="whatsapp" %}Ask about any development</a>
+    </div>
   </div>
 </section>
 

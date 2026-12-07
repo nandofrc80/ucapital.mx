@@ -15,7 +15,7 @@ alt: "/en/propiedades/"
   <div class="shell">
     <p class="eyebrow">Propiedades</p>
     <h1>Encuentra tu <em>próximo hogar</em> en Mérida.</h1>
-    <p>Una selección de desarrollos que conocemos a fondo. Si no ves lo que buscas, escríbenos: tenemos acceso a más de 100 proyectos.</p>
+    <p>Una selección de desarrollos que conocemos a fondo. Si no ves lo que buscas, escríbenos: trabajamos con más de 100 desarrolladoras y master brokers.</p>
     <nav class="busquedas" aria-label="Búsquedas populares">
       {%- assign _ls = site.listados | sort: "orden" -%}
       {%- for x in _ls %}<a class="chip-btn" href="{{ x.url | relative_url }}">{{ x.corto | default: x.titulo }}</a>{% endfor %}
@@ -30,6 +30,7 @@ alt: "/en/propiedades/"
       <button type="button" class="tab" data-cat="Casa">Casas</button>
       <button type="button" class="tab" data-cat="Departamento">Departamentos</button>
       <button type="button" class="tab" data-cat="Terreno">Terrenos</button>
+      <a class="tab" href="{{ '/casas-y-departamentos-en-la-playa-yucatan/' | relative_url }}">Playa</a>
     </div>
     <form class="filtros" data-filtros>
       {% include buscar-nombre.html lista=publicadas %}
@@ -45,7 +46,7 @@ alt: "/en/propiedades/"
     </form>
     <div class="resultados-bar">
   <p class="resultados" data-resultados aria-live="polite">{{ publicadas.size }} propiedades</p>
-      <label class="ordenar"><span>Ordenar</span><select data-ordenar><option value="az" selected>Nombre (A–Z)</option><option value="">Recomendadas</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select></label>
+      <label class="ordenar"><span>Ordenar</span><select data-ordenar><option value="" selected>Recomendadas</option><option value="az">Nombre (A–Z)</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select></label>
     </div>
     <div class="grid" data-grid>
       {%- for p in publicadas %}

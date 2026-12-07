@@ -9,13 +9,15 @@ alt: "/en/"
 {%- if destacadas.size == 0 %}{% assign destacadas = publicadas %}{% endif -%}
 {%- assign tipos = publicadas | map: "tipo" | uniq | sort -%}
 {%- assign zonas = publicadas | map: "zona" | uniq | sort -%}
+{%- assign n_preventa = publicadas | where: "estatus", "Preventa" -%}
+{%- assign n_inmediata = publicadas | where: "estatus", "Entrega inmediata" -%}
 
 <section class="hero">
   <div class="shell hero__grid">
     <div class="hero__text">
       <p class="eyebrow">U·Capital Inmobiliaria · Mérida, Yucatán</p>
       <h1>El hogar que <em>mereces</em> vivir.</h1>
-      <p class="hero__sub">Para familias e inversionistas que buscan más que una propiedad. Acceso a más de 100 desarrollos en Mérida y la costa yucateca, una sola conversación y cero costo para el comprador.</p>
+      <p class="hero__sub">Para familias e inversionistas que buscan más que una propiedad. Más de 100 propiedades en Mérida y la costa yucateca con precios al día, y una sola conversación para compararlas.</p>
       <form class="buscar-rapido" action="{{ '/propiedades/' | relative_url }}" method="get" role="search">
         {% include icono.html n="buscar" %}
         <input type="search" name="q" list="lista-desarrollos-inicio" autocomplete="off" enterkeyhint="go" placeholder="Busca por desarrollo o modelo" aria-label="Buscar desarrollo por nombre">
@@ -42,7 +44,7 @@ alt: "/en/"
       <img src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="Interior luminoso de una residencia en Mérida" fetchpriority="high">
       <div class="hero__card">
         <img src="{{ '/assets/img/simbolo-navy.png' | relative_url }}" alt="" width="34" height="53">
-        <div><strong>Te acompañamos de la búsqueda a la firma</strong><span>Sin ningún costo para ti</span></div>
+        <div><strong>Te acompañamos de la búsqueda a la firma</strong><span>Comparamos la oferta completa por ti</span></div>
       </div>
     </div>
   </div>
@@ -50,10 +52,10 @@ alt: "/en/"
 
 <section class="metrics">
   <div class="shell metrics__grid">
-    <div><strong>100+</strong><span>Desarrollos a tu alcance en Mérida y la costa</span></div>
-    <div><strong>$0</strong><span>Costo de asesoría para el comprador</span></div>
-    <div><strong>&lt;5h</strong><span>Respondemos tu solicitud en menos de 5 horas</span></div>
-    <div><strong>{{ publicadas.size }}</strong><span>Desarrollos publicados con precios al día</span></div>
+    <div><strong>{{ publicadas.size }}</strong><span>Propiedades publicadas con precios al día</span></div>
+    <div><strong>{{ n_preventa.size }}</strong><span>En preventa</span></div>
+    <div><strong>{{ n_inmediata.size }}</strong><span>Con entrega inmediata</span></div>
+    <div><strong>100+</strong><span>Socios comerciales: desarrolladoras y master brokers</span></div>
   </div>
 </section>
 
@@ -63,10 +65,10 @@ alt: "/en/"
     <header class="section__head">
       <div>
         <p class="eyebrow">Propiedades destacadas</p>
-        <h2>Desarrollos <em>cuidadosamente</em> seleccionados.</h2>
+        <h2>Lo que hoy tenemos <em>disponible</em>.</h2>
       </div>
       <div class="section__head-side">
-        <p>Diseño, ubicación y plusvalía, evaluados antes de presentártelos.</p>
+        <p>En cada visita te mostramos tres opciones distintas. En el catálogo están todas, con precios y disponibilidad.</p>
       </div>
     </header>
     {% include vitrina.html %}
@@ -142,17 +144,15 @@ alt: "/en/"
 </section>
 
 <section class="section section--navy">
-  <div class="shell catalogo">
+  <div class="shell catalogo catalogo--cta">
     <div>
-      <p class="eyebrow eyebrow--light">Catálogo ampliado</p>
-      <h2>¿No ves lo que <em>buscas?</em></h2>
-      <p>Tenemos acceso a más de 100 desarrollos en Mérida y la costa. Estos son algunos de ellos; pregúntanos por cualquiera.</p>
-      <a class="btn btn--gold" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Hola, quiero información de un desarrollo' | url_encode | replace: "+", "%20" }}" target="_blank" rel="noopener">{% include icono.html n="whatsapp" %}Pregunta por cualquiera</a>
+      <p class="eyebrow eyebrow--light">¿No ves lo que buscas?</p>
+      <h2>Si no está publicado, <em>pregúntanos.</em></h2>
     </div>
-    <ul class="catalogo__chips">
-      {%- assign nombres = "Estela Nativa|Aldoria|NAIA|Cumbres Novonorte|Espiga Homes|Gran Bosco|KAUA by Laja|UKUM|OLMOS|Santa Loreto|Livenza|El Origen|Residencial Dzidzil-ha|Campocielo|Nadira|ANURA|PRANA|ETRO|VETA|Pájaro en Piedra|MACORA 86" | split: "|" -%}
-      {%- for n in nombres %}{% assign _pub = publicadas | where: "nombre", n | first %}<li>{% if _pub %}<a href="{{ B | append: _pub.url | relative_url }}">{{ n }}</a>{% else %}{{ n }}{% endif %}</li>{% endfor %}
-    </ul>
+    <div>
+      <p>Trabajamos con más de 100 desarrolladoras y master brokers en Mérida y la costa. Muchos proyectos todavía no están en la página: cuéntanos qué buscas y te decimos qué hay.</p>
+      <a class="btn btn--gold" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Hola, quiero información de un desarrollo que no vi en la página' | url_encode | replace: "+", "%20" }}" target="_blank" rel="noopener">{% include icono.html n="whatsapp" %}Pregunta por cualquier desarrollo</a>
+    </div>
   </div>
 </section>
 

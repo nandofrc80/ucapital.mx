@@ -1,0 +1,54 @@
+# Reglas de la auditoría automática (_scripts/auditoria.py). Se puede editar sin tocar el código.
+
+# Días máximos sin actualizar precios antes de avisar
+dias_precios: 30
+
+# Fichas que pueden tener lista de precios antigua (regla de Arkum: proyectos en construcción con lista vigente)
+sin_aviso_precios: [fiora-residencial, via-mareka, casa-alba-tres-lunas]
+
+# Palabras que nunca deben aparecer en una ficha publicada (bonos para asesores, socios, desarrolladoras).
+# La búsqueda no distingue mayúsculas ni acentos.
+prohibidas:
+  - "bono para el asesor"
+  - "bono al asesor"
+  - "bonos para asesores"
+  - "comisión para el asesor"
+  - "zenna"
+  - "amg desarrollos"
+  - "rahm capital"
+  - "concepto master broker"
+  - "edifor"
+  - "olea desarrolladores"
+  - "grupo promid"
+  - "urbaz"
+  - "trano"
+  - "tribu real estate"
+  - "calume"
+  - "arkum"
+  - "inversa"
+  - "noord"
+  - "taktic"
+  - "kavana"
+  - "buenvi"
+  - "in town"
+  - "soares capital"
+
+# Excepciones aprobadas por Nando (archivo: [palabras permitidas en ese archivo])
+excepciones:
+  olisea: ["nodox"]
+  el-origen: ["p11"]
+
+# Pisos que prometen los anuncios de Google Ads. Si una cifra baja de su piso, la auditoría falla
+# y hay que avisar al proyecto de Google Ads para corregir el anuncio.
+pisos_anuncios:
+  - nombre: "Propiedades en preventa (anuncio: +60 en preventa)"
+    estatus: "Preventa"
+    minimo: 60
+  - nombre: "Departamentos en Temozón Norte (anuncio: +20 deptos)"
+    tipo: "Departamento"
+    zona: "Temozón Norte"
+    minimo: 20
+  - nombre: "Casas en Conkal (anuncio: +15 casas nuevas)"
+    tipo: "Casa"
+    zona: "Conkal"
+    minimo: 15

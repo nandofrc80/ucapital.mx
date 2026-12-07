@@ -11,7 +11,7 @@
   --navy-2: #1C2A45;
   --navy-bg: #0F1A2E;
   --gold: #B89968;
-  --gold-dark: #8E7247;
+  --gold-dark: #846841; /* 4.6:1 sobre crema (WCAG AA texto pequeño) */
   --gold-soft: #EFE6D6;
   --ink: #1B2333;
   --ink-soft: #5E6675;
@@ -878,3 +878,10 @@ p { margin: 0 0 1em; }
 .ficha__share { margin-top: 14px; font-size: .88rem; padding: 7px 16px; }
 .ficha__share svg { width: 16px; height: 16px; color: currentColor; }
 .modelo.is-compartido { box-shadow: 0 0 0 2px var(--gold), var(--shadow); }
+
+/* Pestaña que es enlace (Playa en el catálogo) */
+a.tab { text-decoration: none; text-align: center; display: inline-flex; align-items: center; justify-content: center; }
+/* Banda "¿No ves lo que buscas?" */
+.catalogo--cta { align-items: center; }
+.catalogo--cta p { color: rgba(255,255,255,.82); }
+.catalogo--cta h2 { margin-bottom: 0; }

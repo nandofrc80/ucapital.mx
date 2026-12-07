@@ -17,7 +17,7 @@ body_class: pagina-catalogo
   <div class="shell">
     <p class="eyebrow">Properties</p>
     <h1>Find your <em>next home</em> in Mérida.</h1>
-    <p>A selection of developments we know inside and out. If you don't see what you're looking for, message us: we have access to more than 100 projects. All prices are in Mexican pesos (MXN).</p>
+    <p>A selection of developments we know inside and out. If you don't see what you're looking for, message us: we work with more than 100 developers and master brokers. All prices are in Mexican pesos (MXN).</p>
   </div>
 </section>
 
@@ -43,7 +43,7 @@ body_class: pagina-catalogo
     </form>
     <div class="resultados-bar">
   <p class="resultados" data-resultados aria-live="polite">{{ publicadas.size }} properties</p>
-      <label class="ordenar"><span>Sort</span><select data-ordenar><option value="az" selected>Name (A–Z)</option><option value="">Recommended</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label>
+      <label class="ordenar"><span>Sort</span><select data-ordenar><option value="" selected>Recommended</option><option value="az">Name (A–Z)</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label>
     </div>
     <div class="grid" data-grid>
       {%- for p in publicadas %}

@@ -1,0 +1,16 @@
+# Auditoría automática del sitio: corre al publicar y cada lunes. Si encuentra errores, la revisión
+# queda en rojo y GitHub manda un correo. El reporte se ve en Actions → Auditoría → Summary.
+name: Auditoría
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 14 * * 1"   # lunes 8:17 a. m. hora de Mérida
+  workflow_dispatch:
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyyaml
+      - run: python3 _scripts/auditoria.py
