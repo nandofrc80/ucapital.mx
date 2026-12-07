@@ -18,22 +18,24 @@ alt: "/en/"
       <p class="eyebrow">U·Capital Inmobiliaria · Mérida, Yucatán</p>
       <h1>El hogar que <em>mereces</em> vivir.</h1>
       <p class="hero__sub">Para familias e inversionistas que buscan más que una propiedad. Más de 100 propiedades en Mérida y la costa yucateca con precios al día, y una sola conversación para compararlas.</p>
-      <form class="buscar-rapido" action="{{ '/propiedades/' | relative_url }}" method="get" role="search">
-        {% include icono.html n="buscar" %}
-        <input type="search" name="q" list="lista-desarrollos-inicio" autocomplete="off" enterkeyhint="go" placeholder="Busca por desarrollo o modelo" aria-label="Buscar desarrollo por nombre">
-        <datalist id="lista-desarrollos-inicio">{% assign _todas = site.propiedades | where_exp: "p", "p.publicado != false" | map: "nombre" | uniq | sort %}{% for n in _todas %}<option value="{{ n }}">{% endfor %}</datalist>
-        <button type="submit" class="buscar-rapido__btn" aria-label="Buscar desarrollo por nombre">{% include icono.html n="flecha" %}</button>
-      </form>
-      <form class="buscador" action="{{ '/propiedades/' | relative_url }}" method="get" role="search">
-        <label><span>Tipo</span>
-          <select name="tipo"><option value="">Todos</option>{% for t in tipos %}<option>{{ t }}</option>{% endfor %}</select>
-        </label>
-        <label><span>Zona</span>
-          <select name="zona"><option value="">Todas</option>{% for z in zonas %}<option>{{ z }}</option>{% endfor %}</select>
-        </label>
-        {% include filtro-precio.html modo="buscador" %}
-        <button class="btn btn--navy" type="submit">Buscar</button>
-      </form>
+      <div class="hero__busqueda">
+        <form class="buscar-rapido" action="{{ '/propiedades/' | relative_url }}" method="get" role="search">
+          {% include icono.html n="buscar" %}
+          <input type="search" name="q" list="lista-desarrollos-inicio" autocomplete="off" enterkeyhint="go" placeholder="Busca por desarrollo o modelo" aria-label="Buscar desarrollo por nombre">
+          <datalist id="lista-desarrollos-inicio">{% assign _todas = site.propiedades | where_exp: "p", "p.publicado != false" | map: "nombre" | uniq | sort %}{% for n in _todas %}<option value="{{ n }}">{% endfor %}</datalist>
+          <button type="submit" class="buscar-rapido__btn" aria-label="Buscar desarrollo por nombre">{% include icono.html n="flecha" %}</button>
+        </form>
+        <form class="buscador" action="{{ '/propiedades/' | relative_url }}" method="get" role="search">
+          <label><span>Tipo</span>
+            <select name="tipo"><option value="">Todos</option>{% for t in tipos %}<option>{{ t }}</option>{% endfor %}</select>
+          </label>
+          <label><span>Zona</span>
+            <select name="zona"><option value="">Todas</option>{% for z in zonas %}<option>{{ z }}</option>{% endfor %}</select>
+          </label>
+          {% include filtro-precio.html modo="buscador" %}
+          <button class="btn btn--navy" type="submit">Buscar</button>
+        </form>
+      </div>
       <div class="hero__trust">
         <span>{% include icono.html n="check" %}Asesoría sin costo</span>
         <span>{% include icono.html n="check" %}Sin ligas a un solo desarrollador</span>
@@ -72,6 +74,8 @@ alt: "/en/"
         <p>En cada visita te mostramos tres opciones distintas. En el catálogo están todas, con precios y disponibilidad.</p>
       </div>
     </header>
+    <div class="busqueda-movil" id="busqueda-movil"></div>
+    <script>(function(){var b=document.querySelector('.hero__busqueda'),d=document.getElementById('busqueda-movil');if(!b||!d||!window.matchMedia)return;var casa=b.parentNode,sig=b.nextElementSibling,mq=window.matchMedia('(max-width: 860px)');function f(){if(mq.matches){d.appendChild(b)}else{casa.insertBefore(b,sig)}}f();if(mq.addEventListener){mq.addEventListener('change',f)}else{mq.addListener(f)}})();</script>
     {% include vitrina.html %}
   </div>
 </section>
