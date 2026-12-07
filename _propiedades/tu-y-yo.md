@@ -15,12 +15,8 @@ precio_desde: true
 entrega: "Verano 2028"
 resumen: "Edificio de 24 departamentos en Temozón Norte con lofts y departamentos de 1 y 2 recámaras, elevador, recepción y amenidades de hotel boutique: piscina y bar en el rooftop, café bar, coworking, private lounge, cardio fitness y gaming room."
 precios_actualizados: "2 de diciembre de 2026"
-promociones:
-  - texto: "Buen Mes: tu departamento equipado y amueblado incluido, con 10% de enganche y 90% contra entrega. Válido para apartados del 12 de noviembre al 1 de diciembre de 2026, firmando a más tardar el 15 de diciembre."
-    en: "Buen Mes promo: your apartment equipped and furnished at no extra cost, with 10% down and 90% at delivery. Valid for reservations from November 12 to December 1, 2026, signing no later than December 15."
-    hasta: "2026-12-01"
 apartado: "Aparta con $10,000 MXN (si solicitas la devolución, el reembolso tarda hasta 65 días naturales)."
-enganche: "20% de enganche y el saldo contra entrega. Con la promoción vigente: 10% de enganche y 90% contra entrega."
+enganche: "20% de enganche y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/tu-y-yo/01-fachada.jpg
 fotos:
@@ -101,7 +97,7 @@ modelos:
 "en":
   "entrega": "Summer 2028"
   "apartado": "Reserve with $10,000 MXN (if you request a refund, it takes up to 65 calendar days)."
-  "enganche": "20% down payment, balance at delivery. With the current promotion: 10% down and 90% at delivery."
+  "enganche": "20% down payment, balance at delivery."
   "financiamiento": "Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost."
   "resumen": "A 24-unit building in Temozón Norte with lofts and one- and two-bedroom apartments, elevator, reception and boutique-hotel amenities: rooftop pool and bar, café bar, coworking, private lounge, cardio fitness and gaming room."
   "amenidades":
