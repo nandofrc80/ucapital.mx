@@ -77,7 +77,7 @@ body_class: pagina-inicio
       </div>
     </header>
     <div class="busqueda-movil" id="busqueda-movil"></div>
-    <script>(function(){var b=document.querySelector('.hero__busqueda'),d=document.getElementById('busqueda-movil');if(!b||!d||!window.matchMedia)return;var casa=b.parentNode,sig=b.nextElementSibling,mq=window.matchMedia('(max-width: 860px)');function f(){if(mq.matches){d.appendChild(b)}else{casa.insertBefore(b,sig)}}f();if(mq.addEventListener){mq.addEventListener('change',f)}else{mq.addListener(f)}})();</script>
+    <script>(function(){var b=document.querySelector('.hero__busqueda'),d=document.getElementById('busqueda-movil');if(!b||!d||!window.matchMedia)return;var casa=b.parentNode,sig=b.nextElementSibling,mq=window.matchMedia('(max-width: 860px)');function f(){var m=mq.matches;if(m&&b.parentNode!==d){d.appendChild(b)}else if(!m&&b.parentNode!==casa){casa.insertBefore(b,sig)}}f();if(mq.addEventListener){mq.addEventListener('change',f)}else if(mq.addListener){mq.addListener(f)}window.addEventListener('resize',f)})();</script>
     {% include vitrina.html %}
   </div>
 </section>
