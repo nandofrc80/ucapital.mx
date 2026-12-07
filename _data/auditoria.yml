@@ -33,6 +33,8 @@ prohibidas:
   - "in town"
   - "soares capital"
 
+# Promociones sin fecha que sí son permanentes: agregar en la ficha la línea  permanente: true
+
 # Excepciones aprobadas por Nando (archivo: [palabras permitidas en ese archivo])
 excepciones:
   olisea: ["nodox"]

@@ -61,6 +61,8 @@ for f in sorted(glob.glob("_propiedades/*.md")):
     # Promociones
     for p in d.get("promociones") or []:
         h = p.get("hasta")
+        if not h and p.get("permanente"):
+            continue
         if not h:
             avisos.append(f"**{nombre}**: tiene una promoción sin fecha de vencimiento; confirmar si sigue vigente.")
         else:
