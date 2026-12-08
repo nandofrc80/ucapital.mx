@@ -5,13 +5,13 @@ titulo: "¿Por qué Mérida? Los datos detrás de la ciudad que todos están con
 titulo_corto: "¿Por qué Mérida? Los datos para decidir"
 categoria: "Vivir en Mérida"
 descripcion: "Si estás evaluando a qué ciudad mudarte, aquí están las cifras públicas sobre seguridad, crecimiento, empleo, inversión, universidades y plusvalía, y lo que no cabe en una tabla: playa, cenotes, zonas mayas y cocina. Cada dato con su fuente."
-edicion: "noviembre 2026"
+edicion: "diciembre 2026"
 lectura: 9
 cifras:
   - ["2", "homicidios por cada 100 mil habitantes en Yucatán en 2025, la tasa más baja del país"]
   - ["34%", "de los adultos en Mérida se siente inseguro, contra 58.1% del promedio nacional"]
   - ["+98%", "subió el índice de precios de la vivienda en Yucatán entre 2017 y 2025"]
-relacionadas: [cenotes-cerca-de-merida, temozon-norte, cholul-y-conkal, dzitya, donde-conviene-rentar, rumores-noviembre-2026]
+relacionadas: [cenotes-cerca-de-merida, temozon-norte, cholul-y-conkal, dzitya, donde-conviene-rentar, rumores-diciembre-2026, playas-cerca-de-merida]
 ---
 
 Cada semana platicamos con familias que están decidiendo dónde vivir: ¿qué ciudad, qué estado, qué zona? La respuesta depende de cada quien, pero la decisión es mejor con datos. Aquí juntamos lo que dicen las fuentes públicas más recientes, sin adornos, y también lo que conviene tener en cuenta.
@@ -73,7 +73,7 @@ Además de la Universidad Autónoma de Yucatán (UADY), en Mérida tienen campus
 
 ## 5. Vivienda: todavía más accesible que otras grandes ciudades
 
-El índice de precios de la vivienda de la Sociedad Hipotecaria Federal para Yucatán pasó de 100 a 198.2 puntos entre 2017 y el tercer trimestre de 2025: los precios prácticamente se duplicaron.[^shf] La consultora Tinsa estima que en la zona metropolitana de Mérida la vivienda subió 11% en el último año.[^tinsa]
+El índice de precios de la vivienda de la Sociedad Hipotecaria Federal para Yucatán pasó de 100 a 198.2 puntos entre 2017 y el tercer trimestre de 2025: los precios prácticamente se duplicaron.[^shf] Al cierre del tercer trimestre de 2026, el precio promedio de una vivienda en el estado llegó a 2 millones 56,945 pesos, por arriba del promedio nacional de 1 millón 977,228 pesos.[^expansion-shf] La consultora Tinsa estima que en la zona metropolitana de Mérida la vivienda subió 11% en el último año.[^tinsa]
 
 Aun así, el punto de entrada sigue siendo menor que en otras capitales. Con datos de anuncios de enero de 2026, el precio pedido por metro cuadrado rondaba:[^gpg]
 
@@ -130,6 +130,7 @@ Mérida combina la tasa de homicidios más baja del país, la playa, la cultura 
 [^energia]: The Yucatán Times, "Can Yucatán Attract Data Center Investments? Energy Bottlenecks Pose Major Hurdles", septiembre de 2026. <https://theyucatantimes.com/2026/09/can-yucatan-attract-data-center-investments-energy-bottlenecks-pose-major-hurdles/>
 [^universidades]: Mextudia, "Universidades en Mérida". <https://mextudia.com/en-tu-ciudad/universidades-en-merida/>
 [^shf]: Por Esto!, "Precio de la vivienda en Yucatán se disparó 98.2% en ocho años", 23 de febrero de 2026, con el índice de la Sociedad Hipotecaria Federal. <https://www.poresto.com/yucatan/merida/2026/2/23/precio-de-la-vivienda-en-yucatan-se-disparo-982-en-ocho-anos-el-boom-inmobiliario-crece-y-miles-de-familias-quedan-sin-acceso-a-una-propiedad.html>
+[^expansion-shf]: Expansión Obras, "Yucatán construye más casas que nunca, pero los sueldos locales no alcanzan para comprarlas", 20 de noviembre de 2026, con cifras de la Sociedad Hipotecaria Federal. <https://obras.expansion.mx/inmobiliario/2026/11/20/yucatan-crecimiento-inmobiliario-vivienda-salarios-precios>
 [^tinsa]: El Cronista México, "Mérida encarece la vivienda 11% anual mientras crece la llegada de nuevos residentes", 7 de octubre de 2026, con datos de Tinsa México. <https://www.cronista.com/mexico/finanzas-economia/merida-encarece-la-vivienda-11-anual-mientras-crece-la-llegada-de-nuevos-residentes/>
 [^gpg]: Global Property Guide, "Mexico's Residential Property Market Analysis 2026" (precios pedidos por m², enero de 2026). <https://www.globalpropertyguide.com/latin-america/mexico/price-history>
 [^imss]: Por Esto!, "Yucatán pierde 2 mil 262 empleos formales en cinco meses", 12 de julio de 2026. <https://www.poresto.com/yucatan/2026/7/12/yucatan-pierde-2-mil-262-empleos-formales-en-cinco-meses-y-se-coloca-entre-las-tres-entidades-con-peor-desempeno-laboral-del-pais.html>
