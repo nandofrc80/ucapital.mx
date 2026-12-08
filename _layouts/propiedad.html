@@ -192,6 +192,14 @@ body_class: pagina-propiedad
 </section>
 {%- endif %}
 
+{%- comment -%} Barra fija de WhatsApp en celular: aparece cuando el botón de la ficha sale de la pantalla.
+  Va dentro de .ficha__movil para que el contacto se mida con origen "ficha" (regla del proyecto de Google Ads). {%- endcomment %}
+<div class="ficha__movil ficha__barra" data-barra>
+  <div class="ficha__barra-precio"><small>{{ p.nombre }}</small><p class="precio">{% include precio.html p=p monto=st_precio %}</p></div>
+  <a class="btn btn--wa" href="{{ wa_url }}" target="_blank" rel="noopener">{% include icono.html n="whatsapp" %}WhatsApp</a>
+</div>
+<script>(function(){var b=document.querySelector('[data-barra]'),c=document.querySelector('.ficha__main > .ficha__movil');if(!b||!c||!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){var r=e[0],fuera=!r.isIntersecting&&r.boundingClientRect.top<0&&r.boundingClientRect.height>0;b.classList.toggle('is-on',fuera);document.body.classList.toggle('con-barra',fuera)}).observe(c)})();</script>
+
 <div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="{{ T.galeria_de }} {{ p.nombre }}">
   <button type="button" class="lightbox__close" data-lightbox-close aria-label="{{ T.cerrar }}">{% include icono.html n="cerrar" %}</button>
   <button type="button" class="lightbox__prev" data-lightbox-prev aria-label="{{ T.anterior }}">{% include icono.html n="flecha-izq" %}</button>

@@ -901,3 +901,21 @@ a.tab { text-decoration: none; text-align: center; display: inline-flex; align-i
   .hero__media { order: 4; } .hero__busqueda { order: 5; } .hero__trust { order: 6; margin-top: 22px; }
   .busqueda-movil .hero__busqueda { margin: 8px 0 30px; }
 }
+
+/* Barra fija de WhatsApp en fichas (celular) y un solo botón flotante */
+.ficha__barra { display: none; }
+@media (max-width: 860px) {
+  .ficha__movil.ficha__barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; margin: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--white); border-top: 1px solid var(--line); box-shadow: 0 -8px 24px -12px rgba(15,26,46,.25); transform: translateY(110%); transition: transform .3s ease; }
+  .ficha__barra.is-on { transform: none; }
+  .ficha__barra-precio { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .ficha__barra-precio small { font-size: .74rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ficha__barra .precio { margin: 0; white-space: nowrap; }
+  .ficha__barra .precio__monto { font-size: 1.25rem; }
+  .ficha__barra .precio__desde, .ficha__barra .precio__mon { font-size: .66rem; }
+  .ficha__barra .btn { flex: none; padding: 12px 18px; }
+  .pagina-propiedad .footer { padding-bottom: 84px; }
+  body.con-barra .wa-float { bottom: 86px; }
+  body.con-barra .asis__panel { bottom: 150px; }
+  .asis__teaser { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) { .ficha__movil.ficha__barra { transition: none; } }
