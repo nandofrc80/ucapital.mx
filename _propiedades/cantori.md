@@ -13,10 +13,10 @@ mapa: "https://maps.app.goo.gl/HbrygE9kUiGmQweCA"
 precio: 0
 precio_desde: true
 entrega: "Diciembre 2028"
-resumen: "Privada de 372 lotes residenciales sobre la Avenida Cumbres, en Sitpach, todos con orientación norte-sur. Casa club con alberca y canal de nado, rooftop bar, cine lounge, gimnasio, canchas de pádel y parques. Lotes de 190 a 543 m² con 25 mensualidades fijas sin intereses."
-precios_actualizados: "23 de noviembre de 2026"
+resumen: "Privada de 372 lotes residenciales sobre la Avenida Cumbres, en Sitpach, todos con orientación norte-sur. Casa club con alberca y canal de nado, rooftop bar, cine lounge, gimnasio, canchas de pádel y parques. Lotes de 176 a 543 m² con 24 mensualidades fijas sin intereses."
+precios_actualizados: "7 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
-enganche: "Plan a 25 meses sin intereses: en lotes tipo, 10% de enganche y 25 mensualidades fijas de $5,999; en lotes frente a amenidades, 15% de enganche y 25 mensualidades fijas de $8,999. El saldo se paga al escriturar. De contado ($4,000 por m²): 80% a la firma y 20% contra entrega."
+enganche: "Plan a 24 meses sin intereses: en lotes tipo, 10% de enganche y 24 mensualidades fijas de $5,999; en lotes frente a amenidades, 15% de enganche y 24 mensualidades fijas de $8,999. El saldo se paga al escriturar. De contado ($4,000 por m²): 80% a la firma y 20% contra entrega."
 financiamiento: "Recursos propios. Te asesoramos sin costo con el plan de pagos que más te convenga."
 portada: /fotos/cantori/acceso.jpg
 fotos:
@@ -50,13 +50,13 @@ amenidades:
 modelos:
   - nombre: "Tipo"
     niveles: "Frente de 8 a 12.6 m"
-    terreno: 190.68
+    terreno: 176.36
     terreno_max: 293.18
-    precio: 762720
+    precio: 705440
     precio_max: 1172720
     entrega: "Diciembre 2028"
-    disponibles: 180
-    descripcion: "Lotes de 190.68 a 293.18 m², la mayoría de 200 a 235 m². Precio de contado a $4,000 por m²; a 25 meses sin intereses ($4,450 por m²), desde $848,526, con 10% de enganche y mensualidades fijas de $5,999."
+    disponibles: 181
+    descripcion: "Lotes de 176.36 a 293.18 m², la mayoría de 200 a 235 m². Precio de contado a $4,000 por m²; a 24 meses sin intereses ($4,450 por m²), desde $784,802, con 10% de enganche y mensualidades fijas de $5,999."
     fotos:
       - "/fotos/cantori/parque-deportivo.jpg"
       - "/fotos/cantori/parque.jpg"
@@ -69,7 +69,7 @@ modelos:
     precio_max: 2171800
     entrega: "Diciembre 2028"
     disponibles: 46
-    descripcion: "Lotes de 233.42 a 542.95 m² frente a la casa club o a los parques. Precio de contado a $4,000 por m²; a 25 meses sin intereses ($4,450 por m²), desde $1,038,719, con 15% de enganche y mensualidades fijas de $8,999."
+    descripcion: "Lotes de 233.42 a 542.95 m² frente a la casa club o a los parques. Precio de contado a $4,000 por m²; a 24 meses sin intereses ($4,450 por m²), desde $1,038,719, con 15% de enganche y mensualidades fijas de $8,999."
     fotos:
       - "/fotos/cantori/casa-club.jpg"
       - "/fotos/cantori/piscina.jpg"
@@ -78,9 +78,9 @@ modelos:
 "en":
   "entrega": "December 2028"
   "apartado": "Reserve with $10,000 MXN (refundable if requested within 7 days)."
-  "enganche": "25-month interest-free plan: standard lots, 10% down and 25 fixed monthly payments of $5,999; lots facing the amenities, 15% down and 25 fixed monthly payments of $8,999. The balance is paid at closing. Paying cash ($4,000 per m²): 80% at signing and 20% on delivery."
+  "enganche": "24-month interest-free plan: standard lots, 10% down and 24 fixed monthly payments of $5,999; lots facing the amenities, 15% down and 24 fixed monthly payments of $8,999. The balance is paid at closing. Paying cash ($4,000 per m²): 80% at signing and 20% on delivery."
   "financiamiento": "Your own funds. We'll help you choose the payment plan that suits you best, at no cost."
-  "resumen": "A gated community of 372 residential lots on Avenida Cumbres in Sitpach, all facing north-south. Clubhouse with pool and lap lane, rooftop bar, cinema lounge, gym, padel courts and parks. Lots from 190 to 543 m² with 25 fixed interest-free monthly payments."
+  "resumen": "A gated community of 372 residential lots on Avenida Cumbres in Sitpach, all facing north-south. Clubhouse with pool and lap lane, rooftop bar, cinema lounge, gym, padel courts and parks. Lots from 176 to 543 m² with 24 fixed interest-free monthly payments."
   "amenidades":
   - "Entry portico and security booth with CCTV"
   - "Clubhouse with resort pool and semi-Olympic lap lane"
@@ -97,10 +97,10 @@ modelos:
   "modelos":
   - "niveles": "8 to 12.6 m frontage"
     "entrega": "December 2028"
-    "descripcion": "Lots from 190.68 to 293.18 m², most between 200 and 235 m². Cash price $4,000 per m²; over 25 interest-free months ($4,450 per m²), from $848,526, with 10% down and fixed monthly payments of $5,999."
+    "descripcion": "Lots from 176.36 to 293.18 m², most between 200 and 235 m². Cash price $4,000 per m²; over 24 interest-free months ($4,450 per m²), from $784,802, with 10% down and fixed monthly payments of $5,999."
   - "niveles": "Facing parks and clubhouse"
     "entrega": "December 2028"
-    "descripcion": "Lots from 233.42 to 542.95 m² facing the clubhouse or the parks. Cash price $4,000 per m²; over 25 interest-free months ($4,450 per m²), from $1,038,719, with 15% down and fixed monthly payments of $8,999."
+    "descripcion": "Lots from 233.42 to 542.95 m² facing the clubhouse or the parks. Cash price $4,000 per m²; over 24 interest-free months ($4,450 per m²), from $1,038,719, with 15% down and fixed monthly payments of $8,999."
   "descripcion": |-
     Cantori is a gated community of 372 single-family residential lots on 13.8 hectares along Avenida Cumbres in Sitpach, north Mérida, surrounded by other residential developments. Every lot faces north-south, and the project is set up under a condominium regime.
 
