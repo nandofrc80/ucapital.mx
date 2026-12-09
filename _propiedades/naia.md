@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Nah-Yah: 8 meses tras la firma de la promesa de compra-venta"
 resumen: "Residencias de 2 y 3 recámaras con alberca privada en una privada de 59 casas con casa club, alberca techada, cancha de pádel y pet park, en Conkal."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
 portada: /fotos/naia/portada.jpg
 fotos:
   - /fotos/naia/portada.jpg

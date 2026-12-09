@@ -17,7 +17,7 @@ resumen: "Casas de 2 y 3 recámaras en un gran complejo residencial con áreas v
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor total al firmar la promesa de compraventa, 7 días después del apartado."
 financiamiento: "El saldo se cubre con recursos propios, crédito bancario o Infonavit Total. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
 promociones:
   - texto: "Últimas casas de entrega inmediata: $100,000 MXN de descuento en el modelo Carey y $50,000 MXN de descuento en los modelos Quetzal y Quetzal Plus. Además, se entregan equipadas con clósets abiertos, canceles en baños, clóset de blancos y carpintería en cocina. Aplica sólo en casas de entrega inmediata y firmando contrato dentro del periodo de la promoción. No acumulable con otras promociones; sujeto a disponibilidad y los beneficios pueden variar según el esquema de compra."
     en: "Last move-in-ready homes: $100,000 MXN off the Carey model and $50,000 MXN off the Quetzal and Quetzal Plus models. Homes also come with open closets, shower enclosures, a linen closet and kitchen cabinetry. Applies only to move-in-ready homes when the contract is signed within the promotion period. Cannot be combined with other promotions; subject to availability, and benefits may vary depending on the payment plan."
@@ -107,7 +107,7 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 3299000
-    disponibles: 16
+    disponibles: 14
     entrega: "Inmediata"
     descripcion: "Sala, comedor, cocina, medio baño, jardín interior y terraza techada en planta baja. En planta alta, recámara principal con clóset, baño completo y balcón, y dos recámaras más, cada una con clóset y baño completo."
     adicionales: "Algunas casas se entregan con piscina y cochera techada, según disponibilidad."
@@ -135,7 +135,7 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 3549000
-    disponibles: 57
+    disponibles: 56
     entrega: "Abril a octubre 2027"
     descripcion: "El modelo más amplio: recámara con vestidor y baño completo en planta baja, sala, comedor, cocina, medio baño, terraza y piscina. En planta alta, sala de TV con balcón y dos recámaras con clóset y baño completo."
     fotos:
