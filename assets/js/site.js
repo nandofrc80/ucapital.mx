@@ -25,6 +25,13 @@
       : a.closest(".footer") ? "pie"
       : a.closest(".asis") ? "asistente_directo"
       : "otro";
+    /* Dentro de la ficha de un desarrollo, los botones generales (menú, asistente) mandan el nombre del desarrollo */
+    var dsr = (document.body.dataset || {}).desarrollo;
+    if (dsr && (origen === "menu" || origen === "asistente_directo" || origen === "pie" || origen === "otro")) {
+      var txt = EN ? "Hi, I'm looking at " + dsr + " on ucapital.mx and I'd like more information."
+                   : "Hola, estoy viendo " + dsr + " en ucapital.mx y me interesa recibir información.";
+      a.href = a.href.split("?")[0] + "?text=" + encodeURIComponent(txt);
+    }
     var mod = a.closest(".modelo"), mt = mod && mod.querySelector(".modelo__title");
     medir("generate_lead", contexto({ method: "whatsapp", origen: origen, idioma: EN ? "en" : "es", modelo: mt ? mt.textContent.trim() : "" }));
   }, true);
