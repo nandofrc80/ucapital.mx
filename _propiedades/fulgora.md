@@ -13,8 +13,8 @@ mapa: "https://maps.app.goo.gl/qf3zFTGvZnHTSFKy7"
 precio: 0
 precio_desde: true
 entrega: "Inmediata"
-resumen: "Privada residencial deportiva en Dzityá con 370 lotes y dos grandes parques: pista de jogging de 1 km, canchas de pádel y pickleball, casa club con alberca y canal de nado, gimnasio y sport bar. Lotes urbanizados de 231 a 442 m², listos para escriturar y construir, con hasta 36 meses sin intereses."
-precios_actualizados: "23 de noviembre de 2026"
+resumen: "Privada residencial deportiva en Dzityá con 370 lotes y dos grandes parques: pista de jogging de 1 km, canchas de pádel y pickleball, casa club con alberca y canal de nado, gimnasio y sport bar. Lotes urbanizados de 231 a 453 m², listos para escriturar y construir, con hasta 36 meses sin intereses."
+precios_actualizados: "9 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "Planes a 12, 18, 24 o 36 meses sin intereses: 15% de enganche, 30% en mensualidades y el 55% restante al final del plazo. A plazos el precio es un poco mayor que de contado."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -54,7 +54,7 @@ modelos:
     precio: 1034000
     precio_max: 1496950
     entrega: "Inmediata"
-    disponibles: 38
+    disponibles: 37
     descripcion: "Lotes de 250 m² (10 × 25 m), 300 m² (10 × 30 m) y 350 m² (14 × 25 m). De contado, desde $1,034,000; a 12 meses sin intereses, desde $1,056,000."
     fotos:
       - "/fotos/fulgora/aerea.jpg"
@@ -63,12 +63,12 @@ modelos:
   - nombre: "Irregulares"
     niveles: "Forma irregular"
     terreno: 231.08
-    terreno_max: 441.6
+    terreno_max: 453
     precio: 988329
     precio_max: 1867968
     entrega: "Inmediata"
     disponibles: 14
-    descripcion: "Lotes de forma irregular de 231.08 a 441.60 m². De contado, desde $988,329; a 12 meses sin intereses, desde $1,009,357."
+    descripcion: "Lotes de forma irregular de 231.08 a 453 m². De contado, desde $988,329; a 12 meses sin intereses, desde $1,009,357."
     fotos:
       - "/fotos/fulgora/plan-maestro.jpg"
       - "/fotos/fulgora/aerea-amenidades.jpg"
@@ -78,7 +78,7 @@ modelos:
   "apartado": "Reserve with $10,000 MXN (refundable if requested within 7 days)."
   "enganche": "12-, 18-, 24- or 36-month interest-free plans: 15% down, 30% in monthly payments and the remaining 55% at the end of the term. Financed prices are slightly higher than the cash price."
   "financiamiento": "Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost."
-  "resumen": "A sports-focused gated community in Dzityá with 370 lots and two large parks: 1 km jogging track, padel and pickleball courts, clubhouse with pool and lap lane, gym and sports bar. Serviced lots from 231 to 442 m², ready to deed and build, with up to 36 interest-free months."
+  "resumen": "A sports-focused gated community in Dzityá with 370 lots and two large parks: 1 km jogging track, padel and pickleball courts, clubhouse with pool and lap lane, gym and sports bar. Serviced lots from 231 to 453 m², ready to deed and build, with up to 36 interest-free months."
   "amenidades":
   - "Entry portico with gatehouse, barriers and 24/7 security"
   - "Clubhouse with air-conditioned event room for 60 guests"
@@ -99,7 +99,7 @@ modelos:
     "descripcion": "Lots of 250 m² (10 × 25 m), 300 m² (10 × 30 m) and 350 m² (14 × 25 m). Paying cash, from $1,034,000; over 12 interest-free months, from $1,056,000."
   - "niveles": "Irregular shape"
     "entrega": "Immediate"
-    "descripcion": "Irregular-shaped lots from 231.08 to 441.60 m². Paying cash, from $988,329; over 12 interest-free months, from $1,009,357."
+    "descripcion": "Irregular-shaped lots from 231.08 to 453 m². Paying cash, from $988,329; over 12 interest-free months, from $1,009,357."
   "descripcion": |-
     Fulgora is a sports-focused gated community in Dzityá, north Mérida, a consolidated and growing area close to universities, hospitals and the newest shopping and entertainment centers. The master plan has 370 single-family lots from 200 to 350 m² with 8 to 16 m frontages, in four phases with internal clusters for more privacy, under a condominium regime with its own building guidelines.
 

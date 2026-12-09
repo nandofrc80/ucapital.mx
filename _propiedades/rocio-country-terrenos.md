@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Últimos terrenos en Rocío Country Living, privada de solo 75 lotes al norte de Mérida rumbo a Progreso. Casa club con albercas, canal de nado, gimnasio, business bar, canchas de pádel y área de fogata. Lotes de 403 a 889 m², casi todos en esquina, con 12 meses sin intereses."
-precios_actualizados: "22 de noviembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "20% de enganche a la firma de la promesa y el 80% restante en 12 mensualidades sin intereses, al mismo precio de contado."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

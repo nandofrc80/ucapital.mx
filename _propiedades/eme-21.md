@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Junio 2027"
 resumen: "Edificio de 21 departamentos en Montes de Amé, dentro del Periférico, con alberca, coworking y terraza social. De 1 y 2 recámaras, de 51 a 85 m²."
-precios_actualizados: "14 de noviembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y otro 10% en 7 mensualidades."
 financiamiento: "Crédito bancario, recursos propios o Infonavit en algunos modelos (pregúntanos cuáles). Te asesoramos sin costo con las opciones y requisitos."

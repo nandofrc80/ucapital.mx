@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Desarrollo boutique de solo 18 departamentos en Temozón Norte, a una cuadra de la avenida principal, con roof garden, sport bar y área de asadores. Últimos departamentos de 1 recámara listos para entregar, incluido un garden amueblado con alberca privada."
-precios_actualizados: "14 de noviembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma y el saldo a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

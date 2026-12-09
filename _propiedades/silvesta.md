@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Privada de 196 lotes entre Cholul, Conkal y Chablekal, con casa club con alberca, canal de nado y jacuzzis, gimnasio, kids club, sport bar, dos canchas de pádel y cuatro parques temáticos. Lotes de 284 a 483 m² con entrega inmediata y hasta 24 meses de financiamiento."
-precios_actualizados: "23 de noviembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN."
 enganche: "Planes a 12, 18 o 24 meses: 15% de enganche, mensualidades durante el plazo y el resto a la escrituración. A mayor plazo, mayor precio por m²."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -54,7 +54,7 @@ modelos:
     precio: 1004263
     precio_max: 1710811
     entrega: "Inmediata"
-    disponibles: 22
+    disponibles: 21
     descripcion: "Lotes de 283.69 a 483.28 m², la mayoría de 320 a 390 m². Precio de contado de $3,240 a $3,540 por m² según la ubicación; a 12 meses ($3,440 a $3,740 por m²), desde $1,061,001."
     fotos:
       - "/fotos/silvesta/plan-maestro.jpg"
