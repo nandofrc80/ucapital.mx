@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2026"
 resumen: "Torre de 24 departamentos en Montes de Amé con alberca, gimnasio, coworking y rooftop con asador. Departamentos de 1 recámara y 1 recámara + estudio con pisos de mármol."
-precios_actualizados: "14 de noviembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "15% del valor del departamento."
 financiamiento: "Crédito bancario, recursos propios o Infonavit (solo en el modelo Pico). Te asesoramos sin costo con las opciones y requisitos."
@@ -63,7 +63,7 @@ modelos:
     estacionamientos: 1
     precio: 3490000
     entrega: "Diciembre 2026"
-    disponibles: 2
+    disponibles: 1
     descripcion: "Departamento de 64 m² habitables más terraza de 15 m²: sala, comedor, cocina, área de lavado, recámara, estudio flexible y 2 baños completos (uno para visitas). Incluye 1 cajón de estacionamiento. Acepta Infonavit."
     fotos:
       - "/fotos/ame-34/sala-pico.jpg"
@@ -97,10 +97,10 @@ modelos:
 
     It has a pool, gym, co-working space, a rooftop with grill area, elevator, controlled access and CCTV in common areas. Apartments come with travertine marble floors, granite kitchen countertops, marble in the bathrooms, wood doors, kitchen and closets, black window frames and air-conditioning pre-wiring.
 
-    The available apartments are a 50 m² one-bedroom (Loma) and 64 m² one-bedroom units with a flexible study (Pico), all with a terrace. Pre-sale with delivery in December 2026. Estimated HOA fee: about $35 MXN per m² per month.
+    The available apartments are a 50 m² one-bedroom (Loma) and a 64 m² one-bedroom with a flexible study (Pico), both with a terrace. Pre-sale with delivery in December 2026. Estimated HOA fee: about $35 MXN per m² per month.
 ---
 Amé 34 es una torre de cuatro niveles con 24 departamentos en Montes de Amé, una de las zonas más valoradas del norte de Mérida, cerca de centros comerciales, universidades y hospitales.
 
 Tiene alberca, gimnasio, coworking, rooftop con área de asador, elevador, acceso controlado y circuito cerrado en áreas comunes. Los departamentos se entregan con pisos de mármol travertino, meseta de granito en cocina, mármol en baños, madera en puertas, cocina y clósets, cancelería negra y preparación para aire acondicionado.
 
-Los departamentos disponibles son uno de 50 m² con 1 recámara (Loma) y dos de 64 m² con 1 recámara más estudio flexible (Pico), todos con terraza. Preventa con entrega en diciembre de 2026. Cuota de mantenimiento aproximada: $35 por m² al mes.
+Los departamentos disponibles son uno de 50 m² con 1 recámara (Loma) y uno de 64 m² con 1 recámara más estudio flexible (Pico), ambos con terraza. Preventa con entrega en diciembre de 2026. Cuota de mantenimiento aproximada: $35 por m² al mes.

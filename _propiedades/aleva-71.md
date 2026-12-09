@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2028"
 resumen: "Edificio de 71 departamentos en Benito Juárez Norte con rooftop, lounge bar, alberca, gimnasio y área de yoga. De 1 y 2 recámaras, de 40 a 68 m²."
-precios_actualizados: "14 de noviembre de 2026"
+precios_actualizados: "9 de diciembre de 2026"
+promociones:
+  - texto: "Departamento 100% amueblado y equipado (solo en las primeras 3 unidades), con 10% de enganche, 5% diferido a 12 meses y el saldo contra entrega."
+    en: "100% furnished and equipped apartment (first 3 units only), with a 10% down payment, 5% spread over 12 months and the balance on delivery."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "15% a la firma de la promesa y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
