@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a marzo 2027"
 resumen: "Privada de 75 residencias de 3 y 4 recámaras en Temozón Norte, todas con alberca y paneles solares. Ocho modelos, de una y dos plantas."
-precios_actualizados: "25 de noviembre de 2026"
+precios_actualizados: "12 de diciembre de 2026"
 apartado: "Aparta con $25,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor de la casa. No se aceptan enganches en efectivo."
 financiamiento: "Crédito bancario o recursos propios mediante transferencia. Te asesoramos sin costo con las opciones y requisitos."
@@ -49,7 +49,7 @@ modelos:
     terreno: 223
     estacionamientos: 2
     precio: 4950000
-    entrega: "Diciembre 2026"
+    entrega: "Enero 2027"
     disponibles: 1
     descripcion: "Planta baja: cochera techada para 2 autos, sala-comedor con vista a la terraza, cocina con meseta de granito, medio baño de visitas, lavadero, recámara con baño completo y alberca. Planta alta: recámara principal con clóset vestidor y baño completo, y otra recámara con baño completo."
     fotos:
@@ -75,7 +75,7 @@ modelos:
     precio: 5045000
     precio_max: 5385000
     entrega: "Diciembre 2026 a febrero 2027"
-    disponibles: 5
+    disponibles: 6
     descripcion: "Planta baja: cochera techada para 2 autos, sala-comedor con vista a la terraza, cocina con meseta de granito y alacena, medio baño de visitas, cuarto de servicio con baño y alberca. Planta alta: tres recámaras con balcón y baño completo; la principal y una secundaria con clóset vestidor."
     adicionales: "Las casas desde $5,045,000 (lotes 26 y 29) se entregan sin alberca; con alberca, desde $5,385,000."
     fotos:
@@ -99,7 +99,7 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 5045000
-    precio_max: 5850000
+    precio_max: 5852000
     entrega: "Inmediata a febrero 2027"
     disponibles: 7
     descripcion: "Planta baja: cochera techada para 2 autos, sala-comedor con vista a la terraza, cocina con meseta de granito, medio baño de visitas, lavadero, recámara con baño completo y alberca. Planta alta: recámara principal con clóset vestidor y baño completo, y dos recámaras más con baño completo cada una."
@@ -125,8 +125,9 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 5175000
+    precio_max: 5762000
     entrega: "Diciembre 2026 a marzo 2027"
-    disponibles: 5
+    disponibles: 4
     descripcion: "Planta baja: cochera techada para 2 autos, sala-comedor con vista a la terraza, cocina amplia con barra desayunadora, medio baño de visitas, cuarto de servicio con baño y área de lavado, y alberca. Planta alta: recámara principal con balcón, clóset vestidor y baño completo, y dos recámaras con baño completo cada una."
     fotos:
       - /fotos/adara/224-1.jpg
@@ -149,6 +150,7 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 5630000
+    precio_max: 6444000
     entrega: "Diciembre 2026 a enero 2027"
     disponibles: 2
     descripcion: "Planta baja: cochera techada para 2 autos, sala, comedor con vista al jardín, terraza techada, cocina amplia, medio baño de visitas, cuarto de servicio con baño y área de lavado, y alberca. Planta alta: tres recámaras con balcón y baño completo; la principal y una secundaria con clóset vestidor."
@@ -247,7 +249,7 @@ modelos:
   - "Green areas"
   "modelos":
   - "descripcion": "Ground floor: covered carport for 2 cars, living-dining room facing the terrace, kitchen with granite countertop, guest half bath, laundry, a bedroom with full bathroom and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and another bedroom with full bathroom."
-    "entrega": "December 2026"
+    "entrega": "January 2027"
   - "descripcion": "Ground floor: covered carport for 2 cars, living-dining room facing the terrace, kitchen with granite countertop and pantry, guest half bath, service room with bathroom and pool. Upstairs: three bedrooms with balcony and full bathroom; the main bedroom and one secondary bedroom have a walk-in closet."
     "adicionales": "Homes from $5,045,000 MXN (lots 26 and 29) are delivered without a pool; with a pool, from $5,385,000 MXN."
     "entrega": "December 2026 to February 2027"
