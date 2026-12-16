@@ -19,7 +19,7 @@ body_class: pagina-inicio
     <div class="hero__text">
       <p class="eyebrow">U·Capital Real Estate · Mérida, Yucatán, Mexico</p>
       <h1>The home you <em>deserve</em> to live in.</h1>
-      <p class="hero__sub">For families and investors looking for more than just a property. More than 100 properties in Mérida and on the Yucatán coast with up-to-date prices, and one single conversation to compare them.</p>
+      <p class="hero__sub">For families and investors looking for more than just a property. More than 100 properties in Mérida and on the Yucatán coast with prices and availability by model, and one single conversation to compare them.</p>
       <div class="hero__busqueda">
         <form class="buscar-rapido" action="{{ '/en/propiedades/' | relative_url }}" method="get" role="search">
           {% include icono.html n="buscar" %}
@@ -57,7 +57,7 @@ body_class: pagina-inicio
 
 <section class="metrics">
   <div class="shell metrics__grid">
-    <div><strong>{{ publicadas.size }}</strong><span>Properties listed with up-to-date prices</span></div>
+    <div><strong>{{ publicadas.size }}</strong><span>Properties listed with prices and availability by model</span></div>
     <div><strong>{{ n_preventa.size }}</strong><span>In pre-sale</span></div>
     <div><strong>{{ n_inmediata.size }}</strong><span>Move-in ready</span></div>
     <div><strong>100+</strong><span>Partners: developers and master brokers</span></div>
