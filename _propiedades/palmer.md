@@ -17,7 +17,7 @@ resumen: "Conjunto de 36 departamentos en Temozón Norte con piscina, cancha de 
 precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (el apartado tiene vigencia de 7 días naturales)."
 enganche: "20% de enganche y 80% a la entrega."
-financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
+financiamiento: "Recursos propios, crédito bancario o Infonavit. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/palmer/acceso.jpg
 fotos:
   - /fotos/palmer/acceso.jpg
@@ -64,7 +64,7 @@ modelos:
   "entrega": "April 2027"
   "apartado": "Reserve with $10,000 MXN (the reservation is valid for 7 calendar days)."
   "enganche": "20% down payment and 80% on delivery."
-  "financiamiento": "Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost."
+  "financiamiento": "Your own funds, a bank mortgage or Infonavit. We'll walk you through the options and requirements at no cost."
   "resumen": "A 36-unit community in Temozón Norte with a pool, pickleball court, bar and grill terrace and TV room. 52 m² plus terrace or balcony; ground-floor units have a private garden."
   "amenidades":
   - "Pool area with loungers"
