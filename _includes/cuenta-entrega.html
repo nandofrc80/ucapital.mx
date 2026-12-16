@@ -1,0 +1,10 @@
+{%- comment -%} Cuenta desarrollos con al menos un modelo en preventa (n_pre) y con entrega inmediata (n_inm). Misma regla que el filtro de entrega; un desarrollo mixto cuenta en las dos. {%- endcomment -%}
+{%- assign n_pre = 0 -%}{%- assign n_inm = 0 -%}
+{%- for o in publicadas -%}
+  {%- assign _hp = 0 -%}{%- assign _hi = 0 -%}
+  {%- for m in o.modelos -%}
+    {%- assign _e = m.entrega | default: o.entrega | default: "" | downcase -%}
+    {%- if _e contains "inmediata" -%}{%- assign _hi = 1 -%}{%- if _e contains "202" or _e contains "203" or _e contains "preventa" -%}{%- assign _hp = 1 -%}{%- endif -%}{%- else -%}{%- assign _hp = 1 -%}{%- endif -%}
+  {%- endfor -%}
+  {%- assign n_pre = n_pre | plus: _hp -%}{%- assign n_inm = n_inm | plus: _hi -%}
+{%- endfor -%}

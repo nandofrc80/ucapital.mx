@@ -11,8 +11,7 @@ body_class: pagina-inicio
 {%- if destacadas.size == 0 %}{% assign destacadas = publicadas %}{% endif -%}
 {%- assign tipos = publicadas | map: "tipo" | uniq | sort -%}
 {%- assign zonas = publicadas | map: "zona" | uniq | sort -%}
-{%- assign n_preventa = publicadas | where: "estatus", "Preventa" -%}
-{%- assign n_inmediata = publicadas | where: "estatus", "Entrega inmediata" -%}
+{%- include cuenta-entrega.html -%}
 
 <section class="hero">
   <div class="shell hero__grid">
@@ -59,8 +58,8 @@ body_class: pagina-inicio
 <section class="metrics">
   <div class="shell metrics__grid">
     <div><strong>{{ publicadas.size }}</strong><span>Properties listed with prices and availability by model</span></div>
-    <div><strong>{{ n_preventa.size }}</strong><span>In pre-sale</span></div>
-    <div><strong>{{ n_inmediata.size }}</strong><span>Move-in ready</span></div>
+    <div><strong>{{ n_pre }}</strong><span>In pre-sale</span></div>
+    <div><strong>{{ n_inm }}</strong><span>Move-in ready</span></div>
     <div><strong>100+</strong><span>Partners: developers and master brokers</span></div>
   </div>
 </section>
