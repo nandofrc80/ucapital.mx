@@ -35,7 +35,7 @@ layout: default
     <p class="eyebrow">{{ page.eyebrow | default: "Propiedades en venta" }}</p>
     <h1>{{ page.h1 | default: page.titulo }}</h1>
     {{ content }}
-    <p class="listado__cuenta">{{ lista.size }} {% if lista.size == 1 %}desarrollo publicado{% else %}desarrollos publicados{% endif %} · Precios actualizados cada quince días</p>
+    <p class="listado__cuenta">{{ lista.size }} {% if lista.size == 1 %}desarrollo publicado{% else %}desarrollos publicados{% endif %}</p>
     {%- if page.nota %}{% assign _n = site.notas | where: "slug", page.nota | first %}{% if _n %}<p class="listado__zona"><a class="ficha__zona" href="{{ _n.url | relative_url }}">Conoce la zona: {{ _n.titulo_corto | default: _n.titulo }} {% include icono.html n="flecha" %}</a></p>{% endif %}{% endif %}
   </div>
 </section>
