@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Abril 2027"
 resumen: "Conjunto de 36 departamentos en Temozón Norte con piscina, cancha de pickleball, terraza bar y grill y TV room. 52 m² más terraza o balcón; en planta baja con jardín privado."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (el apartado tiene vigencia de 7 días naturales)."
 enganche: "20% de enganche y 80% a la entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -39,7 +39,7 @@ modelos:
     recamaras: 1
     construccion: 52
     estacionamientos: 1
-    precio: 2600000
+    precio: 2700000
     entrega: "Abril 2027"
     disponibles: 4
     descripcion: "Departamento de 1 recámara en planta baja: 52 m² interiores, terraza de 4 m² y jardín privado de 18 m² (74 m² en total). Incluye 1 cajón de estacionamiento."
@@ -51,11 +51,11 @@ modelos:
     recamaras: 1
     construccion: 52
     estacionamientos: 1
-    precio: 2400000
-    precio_max: 2500000
+    precio: 2500000
+    precio_max: 2600000
     entrega: "Abril 2027"
     disponibles: 10
-    descripcion: "Departamento de 1 recámara en nivel 1 o 2: 52 m² interiores y balcón de 4 m² (56 m² en total). Incluye 1 cajón de estacionamiento. Nivel 1 desde $2,500,000 y nivel 2 desde $2,400,000."
+    descripcion: "Departamento de 1 recámara en nivel 1 o 2: 52 m² interiores y balcón de 4 m² (56 m² en total). Incluye 1 cajón de estacionamiento. Nivel 1 desde $2,600,000 y nivel 2 desde $2,500,000."
     fotos:
       - "/fotos/palmer/fachada.jpg"
       - "/fotos/palmer/recamara.jpg"
@@ -80,7 +80,7 @@ modelos:
     "descripcion": "Ground-floor one-bedroom apartment: 52 m² indoors, a 4 m² terrace and an 18 m² private garden (74 m² in total). Includes 1 parking space."
   - "niveles": "Levels 1 and 2"
     "entrega": "April 2027"
-    "descripcion": "One-bedroom apartment on level 1 or 2: 52 m² indoors and a 4 m² balcony (56 m² in total). Includes 1 parking space. Level 1 from $2,500,000 and level 2 from $2,400,000."
+    "descripcion": "One-bedroom apartment on level 1 or 2: 52 m² indoors and a 4 m² balcony (56 m² in total). Includes 1 parking space. Level 1 from $2,600,000 and level 2 from $2,500,000."
   "descripcion": |-
     Palmer is a 36-unit, three-level apartment community in Temozón Norte, one of the fastest-growing areas in north Mérida. Amenities include a pool area with loungers, a pickleball court, a bar and grill terrace and a multipurpose room with TV room, plus a guard booth, electric gate and coded pedestrian access. No elevator.
 

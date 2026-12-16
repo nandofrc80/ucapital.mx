@@ -12,7 +12,7 @@ ciudad: Mérida, Yucatán
 precio: 0
 precio_desde: true
 entrega: 8 meses después de la firma de la promesa
-precios_actualizados: 4 de diciembre de 2026
+precios_actualizados: "16 de diciembre de 2026"
 apartado: Aparta con $20,000 MXN.
 enganche: 30% a la firma de la promesa de compraventa y el 70% restante a la escrituración.
 financiamiento: Crédito bancario o recursos propios. Otros créditos se validan con el desarrollo según tu perfil. Te asesoramos sin costo con las opciones y requisitos.

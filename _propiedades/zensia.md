@@ -12,9 +12,13 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://www.google.com/maps/place/Zensia+Parque+Residencial/@21.0665845,-89.53192,17z"
 precio: 0
 precio_desde: true
-entrega: "Inmediata (lotes 72 y 80) · Septiembre a diciembre 2027"
+entrega: "Inmediata (lotes 72 y 80) · Noviembre 2027 a marzo 2028"
 resumen: "Parque residencial en Conkal, sobre el eje Mérida–Conkal, con 40% de áreas verdes y más de 20 amenidades en 5 parques: cine al aire libre, cancha de pádel, fuentes bailarinas y pista de jogging. Casas de 3 y 4 recámaras; dos listas para escriturar y equipadas."
-precios_actualizados: "4 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
+promociones:
+  - texto: "Cierre de año: enganche de 10% en dos pagos en las casas en preventa, $200,000 en diciembre y el resto en marzo de 2027. Las dos casas listas para escriturar (lotes 72 y 80) se aseguran con un primer pago de $250,000 en diciembre."
+    en: "Year-end offer: 10% down payment in two installments on pre-sale homes, $200,000 MXN in December and the rest in March 2027. The two homes ready to close (lots 72 and 80) can be secured with a first payment of $250,000 MXN in December."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (reserva por 10 días) o $50,000 MXN (reserva por 20 días)."
 enganche: "15% de enganche, diferido a meses sin intereses."
 financiamiento: "Crédito hipotecario bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -58,11 +62,11 @@ modelos:
     construccion: 131
     terreno: 247.5
     estacionamientos: 2
-    precio: 3030000
-    precio_max: 3620000
-    entrega: "Lote 72: inmediata · Lote 232: septiembre 2027 · Lote 45: diciembre 2027"
+    precio: 2795000
+    precio_max: 3420000
+    entrega: "Lote 72: inmediata · Lote 232: diciembre 2027 · Lote 45: marzo 2028"
     disponibles: 3
-    descripcion: "Planta baja: cochera para 2 autos, sala, comedor, cocina integral, medio baño, área de lavado y terraza techada. Planta alta: recámara principal con baño, dos recámaras, baño completo y closet de blancos. Lote 72: lista para escriturar y equipada (carpintería en cocina y clósets, 3 aires acondicionados, alberca, pasto sintético, persianas, espejos, lámparas y refrigerador), $3,620,000. Lote 232: con alberca y cocina, septiembre 2027, $3,290,000. Lote 45: con cocina, diciembre 2027, $3,030,000."
+    descripcion: "Planta baja: cochera para 2 autos, sala, comedor, cocina integral, medio baño, área de lavado y terraza techada. Planta alta: recámara principal con baño, dos recámaras, baño completo y closet de blancos. Lote 72: lista para escriturar y equipada (carpintería en cocina y clósets, 3 aires acondicionados, alberca, pasto sintético, persianas, espejos, lámparas y refrigerador), $3,420,000. Lote 232: con alberca y cocina, diciembre 2027, $3,090,000. Lote 45: con cocina, marzo 2028, $2,795,000."
     fotos:
       - "/fotos/zensia/b-01.jpg"
       - "/fotos/zensia/b-02.jpg"
@@ -84,11 +88,11 @@ modelos:
     construccion: 152
     terreno: 247.5
     estacionamientos: 2
-    precio: 3220000
-    precio_max: 3740000
-    entrega: "Lote 235: septiembre 2027 · Lote 46: diciembre 2027"
+    precio: 2940000
+    precio_max: 3490000
+    entrega: "Lote 235: noviembre 2027 · Lote 46: febrero 2028"
     disponibles: 2
-    descripcion: "Planta baja: cochera para 2 autos, sala, comedor, cocina integral, alacena, medio baño, bodega, área de lavado techada, tendedero y terraza techada. Planta alta: recámara principal con vestidor y baño, y dos recámaras con baño propio. Lote 235: con cocina, septiembre 2027, $3,220,000. Lote 46: con alberca, cochera techada y cocina, diciembre 2027, $3,740,000."
+    descripcion: "Planta baja: cochera para 2 autos, sala, comedor, cocina integral, alacena, medio baño, bodega, área de lavado techada, tendedero y terraza techada. Planta alta: recámara principal con vestidor y baño, y dos recámaras con baño propio. Lote 235: con cocina, noviembre 2027, $2,940,000. Lote 46: con alberca, cochera techada y cocina, febrero 2028, $3,490,000."
     fotos:
       - "/fotos/zensia/j-01.jpg"
       - "/fotos/zensia/j-02.jpg"
@@ -113,11 +117,11 @@ modelos:
     construccion_max: 195
     terreno: 247.5
     estacionamientos: 2
-    precio: 3695000
-    precio_max: 3920000
-    entrega: "Lote 80: inmediata · Lotes 234 y 236: septiembre 2027"
+    precio: 3390000
+    precio_max: 3690000
+    entrega: "Lote 80: inmediata · Lote 236: noviembre 2027 · Lote 234: diciembre 2027"
     disponibles: 3
-    descripcion: "Planta baja: cochera para 2 autos, sala, comedor, cocina integral, alacena, recámara con baño, medio baño, jardín interior, terraza, área de lavado y tendido. Planta alta: recámara principal con vestidor y baño, y dos recámaras con baño propio. Lote 80 (165 m²): lista para escriturar y equipada (carpintería en cocina y clósets, aires acondicionados, ventiladores, pasto sintético, persianas, espejos y lámparas), $3,820,000. Lote 234 (195 m²): con cochera techada y cocina, septiembre 2027, $3,695,000. Lote 236 (195 m²): con alberca, cochera techada y cocina, septiembre 2027, $3,920,000."
+    descripcion: "Planta baja: cochera para 2 autos, sala, comedor, cocina integral, alacena, recámara con baño, medio baño, jardín interior, terraza, área de lavado y tendido. Planta alta: recámara principal con vestidor y baño, y dos recámaras con baño propio. Lote 80 (165 m²): lista para escriturar y equipada (carpintería en cocina y clósets, aires acondicionados, ventiladores, pasto sintético, persianas, espejos y lámparas), $3,620,000. Lote 234 (195 m²): con cochera techada y cocina, diciembre 2027, $3,390,000. Lote 236 (195 m²): con alberca, cochera techada y cocina, noviembre 2027, $3,690,000."
     fotos:
       - "/fotos/zensia/d-01.jpg"
       - "/fotos/zensia/d-02.jpg"
@@ -132,7 +136,7 @@ modelos:
       - "/fotos/zensia/d-11.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "Move-in ready (lots 72 and 80) · September to December 2027"
+  "entrega": "Move-in ready (lots 72 and 80) · November 2027 to March 2028"
   "apartado": "Reserve with $10,000 MXN (held for 10 days) or $50,000 MXN (held for 20 days)."
   "enganche": "15% down payment, spread over interest-free monthly installments."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
@@ -154,14 +158,14 @@ modelos:
   - "Underground utilities and hydraulic concrete streets"
   "modelos":
   - "niveles": "2 floors"
-    "entrega": "Lot 72: move-in ready · Lot 232: September 2027 · Lot 45: December 2027"
-    "descripcion": "Ground floor: parking for 2 cars, living room, dining room, built-in kitchen, half bath, laundry area and covered terrace. Upstairs: primary bedroom with bathroom, two bedrooms, full bathroom and linen closet. Lot 72: ready to close and fully equipped (kitchen and closet cabinetry, 3 air conditioners, pool, artificial turf, blinds, mirrors, light fixtures and refrigerator), $3,620,000 MXN. Lot 232: with pool and kitchen, September 2027, $3,290,000 MXN. Lot 45: with kitchen, December 2027, $3,030,000 MXN."
+    "entrega": "Lot 72: move-in ready · Lot 232: December 2027 · Lot 45: March 2028"
+    "descripcion": "Ground floor: parking for 2 cars, living room, dining room, built-in kitchen, half bath, laundry area and covered terrace. Upstairs: primary bedroom with bathroom, two bedrooms, full bathroom and linen closet. Lot 72: ready to close and fully equipped (kitchen and closet cabinetry, 3 air conditioners, pool, artificial turf, blinds, mirrors, light fixtures and refrigerator), $3,420,000 MXN. Lot 232: with pool and kitchen, December 2027, $3,090,000 MXN. Lot 45: with kitchen, March 2028, $2,795,000 MXN."
   - "niveles": "2 floors"
-    "entrega": "Lot 235: September 2027 · Lot 46: December 2027"
-    "descripcion": "Ground floor: parking for 2 cars, living room, dining room, built-in kitchen, pantry, half bath, storage room, covered laundry area, drying yard and covered terrace. Upstairs: primary bedroom with walk-in closet and bathroom, and two bedrooms with private bathrooms. Lot 235: with kitchen, September 2027, $3,220,000 MXN. Lot 46: with pool, covered carport and kitchen, December 2027, $3,740,000 MXN."
+    "entrega": "Lot 235: November 2027 · Lot 46: February 2028"
+    "descripcion": "Ground floor: parking for 2 cars, living room, dining room, built-in kitchen, pantry, half bath, storage room, covered laundry area, drying yard and covered terrace. Upstairs: primary bedroom with walk-in closet and bathroom, and two bedrooms with private bathrooms. Lot 235: with kitchen, November 2027, $2,940,000 MXN. Lot 46: with pool, covered carport and kitchen, February 2028, $3,490,000 MXN."
   - "niveles": "2 floors"
-    "entrega": "Lot 80: move-in ready · Lots 234 and 236: September 2027"
-    "descripcion": "Ground floor: parking for 2 cars, living room, dining room, built-in kitchen, pantry, bedroom with bathroom, half bath, indoor garden, terrace, laundry area and drying yard. Upstairs: primary bedroom with walk-in closet and bathroom, and two bedrooms with private bathrooms. Lot 80 (165 m²): ready to close and fully equipped (kitchen and closet cabinetry, air conditioners, ceiling fans, artificial turf, blinds, mirrors and light fixtures), $3,820,000 MXN. Lot 234 (195 m²): with covered carport and kitchen, September 2027, $3,695,000 MXN. Lot 236 (195 m²): with pool, covered carport and kitchen, September 2027, $3,920,000 MXN."
+    "entrega": "Lot 80: move-in ready · Lot 236: November 2027 · Lot 234: December 2027"
+    "descripcion": "Ground floor: parking for 2 cars, living room, dining room, built-in kitchen, pantry, bedroom with bathroom, half bath, indoor garden, terrace, laundry area and drying yard. Upstairs: primary bedroom with walk-in closet and bathroom, and two bedrooms with private bathrooms. Lot 80 (165 m²): ready to close and fully equipped (kitchen and closet cabinetry, air conditioners, ceiling fans, artificial turf, blinds, mirrors and light fixtures), $3,620,000 MXN. Lot 234 (195 m²): with covered carport and kitchen, December 2027, $3,390,000 MXN. Lot 236 (195 m²): with pool, covered carport and kitchen, November 2027, $3,690,000 MXN."
   "descripcion": |-
     Zensia is a residential park in Conkal, on the Mérida–Conkal corridor in northern Mérida, with 266 homes, 40% green areas and more than 20 amenities spread across 5 parks. It's close to La Isla, Altabrisa and Star Médica, and about 30 minutes from Progreso beach.
 

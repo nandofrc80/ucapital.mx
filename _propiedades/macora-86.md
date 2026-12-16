@@ -12,9 +12,13 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/sdkLYzSQm1xkbT4M8"
 precio: 0
 precio_desde: true
-entrega: "Inmediata (lotes 9 y 24) · Marzo 2027 a diciembre 2027"
+entrega: "Inmediata (lotes 9 y 24) · Julio a diciembre 2027"
 resumen: "Privada residencial en Santa Rita Cholul, zona de Altabrisa, a 5 minutos de Plaza Altabrisa y cerca del Periférico. Casas de 3 y 4 recámaras con family room y cuarto de servicio, y townhouse de 2 recámaras. Dos casas listas para escriturar. Alberca, cancha de pádel, terraza y juegos infantiles."
-precios_actualizados: "3 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
+promociones:
+  - texto: "Cierre de año: en las casas en preventa y el townhouse, el 10% de enganche se paga en dos partes, $250,000 en diciembre y el resto en marzo de 2027. Las dos casas listas para escriturar (lotes 9 y 24) se aseguran con $250,000 de enganche en diciembre."
+    en: "Year-end offer: on pre-sale homes and the townhouse, the 10% down payment is split in two, $250,000 MXN in December and the rest in March 2027. The two homes ready to close (lots 9 and 24) can be secured with a $250,000 MXN down payment in December."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (reserva por 10 días) o $50,000 MXN (reserva por 20 días)."
 enganche: "10% de enganche en casas y 20% en el townhouse en preventa; el saldo a la escrituración."
 financiamiento: "Crédito hipotecario bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -53,7 +57,7 @@ modelos:
     construccion: 162
     terreno: 158
     estacionamientos: 2
-    precio: 3795000
+    precio: 3640000
     entrega: "Diciembre 2027"
     disponibles: 1
     descripcion: "Planta baja: cochera techada para 2 autos, sala, comedor, cocina con media alacena, baño completo y área de servicio. Planta alta: recámara principal con clóset vestidor, baño y balcón, recámara secundaria con clóset vestidor y baño, y family room."
@@ -80,12 +84,12 @@ modelos:
     construccion: 184
     terreno: 265
     estacionamientos: 2
-    precio: 4430000
-    precio_max: 4480000
-    entrega: "Lote 9: inmediata · Lote 37: marzo 2027"
+    precio: 4090000
+    precio_max: 4280000
+    entrega: "Lote 9: inmediata · Lote 37: julio 2027"
     disponibles: 2
     descripcion: "Planta baja: sala, comedor, cocina, alacena, medio baño de visitas, cuarto de servicio con baño y patio de servicio. Planta alta: recámara principal con clóset vestidor y baño, dos recámaras con clóset y baño, y family room. Cochera para 2 autos."
-    adicionales: "Lote 9 (265 m², lista para escriturar, incluye alberca): $4,430,000. Lote 37 (306 m², terreno excedente, entrega marzo 2027): $4,480,000."
+    adicionales: "Lote 9 (265 m², lista para escriturar, incluye alberca): $4,090,000. Lote 37 (306 m², terreno excedente, entrega julio 2027): $4,280,000."
     fotos:
       - "/fotos/macora-86/d2-01.jpg"
       - "/fotos/macora-86/d2-02.jpg"
@@ -108,12 +112,12 @@ modelos:
     construccion: 196
     terreno: 265
     estacionamientos: 2
-    precio: 4490000
-    precio_max: 4900000
-    entrega: "Lote 24: inmediata · Lote 35: marzo 2027"
+    precio: 4170000
+    precio_max: 4680000
+    entrega: "Lote 24: inmediata · Lote 35: julio 2027"
     disponibles: 2
     descripcion: "Planta baja: sala, comedor, cocina, recámara con baño, medio baño de visitas, área de servicio y baño de servicio. Planta alta: recámara principal con clóset vestidor, baño y balcón, dos recámaras con clóset y baño, y family room. Cochera para 2 autos."
-    adicionales: "Lote 24 (265 m², frente al parque, lista para escriturar): $4,490,000. Lote 35 (344 m², esquina con terreno excedente, entrega marzo 2027): $4,900,000."
+    adicionales: "Lote 24 (265 m², frente al parque, lista para escriturar): $4,170,000. Lote 35 (344 m², esquina con terreno excedente, entrega julio 2027): $4,680,000."
     fotos:
       - "/fotos/macora-86/e-01.jpg"
       - "/fotos/macora-86/e-02.jpg"
@@ -125,7 +129,7 @@ modelos:
       - "/fotos/macora-86/e-08.jpg"
       - "/fotos/macora-86/e-09.jpg"
       - "/fotos/macora-86/e-plantas.jpg"
-  - nombre: "Modelo C1 (lote 39)"
+  - nombre: "Modelo C1"
     niveles: "2 plantas"
     plantas: 2
     recamara_pb: "si"
@@ -134,13 +138,15 @@ modelos:
     recamaras: 4
     banos: 5.5
     construccion: 241
-    terreno: 337
+    terreno: 265
+    terreno_max: 337
     estacionamientos: 2
-    precio: 5540000
-    entrega: "Abril 2027"
-    disponibles: 1
+    precio: 4895000
+    precio_max: 5330000
+    entrega: "Agosto 2027"
+    disponibles: 2
     descripcion: "Planta baja: recibidor con doble altura, sala, comedor, cocina, baño de visitas, recámara con clóset y baño, cuarto de servicio con baño y área de lavado, patio de tendido, bodega y patio posterior. Planta alta: family room, recámara principal con clóset vestidor y baño, y dos recámaras con clóset vestidor y baño. Cochera techada para 2 autos."
-    adicionales: "Lote de esquina con terreno excedente (337 m²)."
+    adicionales: "Lote 15 (265 m²): $4,895,000. Lote 39 (337 m², esquina con terreno excedente): $5,330,000."
     fotos:
       - "/fotos/macora-86/c1-01.jpg"
       - "/fotos/macora-86/c1-02.jpg"
@@ -154,7 +160,7 @@ modelos:
       - "/fotos/macora-86/c1-plantas.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "Move-in ready (lots 9 and 24) · March to December 2027"
+  "entrega": "Move-in ready (lots 9 and 24) · July to December 2027"
   "apartado": "Reserve with $10,000 MXN (held for 10 days) or $50,000 MXN (held for 20 days)."
   "enganche": "10% down on houses and 20% on the pre-sale townhouse; the balance at the deed signing."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
@@ -174,17 +180,17 @@ modelos:
     "descripcion": "Ground floor: covered carport for 2 cars, living room, dining room, kitchen with half pantry, full bathroom and service area. Upstairs: primary bedroom with walk-in closet, bathroom and balcony, second bedroom with walk-in closet and bathroom, and family room."
     "adicionales": "Includes electric cooktop, granite kitchen countertop, marble bathroom countertops, cistern, water tank, LED lighting and glass skylights. 20% down payment in pre-sale."
   - "niveles": "2 floors"
-    "entrega": "Lot 9: move-in ready · Lot 37: March 2027"
+    "entrega": "Lot 9: move-in ready · Lot 37: July 2027"
     "descripcion": "Ground floor: living room, dining room, kitchen, pantry, guest half bath, maid's room with bathroom and service patio. Upstairs: primary bedroom with walk-in closet and bathroom, two bedrooms with closet and bathroom, and family room. Parking for 2 cars."
-    "adicionales": "Lot 9 (265 m², ready to close, includes a pool): $4,430,000 MXN. Lot 37 (306 m², extra land, delivery March 2027): $4,480,000 MXN."
+    "adicionales": "Lot 9 (265 m², ready to close, includes a pool): $4,090,000 MXN. Lot 37 (306 m², extra land, delivery July 2027): $4,280,000 MXN."
   - "niveles": "2 floors"
-    "entrega": "Lot 24: move-in ready · Lot 35: March 2027"
+    "entrega": "Lot 24: move-in ready · Lot 35: July 2027"
     "descripcion": "Ground floor: living room, dining room, kitchen, bedroom with bathroom, guest half bath, service area and service bathroom. Upstairs: primary bedroom with walk-in closet, bathroom and balcony, two bedrooms with closet and bathroom, and family room. Parking for 2 cars."
-    "adicionales": "Lot 24 (265 m², facing the park, ready to close): $4,490,000 MXN. Lot 35 (344 m², corner lot with extra land, delivery March 2027): $4,900,000 MXN."
+    "adicionales": "Lot 24 (265 m², facing the park, ready to close): $4,170,000 MXN. Lot 35 (344 m², corner lot with extra land, delivery July 2027): $4,680,000 MXN."
   - "niveles": "2 floors"
-    "entrega": "April 2027"
+    "entrega": "August 2027"
     "descripcion": "Ground floor: double-height entry, living room, dining room, kitchen, guest bathroom, bedroom with closet and bathroom, maid's room with bathroom and laundry area, drying patio, storage room and back patio. Upstairs: family room, primary bedroom with walk-in closet and bathroom, and two bedrooms with walk-in closet and bathroom. Covered carport for 2 cars."
-    "adicionales": "Corner lot with extra land (337 m²)."
+    "adicionales": "Lot 15 (265 m²): $4,895,000 MXN. Lot 39 (337 m², corner lot with extra land): $5,330,000 MXN."
   "descripcion": |-
     Macora 86 is a residential gated community in Santa Rita Cholul, in the Altabrisa area of northern Mérida, 5 minutes from Plaza Altabrisa and close to the Manuel Berzunza ring road, Uptown, La Isla, The Harbor, Star Médica, CÉNIT Medical Center and Faro del Mayab Hospital.
 

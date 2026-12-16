@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Marzo 2027"
 resumen: "Torre boutique de 24 departamentos en Montes de Amé, junto al Corredor San Angelo, con elevador. 1 recámara + estudio, 65 m² con balcón."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
+promociones:
+  - texto: "Cierres en diciembre: departamento llave en mano en $2,990,000 con contrato de renta de 1 año por $15,000 netos al mes y administración incluida. Pregúntanos qué departamentos aplican."
+    en: "December closings: turnkey apartment at $2,990,000 MXN with a 1-year lease at $15,000 MXN net per month and management included. Ask us which apartments qualify."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN."
 enganche: "Firma con 10% de enganche y el saldo en marzo de 2027."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -48,7 +52,7 @@ modelos:
     precio: 2875000
     precio_max: 3125000
     entrega: "Marzo 2027"
-    disponibles: 17
+    disponibles: 15
     descripcion: "Departamento de 65 m² en total (59 m² interiores y balcón de 6 m²): cocina, área social de sala y comedor, estudio, recámara con clóset vestidor, baño completo y clóset de lavado. Incluye 1 cajón de estacionamiento. Piso 1 desde $2,875,000, piso 2 desde $2,975,000 y piso 3 desde $3,125,000."
     fotos:
       - "/fotos/montangelo/sala-2.jpg"
