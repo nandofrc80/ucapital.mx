@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a abril 2027"
 resumen: "Fraccionamiento cerrado en Conkal, sin cuota de mantenimiento, con casas de una planta y 2 recámaras o de dos plantas y 3 recámaras, en terrenos desde 192 m², con techos a 3 m de altura y cocina con carpintería. Hay casas listas para entregar y otras con entrega hasta abril de 2027."
-precios_actualizados: "29 de noviembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 promociones:
   - texto: "Este diciembre te regalamos los clósets de las recámaras."
     en: "This December, bedroom closets are included at no cost."
@@ -52,12 +52,12 @@ modelos:
     terreno: 192
     terreno_max: 339.22
     estacionamientos: 2
-    precio: 2260000
-    precio_max: 2850000
+    precio: 2327800
+    precio_max: 2935500
     entrega: "Inmediata a abril 2027"
-    disponibles: 17
+    disponibles: 15
     descripcion: "Casa de una planta: cochera para 2 autos, sala-comedor, cocina con alacena y barra de granito con carpintería de caobilla, recámara al frente con clóset y acceso al baño completo de visitas, segunda recámara con clóset y baño completo, separada por un cubo de luz con jardín, y área de lavado al exterior. Techos a 3 m de altura, pisos cerámicos Interceramic de 50 × 50, cancelería negra con cristal de 6 mm, preparaciones para aire acondicionado en recámaras y sala, cisterna, tinaco con bomba, biodigestor y barda perimetral de 2 m."
-    adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,260,000; lotes más amplios, de 232 a 339 m², de $2,400,000 a $2,850,000."
+    adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,327,800; lotes más amplios, de 232 a 339 m², de $2,472,000 a $2,935,500."
     fotos:
       - "/fotos/quintas-chaka/flex-fachada.jpg"
       - "/fotos/quintas-chaka/flex-comedor-cocina.jpg"
@@ -87,12 +87,12 @@ modelos:
     terreno: 192
     terreno_max: 287.17
     estacionamientos: 2
-    precio: 2700000
-    precio_max: 3193000
+    precio: 2811900
+    precio_max: 3288790
     entrega: "Inmediata a marzo 2027"
-    disponibles: 6
+    disponibles: 5
     descripcion: "Casa de dos plantas. Planta baja: cochera para 2 autos, sala-comedor, cocina con barra, dos recámaras y dos baños completos. Planta alta: tercera recámara con baño completo. Techos a 3 m de altura y cocina con carpintería."
-    adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,700,000; lotes de 245 a 287 m², de $2,980,000 a $3,193,000."
+    adicionales: "Precio según el lote: terrenos de 192 m² (8 × 24 m) desde $2,811,900; lotes de 245 a 287 m², de $3,069,400 a $3,288,790."
     fotos:
       - "/fotos/quintas-chaka/plus-fachada.jpg"
       - "/fotos/quintas-chaka/plus-sala-comedor.jpg"
@@ -119,11 +119,11 @@ modelos:
   - "niveles": "1 floor"
     "entrega": "Move-in ready to April 2027"
     "descripcion": "Single-story home: parking for 2 cars, living and dining room, kitchen with pantry and granite bar with caobilla wood cabinetry, front bedroom with closet and access to the full guest bathroom, second bedroom with closet and full bathroom, separated by a garden light well, and outdoor laundry area. 3 m ceilings, 50 × 50 Interceramic floor tiles, black window frames with 6 mm glass, A/C prep in bedrooms and living room, cistern, water tank with pump, septic biodigester and 2 m perimeter wall."
-    "adicionales": "Price depends on the lot: 192 m² lots (8 × 24 m) from $2,260,000 MXN; larger lots of 232 to 339 m² from $2,400,000 to $2,850,000."
+    "adicionales": "Price depends on the lot: 192 m² lots (8 × 24 m) from $2,327,800 MXN; larger lots of 232 to 339 m² from $2,472,000 to $2,935,500."
   - "niveles": "2 floors"
     "entrega": "Move-in ready to March 2027"
     "descripcion": "Two-story home. Ground floor: parking for 2 cars, living and dining room, kitchen with bar, two bedrooms and two full bathrooms. Upstairs: third bedroom with full bathroom. 3 m ceilings and fitted kitchen cabinetry."
-    "adicionales": "Price depends on the lot: 192 m² lots (8 × 24 m) from $2,700,000 MXN; lots of 245 to 287 m² from $2,980,000 to $3,193,000."
+    "adicionales": "Price depends on the lot: 192 m² lots (8 × 24 m) from $2,811,900 MXN; lots of 245 to 287 m² from $3,069,400 to $3,288,790."
   "descripcion": |-
     Quintas Chaká is a walled subdivision of single- and two-story homes in Conkal, northeast of Mérida, with access toward the north of the city and close to shopping centers, supermarkets, hospitals and universities. Its first phase has 38 lots, most of them 8 × 24 m (192 m²). It has a single entrance but is not a gated community: there is no gate arm or security staff, no condominium regime and no maintenance fee.
 
