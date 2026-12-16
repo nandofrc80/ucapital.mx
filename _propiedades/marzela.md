@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2031"
 resumen: "Privada de 262 lotes residenciales en Conkal, todos con orientación norte-sur, con casa club, alberca con canal de nado, parque acuático infantil, canchas de pádel, gimnasio y sport bar. Lotes de 205 a 338 m² con financiamiento hasta 48 meses sin intereses."
-precios_actualizados: "9 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
+promociones:
+  - texto: "Promoción decembrina en lotes participantes de 212.96 m²: 10% de enganche, 60 mensualidades de $5,500 y el saldo contra entrega. Precio del lote con este plan: $726,200. Sujeto a disponibilidad."
+    en: "December offer on participating 212.96 m² lots: 10% down, 60 monthly payments of $5,500 MXN and the balance on delivery. Lot price under this plan: $726,200 MXN. Subject to availability."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "Planes a 12, 24, 36 o 48 meses sin intereses: 12% de enganche, mensualidades fijas y un saldo de alrededor del 40% contra entrega. A mayor plazo, mayor precio por m² (de $3,040 a $3,410). De contado: 80% a la firma y 20% contra entrega."
 financiamiento: "Recursos propios. Te asesoramos sin costo con el plan de pagos que más te convenga."
