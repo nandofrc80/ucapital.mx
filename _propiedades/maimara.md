@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Dos torres con 40 departamentos amplios en Temozón Norte, con elevador, alberca y gimnasio. Últimos departamentos Prime de 104 m² y penthouses de 3 recámaras con rooftop, listos para entregar."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 promociones:
   - texto: "Aparta tu departamento y recibe 3 minisplits inverter con instalación incluida: 2 de 12,000 BTU y 1 de 18,000 o 24,000 BTU, según el modelo."
     en: "Reserve your apartment and get 3 inverter mini-splits with installation included: two 12,000 BTU and one 18,000 or 24,000 BTU, depending on the model."
@@ -51,8 +51,9 @@ modelos:
     construccion: 104
     estacionamientos: 1
     precio: 3695000
+    precio_max: 3895000
     entrega: "Inmediata"
-    disponibles: 2
+    disponibles: 3
     descripcion: "Departamento de 104 m² habitables con balcón: sala, comedor, cocina, área de lavado, recámara principal con baño completo y recámara secundaria con baño completo. Se entrega con cerradura digital, apagadores inteligentes, clósets vestidos, parrilla de inducción y campana."
     fotos:
       - "/fotos/maimara/prime-10.jpg"
@@ -69,6 +70,7 @@ modelos:
     construccion: 123
     estacionamientos: 2
     precio: 4995000
+    precio_max: 5095000
     entrega: "Inmediata"
     disponibles: 3
     descripcion: "Penthouse de 123 m² habitables, con terraza de 29 a 36 m² y rooftop privado de 28 m²: sala, comedor, cocina, área de lavado y 3 recámaras con 3 baños. Incluye 2 cajones de estacionamiento."

@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero 2029"
 resumen: "45 departamentos de 1, 2 y 3 recámaras en Temozón Norte, con casa club con piscina, jardín central, cowork, game room, gimnasio y pet park. Opciones en planta baja con jardín privado y un esquema de enganche diferido a 24 meses."
-precios_actualizados: "30 de noviembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa, otro 10% diferido en 24 meses y el saldo a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -107,12 +107,12 @@ modelos:
     banos: 2
     construccion: 60
     estacionamientos: 1
-    precio: 2390000
+    precio: 2450000
     precio_max: 2790000
     entrega: "Enero 2029"
-    disponibles: 10
+    disponibles: 9
     descripcion: "Departamento de 60 m² más balcón de 4.5 m² en niveles 1 a 4: cocina con isla, clóset de lavado, sala y comedor con vista al balcón, y dos recámaras con clóset, cada una con su baño. Incluye 1 cajón de estacionamiento."
-    adicionales: "Precio según nivel: de $2,390,000 a $2,790,000."
+    adicionales: "Precio según nivel: de $2,450,000 a $2,790,000."
     fotos:
       - "/fotos/vaus/planta-c.jpg"
       - "/fotos/vaus/sala-c.jpg"
@@ -210,7 +210,7 @@ modelos:
   - "niveles": "2 bedrooms · with balcony"
     "entrega": "January 2029"
     "descripcion": "60 m² apartment plus a 4.5 m² balcony on levels 1 to 4: kitchen with island, laundry closet, living and dining area facing the balcony, and two bedrooms with closets, each with its own bathroom. Includes 1 parking space."
-    "adicionales": "Price depends on the level: from $2,390,000 to $2,790,000 MXN."
+    "adicionales": "Price depends on the level: from $2,450,000 to $2,790,000 MXN."
   - "niveles": "2 bedrooms · ground floor with garden"
     "entrega": "January 2029"
     "descripcion": "64 m² ground-floor apartment with a 16 m² private garden: kitchen with island, laundry closet, living and dining area facing the garden, and two bedrooms with closets, each with its own bathroom. Includes 1 parking space."

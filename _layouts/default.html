@@ -42,7 +42,7 @@
   {%- assign _img = _pp.portada | default: "/assets/img/og-ucapital.jpg" -%}
   <title>{{ _t }}</title>
   <meta name="description" content="{{ _d | strip_html | strip_newlines | escape }}">
-  {%- if page.borrador %}
+  {%- if page.borrador or page.publicado == false or _pp.publicado == false %}
   <meta name="robots" content="noindex, nofollow">{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {%- if L == "en" %}{% assign _es = ALT %}{% assign _en = page.url %}{% else %}{% assign _es = page.url %}{% assign _en = ALT %}{% endif %}

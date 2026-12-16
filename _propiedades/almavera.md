@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Privada de solo 8 townhouses de 3 recámaras en la zona de Caucel, al norte poniente de Mérida, cada una con rooftop y alberca privada. Listas para entregar, cerca del periférico y a minutos del aeropuerto."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 promociones:
   - texto: "Este diciembre, con tu casa recibes de regalo clóset en la recámara principal y aires acondicionados en la sala-comedor y en la recámara principal."
     en: "This December, your home comes with a free closet in the primary bedroom and air conditioners in the living-dining room and the primary bedroom."

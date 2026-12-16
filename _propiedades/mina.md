@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2028 a junio 2029"
 resumen: "Edificio de 76 departamentos en Temozón Norte con alberca, rooftop, cowork, cava y family kitchen. De 1 y 2 recámaras, de 39 a 65 m²; en planta baja hay opciones con jardín y alberca privada."
-precios_actualizados: "12 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y otro 10% diferido a 24 meses; el saldo a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

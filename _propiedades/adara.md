@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a marzo 2027"
 resumen: "Privada de 75 residencias de 3 y 4 recámaras en Temozón Norte, todas con alberca y paneles solares. Ocho modelos, de una y dos plantas."
-precios_actualizados: "12 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $25,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor de la casa. No se aceptan enganches en efectivo."
 financiamiento: "Crédito bancario o recursos propios mediante transferencia. Te asesoramos sin costo con las opciones y requisitos."

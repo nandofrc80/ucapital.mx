@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Edificio boutique de 26 departamentos en Altabrisa con rooftop, alberca y gimnasio. Últimos departamentos de 2 recámaras de 105 a 114 m² de construcción, listos para entregar."
-precios_actualizados: "12 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor del departamento."
 financiamiento: "Crédito bancario, Infonavit Total o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

@@ -14,10 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Última unidad disponible en este desarrollo terminado de Temozón Norte: loft de 1 recámara en dos niveles con balcón, a precio especial. Rooftop con alberca, cancha de pádel, cowork y terraza con asadores."
-precios_actualizados: "1 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 promociones:
-  - texto: "Última unidad: departamento 320 tipo E a $1,997,000 (precio de lista $2,250,000)."
-    en: "Last unit: apartment 320, type E, at $1,997,000 MXN (list price $2,250,000 MXN)."
+  - texto: "Última unidad: departamento 320 tipo E a $1,997,000 (antes $2,250,000) y semiamueblado: refrigerador, microondas, box con colchón matrimonial, 2 espejos en baños ya instalados, y ventilador de sala y aire acondicionado de 12,000 BTU (sin instalar)."
+    en: "Last unit: apartment 320, type E, at $1,997,000 MXN (was $2,250,000 MXN), semi-furnished: refrigerator, microwave, double bed base with mattress, 2 bathroom mirrors already installed, plus a living room fan and a 12,000 BTU air conditioner (not installed)."
+    hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma y el saldo a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

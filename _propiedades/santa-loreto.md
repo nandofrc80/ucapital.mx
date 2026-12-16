@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a noviembre 2027"
 resumen: "Casas de 2 y 3 recámaras a unos metros del periférico en Caucel, alrededor de un gran parque central con canchas de pádel, skate park, yoga park, pet park y juegos infantiles. Casas listas para entregar en Privada Zamná y en preventa en Privada Balám."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 promociones:
   - texto: "Descuento en la Privada Zamná: modelo A a $2,699,000 (antes $2,910,000) y modelo A2 a $2,799,000 (antes $2,975,000)."
     en: "Discount in Privada Zamná: model A at $2,699,000 MXN (was $2,910,000) and model A2 at $2,799,000 MXN (was $2,975,000)."
@@ -106,9 +106,9 @@ modelos:
     precio: 2975000
     precio_max: 3210000
     entrega: "Inmediata a noviembre 2027"
-    disponibles: 10
+    disponibles: 9
     descripcion: "Planta baja: cochera para 2 autos, jardín frontal, sala, comedor, cocina con meseta de granito, medio baño de visitas, patio de servicio, bodega y alacena. Planta alta: recámara principal con baño completo, recámara secundaria y baño completo."
-    adicionales: "Privada Zamná, entrega inmediata: $2,975,000 (4 casas). Privada Balám, entrega noviembre 2027: de $3,075,000 a $3,210,000 (6 casas)."
+    adicionales: "Privada Zamná, entrega inmediata: $2,975,000 (3 casas). Privada Balám, entrega noviembre 2027: de $3,075,000 a $3,210,000 (6 casas)."
     fotos:
       - "/fotos/santa-loreto/fachada-a2.jpg"
       - "/fotos/santa-loreto/a2-patio.jpg"
@@ -128,9 +128,9 @@ modelos:
     precio: 3240000
     precio_max: 3490000
     entrega: "Inmediata a noviembre 2027"
-    disponibles: 5
+    disponibles: 4
     descripcion: "Planta baja: cochera para 2 autos, jardín frontal, sala, comedor, cocina con alacena, medio baño de visitas, área de lavado, terraza y recámara principal con clóset vestidor y baño completo. Planta alta: dos recámaras con área de clóset y baño completo compartido."
-    adicionales: "Privada Zamná, entrega inmediata: $3,240,000 (3 casas). Privada Balám, entrega noviembre 2027: $3,420,000 y $3,490,000."
+    adicionales: "Privada Zamná, entrega inmediata: $3,240,000 (2 casas). Privada Balám, entrega noviembre 2027: $3,420,000 y $3,490,000."
     fotos:
       - "/fotos/santa-loreto/fachada-g.jpg"
   - nombre: "B"
@@ -203,11 +203,11 @@ modelos:
   - "niveles": "2 floors"
     "entrega": "Immediate to November 2027"
     "descripcion": "Ground floor: parking for 2 cars, front garden, living room, dining room, kitchen with granite countertop, guest half bath, service patio, storage and pantry. Upper floor: primary bedroom with full bathroom, secondary bedroom and full bathroom."
-    "adicionales": "Privada Zamná, immediate delivery: $2,975,000 MXN (4 homes). Privada Balám, delivery November 2027: from $3,075,000 to $3,210,000 MXN (6 homes)."
+    "adicionales": "Privada Zamná, immediate delivery: $2,975,000 MXN (3 homes). Privada Balám, delivery November 2027: from $3,075,000 to $3,210,000 MXN (6 homes)."
   - "niveles": "2 floors"
     "entrega": "Immediate to November 2027"
     "descripcion": "Ground floor: parking for 2 cars, front garden, living room, dining room, kitchen with pantry, guest half bath, laundry area, terrace and primary bedroom with walk-in closet and full bathroom. Upper floor: two bedrooms with closet space and shared full bathroom."
-    "adicionales": "Privada Zamná, immediate delivery: $3,240,000 MXN (3 homes). Privada Balám, delivery November 2027: $3,420,000 and $3,490,000 MXN."
+    "adicionales": "Privada Zamná, immediate delivery: $3,240,000 MXN (2 homes). Privada Balám, delivery November 2027: $3,420,000 and $3,490,000 MXN."
   - "niveles": "2 floors"
     "entrega": "Immediate to November 2027"
     "descripcion": "Ground floor: parking for 2 cars, front garden, living room, dining room, kitchen with granite countertop, guest half bath, service patio, pantry and covered terrace. Upper floor: primary bedroom with full bathroom, two secondary bedrooms and shared full bathroom."

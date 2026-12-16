@@ -17,7 +17,7 @@ resumen: "Privada residencial sobre la carretera a Chicxulub con más de 10,000 
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor de la casa."
 financiamiento: "Crédito bancario, recursos propios, Infonavit Total o Cofinavit. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "9 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 portada: /fotos/gran-bosco/acceso.jpg
 fotos:
   - /fotos/gran-bosco/acceso.jpg
@@ -64,8 +64,8 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 2470000
-    entrega: "Diciembre 2027 a septiembre 2028"
-    disponibles: 11
+    entrega: "Enero a septiembre 2028"
+    disponibles: 10
     descripcion: "Casa de una planta: media cochera techada para 2 autos, sala, comedor, cocina al frente, recámara con espacio para clóset y baño completo, segunda recámara con espacio para clóset y baño completo, área de lavado techada y alberca."
     fotos:
       - "/fotos/gran-bosco/a-104-1.jpg"
@@ -326,7 +326,7 @@ modelos:
   - "Green areas"
   "modelos":
   - "descripcion": "One-story home: half-covered carport for 2 cars, living room, dining room, kitchen at the front, bedroom with closet space and full bathroom, second bedroom with closet space and full bathroom, covered laundry area and pool."
-    "entrega": "December 2027 to September 2028"
+    "entrega": "January to September 2028"
   - "descripcion": "Ground floor: semi-covered carport for 2 cars, living room, dining room, guest half bath, kitchen, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and a second bedroom with closet area and full bathroom."
     "entrega": "Move-in ready"
   - "descripcion": "Ground floor: semi-covered carport for 2 cars, living room, dining room, guest half bath, kitchen, covered terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and a second bedroom with closet area and full bathroom."

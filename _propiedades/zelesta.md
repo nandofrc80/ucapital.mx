@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Edificio privado de solo 18 departamentos en Dzityá, con rooftop, alberca y área grill. Último departamento de 2 recámaras listo para entregar, sin enganche."
-precios_actualizados: "9 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN y pasas directo a escritura, sin enganche."
 enganche: "0% de enganche este mes; el pago es a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

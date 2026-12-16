@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: Inmediata (lote 2) · Finales de 2026 (lotes 15 a 18)
 resumen: Casas de 3 recámaras con alberca, cochera techada y acabados de mármol travertino dentro de Alma Residencial, privada boutique de Cholul con piscina con canal de nado, cancha de pádel, salones climatizados y parque. Una casa lista para escriturar y cuatro por entregar.
-precios_actualizados: 4 de diciembre de 2026
+precios_actualizados: "16 de diciembre de 2026"
 apartado: Aparta con $10,000 MXN.
 enganche: 10% de enganche y el saldo a la escrituración.
 financiamiento: Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos.
