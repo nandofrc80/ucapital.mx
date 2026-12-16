@@ -33,6 +33,7 @@ alt: "/en/"
             <select name="zona"><option value="">Todas</option>{% for z in zonas %}<option>{{ z }}</option>{% endfor %}</select>
           </label>
           {% include filtro-precio.html modo="buscador" %}
+          {% include filtro-entrega.html %}
           <button class="btn btn--navy" type="submit">Buscar</button>
         </form>
       </div>

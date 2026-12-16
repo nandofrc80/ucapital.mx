@@ -11,7 +11,6 @@ body_class: pagina-catalogo
 {%- assign publicadas = site.propiedades | where_exp: "p", "p.publicado != false" | sort: "orden" -%}
 {%- assign tipos = publicadas | map: "tipo" | uniq | sort -%}
 {%- assign zonas = publicadas | map: "zona" | uniq | sort -%}
-{%- assign estatuses = publicadas | map: "estatus" | uniq | sort -%}
 
 <section class="page-head">
   <div class="shell">
@@ -33,7 +32,7 @@ body_class: pagina-catalogo
       {% include buscar-nombre.html lista=publicadas %}
       <label><span>Type</span><select name="tipo"><option value="">All</option>{% for t in tipos %}<option value="{{ t }}">{{ T.tipos[t] | default: t }}</option>{% endfor %}</select></label>
       <label><span>Area</span><select name="zona"><option value="">All</option>{% for z in zonas %}<option>{{ z }}</option>{% endfor %}</select></label>
-      <label><span>Status</span><select name="estatus"><option value="">All</option>{% for e in estatuses %}<option value="{{ e }}">{{ T.estatuses[e] | default: e }}</option>{% endfor %}</select></label>
+      {% include filtro-entrega.html %}
       {% include filtro-precio.html modo="rango" %}
       <label><span>Bedrooms</span>
         <select name="rec"><option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select>

@@ -165,6 +165,7 @@ es:
   # Valores de datos
   tipos: { Casa: "Casa", Departamento: "Departamento", Townhouse: "Townhouse", Terreno: "Terreno" }
   estatuses: { Preventa: "Preventa", "Entrega inmediata": "Entrega inmediata", "Últimas unidades": "Últimas unidades", Vendido: "Vendido" }
+  estatus_mixto: "Inmediata y preventa"
   niveles: { "1 planta": "1 planta", "1 planta (ampliable)": "1 planta (ampliable)", "2 plantas": "2 plantas", "3 plantas": "3 plantas" }
 
 en:
@@ -329,5 +330,6 @@ en:
   en_redes: "U·Capital on"
   tipos: { Casa: "House", Departamento: "Apartment", Townhouse: "Townhouse", Terreno: "Land" }
   estatuses: { Preventa: "Pre-sale", "Entrega inmediata": "Move-in ready", "Últimas unidades": "Last units", Vendido: "Sold" }
+  estatus_mixto: "Move-in ready & pre-sale"
   niveles: { "1 planta": "1 story", "1 planta (ampliable)": "1 story (expandable)", "2 plantas": "2 stories", "3 plantas": "3 stories" }
   meses: "enero:January|febrero:February|marzo:March|abril:April|mayo:May|junio:June|julio:July|agosto:August|septiembre:September|octubre:October|noviembre:November|diciembre:December"

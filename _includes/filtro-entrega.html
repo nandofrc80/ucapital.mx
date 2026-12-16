@@ -1,0 +1,8 @@
+{%- comment -%}
+  Filtro por entrega (catálogo y buscador de inicio, ES y EN). Revisa la entrega de CADA modelo:
+  un desarrollo con casas listas y otras en preventa aparece en las dos opciones.
+{%- endcomment -%}
+{%- assign _en = false -%}{%- if page.lang == "en" %}{% assign _en = true %}{% endif -%}
+<label><span>{% if _en %}Delivery{% else %}Entrega{% endif %}</span>
+  <select name="entrega"><option value="">{% if _en %}Any{% else %}Cualquiera{% endif %}</option><option value="inmediata">{% if _en %}Move-in ready{% else %}Entrega inmediata{% endif %}</option><option value="preventa">{% if _en %}Pre-sale{% else %}Preventa{% endif %}</option></select>
+</label>

@@ -35,6 +35,7 @@ body_class: pagina-inicio
             <select name="zona"><option value="">All</option>{% for z in zonas %}<option>{{ z }}</option>{% endfor %}</select>
           </label>
           {% include filtro-precio.html modo="buscador" %}
+          {% include filtro-entrega.html %}
           <button class="btn btn--navy" type="submit">Search</button>
         </form>
       </div>

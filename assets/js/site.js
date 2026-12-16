@@ -120,7 +120,7 @@
   if (filtros && grid) {
     var cards = $$(".card", grid), out = $("[data-resultados]"), vacio = $("[data-vacio]");
     var params = new URLSearchParams(window.location.search);
-    var CLAVES = ["q", "tipo", "zona", "estatus", "min", "max", "rec", "plantas", "alberca", "cochera", "terreno", "pb"];
+    var CLAVES = ["q", "tipo", "zona", "entrega", "min", "max", "rec", "plantas", "alberca", "cochera", "terreno", "pb"];
     CLAVES.forEach(function (k) {
       var el = filtros.elements[k];
       if (!el || !params.get(k)) return;
@@ -154,6 +154,8 @@
       if (!c._m) { try { c._m = JSON.parse(c.dataset.modelos || "[]"); } catch (e) { c._m = []; } }
       return c._m;
     };
+    /* Ligas anteriores con ?estatus= */
+    if (params.get("estatus") && !params.get("entrega") && filtros.elements.entrega) filtros.elements.entrega.value = params.get("estatus") === "Entrega inmediata" ? "inmediata" : params.get("estatus") === "Preventa" ? "preventa" : "";
     /* Rango del buscador de inicio (?pres=3500000-4000000) */
     if (params.get("pres")) {
       var pz = params.get("pres").split("-");
@@ -163,7 +165,7 @@
     var aplicar = function () {
       var f = filtros.elements, n = 0;
       var q = f.q ? norm(f.q.value) : "";
-      var tipo = f.tipo.value, zona = f.zona.value, est = f.estatus.value;
+      var tipo = f.tipo.value, zona = f.zona.value, ent = f.entrega ? f.entrega.value : "";
       var min = f.min ? parseFloat(f.min.value) || 0 : 0;
       var max = parseFloat(f.max.value) || 0, rec = parseFloat(f.rec.value) || 0;
       if (min && max && min > max) { var tmp = min; min = max; max = tmp; }
@@ -184,11 +186,12 @@
                (!pl || (pl === 1 ? m.pl === 1 : m.pl >= 2)) &&
                (!pb || m.pb === "si" || m.pb === "opcional") &&
                cumple(m.al, al) && cumple(m.co, co) &&
+               (!ent || (ent === "inmediata" ? m["in"] === 1 : m.pre === 1)) &&
                (!te || m.te >= te);
       };
       cards.forEach(function (c) {
         var ms = modelosDe(c);
-        var porModelo = !ms.length ? !extras : ms.some(function (m) {
+        var porModelo = !ms.length ? !extras && !ent : ms.some(function (m) {
           /* Sin precio cargado no se descarta por precio */
           if (!m.p) m = Object.assign({}, m, { p: 0, pm: Infinity });
           return modeloOk(m);
@@ -196,7 +199,6 @@
         var ok = (!q || coincide(c, q)) &&
                  (!tipo || c.dataset.tipo === tipo) &&
                  (!zona || c.dataset.zona === zona) &&
-                 (!est || c.dataset.estatus === est) &&
                  porModelo;
         c.hidden = !ok;
         if (ok) n++;

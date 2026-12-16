@@ -7,7 +7,7 @@ layout: default
   La lista de desarrollos se arma SOLA con los filtros del encabezado del archivo:
     tipo:       Casa | Departamento (vacío = todos)
     zonas:      lista de zonas tal como aparecen en el campo "zona" de cada desarrollo (vacío = todas)
-    estatus:    Preventa | Entrega inmediata (vacío = todos)
+    estatus:    Preventa | Entrega inmediata (vacío = todos; se revisa la entrega de cada modelo, así que un desarrollo mixto sale en las dos)
     una_planta: true = solo desarrollos con al menos un modelo de una planta
     playa:      true = solo desarrollos marcados con playa: true (costa)
   Al publicar un desarrollo nuevo, aparece aquí automáticamente si cumple los filtros.
@@ -19,7 +19,17 @@ layout: default
   {%- assign ok = true -%}
   {%- if page.tipo and o.tipo != page.tipo %}{% assign ok = false %}{% endif -%}
   {%- if page.zonas and page.zonas.size > 0 %}{% unless page.zonas contains o.zona %}{% assign ok = false %}{% endunless %}{% endif -%}
-  {%- if page.estatus and o.estatus != page.estatus %}{% assign ok = false %}{% endif -%}
+  {%- if page.estatus -%}
+    {%- assign _hay = false -%}{%- assign _ms = o.modelos -%}
+    {%- for m in _ms -%}
+      {%- assign _e = m.entrega | default: o.entrega | default: "" | downcase -%}
+      {%- if _e contains "inmediata" -%}
+        {%- if page.estatus == "Entrega inmediata" %}{% assign _hay = true %}{% elsif _e contains "202" or _e contains "203" or _e contains "preventa" %}{% assign _hay = true %}{% endif -%}
+      {%- elsif page.estatus == "Preventa" %}{% assign _hay = true %}{% endif -%}
+    {%- endfor -%}
+    {%- if _ms == nil and o.estatus == page.estatus %}{% assign _hay = true %}{% endif -%}
+    {%- unless _hay %}{% assign ok = false %}{% endunless -%}
+  {%- endif -%}
   {%- if page.playa and o.playa != true %}{% assign ok = false %}{% endif -%}
   {%- if page.una_planta %}{% assign _up = o.modelos | where: "plantas", 1 | size %}{% if _up == 0 %}{% assign ok = false %}{% endif %}{% endif -%}
   {%- if ok %}{% assign lista = lista | push: o %}{% endif -%}

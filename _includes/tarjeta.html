@@ -6,10 +6,10 @@
 {%- assign tp_est = T.estatuses[tp.estatus] | default: tp.estatus -%}
 {%- capture tp_modelos -%}[{%- if tp.modelos and tp.modelos.size > 0 -%}
 {%- for m in tp.modelos -%}{%- assign _ent = m.entrega | default: tp.entrega | default: "" | downcase -%}
-{"p":{{ m.precio | default: 0 }},"pm":{{ m.precio_max | default: m.precio | default: 0 }},"r":{{ m.recamaras | default: 0 }},"rm":{{ m.recamaras_max | default: m.recamaras | default: 0 }},"pl":{{ m.plantas | default: 0 }},"pb":"{{ m.recamara_pb }}","al":"{{ m.alberca }}","co":"{{ m.cochera_techada }}","te":{{ m.terreno | default: 0 }},"in":{% if _ent contains "inmediata" %}1{% else %}0{% endif %}}{% unless forloop.last %},{% endunless %}
+{"p":{{ m.precio | default: 0 }},"pm":{{ m.precio_max | default: m.precio | default: 0 }},"r":{{ m.recamaras | default: 0 }},"rm":{{ m.recamaras_max | default: m.recamaras | default: 0 }},"pl":{{ m.plantas | default: 0 }},"pb":"{{ m.recamara_pb }}","al":"{{ m.alberca }}","co":"{{ m.cochera_techada }}","te":{{ m.terreno | default: 0 }},"in":{% if _ent contains "inmediata" %}1{% else %}0{% endif %},"pre":{% if _ent contains "inmediata" %}{% if _ent contains "202" or _ent contains "203" or _ent contains "preventa" %}1{% else %}0{% endif %}{% else %}1{% endif %}}{% unless forloop.last %},{% endunless %}
 {%- endfor -%}
 {%- else -%}{%- assign _ent = tp.entrega | default: "" | downcase -%}
-{"p":{{ st_precio | default: 0 }},"pm":{{ st_precio | default: 0 }},"r":{{ tp.recamaras | default: 0 }},"rm":{{ tp.recamaras | default: 0 }},"pl":0,"pb":"","al":"","co":"","te":{{ tp.terreno | default: 0 }},"in":{% if _ent contains "inmediata" %}1{% else %}0{% endif %}}
+{"p":{{ st_precio | default: 0 }},"pm":{{ st_precio | default: 0 }},"r":{{ tp.recamaras | default: 0 }},"rm":{{ tp.recamaras | default: 0 }},"pl":0,"pb":"","al":"","co":"","te":{{ tp.terreno | default: 0 }},"in":{% if _ent contains "inmediata" %}1{% else %}0{% endif %},"pre":{% if _ent contains "inmediata" %}{% if _ent contains "202" or _ent contains "203" or _ent contains "preventa" %}1{% else %}0{% endif %}{% else %}1{% endif %}}
 {%- endif -%}]{%- endcapture -%}
 {%- capture tp_mods -%}{%- for m in tp.modelos -%}{{ m.nombre | escape }}::{{ m.nombre | slugify }}{% unless forloop.last %}|{% endunless %}{%- endfor -%}{%- endcapture -%}
 <article class="card" data-nombre="{{ tp.nombre | escape }}" data-mods="{{ tp_mods | strip }}" data-tipo="{{ tp.tipo }}" data-zona="{{ tp.zona }}" data-estatus="{{ tp.estatus }}" data-precio="{{ st_precio }}" data-modelos='{{ tp_modelos | strip_newlines }}' data-recamaras="{{ st_rec_max }}">
@@ -17,7 +17,7 @@
     <div class="card__media">
       {%- assign tp_img = tp.portada | default: tp.fotos.first -%}<img src="{{ tp_img | prepend: "@" | replace_first: "@/fotos/", "/fotos/min/" | remove_first: "@" | relative_url }}" onerror="this.onerror=null;this.src='{{ tp_img | relative_url }}'" alt="{{ tp.nombre }} — {{ tp_tipo }} {{ T.en_venta }} {{ T.en_zona }} {{ tp.zona }}" loading="lazy" decoding="async">
       <div class="card__badges">
-        {%- if tp.estatus %}<span class="badge">{{ tp_est }}</span>{% endif -%}
+        {%- if tp.estatus %}<span class="badge">{% if tp_modelos contains '"in":1' and tp_modelos contains '"pre":1' %}{{ T.estatus_mixto }}{% else %}{{ tp_est }}{% endif %}</span>{% endif -%}
         {%- include promos.html p=tp -%}
         {%- if PR_LIST.size > 0 %}<span class="badge badge--promo"{% if PR_HASTA != "" %} data-hasta="{{ PR_HASTA }}"{% endif %}>{{ T.promocion }}</span>{% endif -%}
         {%- if tp.datos_de_ejemplo %}<span class="badge badge--aviso">{{ T.datos_ejemplo }}</span>{% endif -%}
