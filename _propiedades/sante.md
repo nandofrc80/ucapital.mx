@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Etapa 1: abril 2029 · Etapa 2: abril 2030"
 resumen: "Conjunto de 64 departamentos de 1 y 2 recámaras en Santa Gertrudis Copó, al norte de Mérida. Alberca con canal de nado, terraza, salón social, dos elevadores y estacionamiento techado. Los de planta baja tienen alberca y jardín privados."
-precios_actualizados: "3 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "25% a la firma de la promesa de compraventa y el saldo a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -54,16 +54,15 @@ modelos:
       - "/fotos/sante/planta-a.jpg"
       - "/fotos/sante/sala-a.jpg"
   - nombre: "2 Recámaras (modelos B y C)"
-    niveles: "Planta baja y nivel 1"
+    niveles: "Nivel 1"
     recamaras: 2
     banos: 2
     construccion: 65
     precio: 2450000
-    precio_max: 2505000
     entrega: "Abril 2029 (etapa 1)"
-    disponibles: 2
+    disponibles: 1
     descripcion: "Departamento de 65 m²: sala-comedor, cocina, 2 recámaras y 2 baños completos."
-    adicionales: "Departamento 15 en planta baja con alberca y jardín privados ($2,505,000); departamento 27 en nivel 1 ($2,450,000)."
+    adicionales: "Disponible: departamento 27 en nivel 1. Última unidad de 65 m²."
     fotos:
       - "/fotos/sante/planta-b.jpg"
       - "/fotos/sante/sala-b.jpg"
@@ -104,10 +103,10 @@ modelos:
     "entrega": "Phase 1: April 2029 · Phase 2: April 2030"
     "descripcion": "55 to 56 m² apartment: living-dining room, kitchen, bedroom with full bathroom and guest half bath."
     "adicionales": "Available: 29 and 45 in phase 1; 19, 35, 39, 51 and 55 in phase 2."
-  - "niveles": "Ground floor and level 1"
+  - "niveles": "Level 1"
     "entrega": "April 2029 (phase 1)"
     "descripcion": "65 m² apartment: living-dining room, kitchen, 2 bedrooms and 2 full bathrooms."
-    "adicionales": "Apartment 15 on the ground floor with private pool and garden ($2,505,000 MXN); apartment 27 on level 1 ($2,450,000 MXN)."
+    "adicionales": "Available: apartment 27 on level 1. Last 65 m² unit."
   - "niveles": "Ground floor to level 3"
     "entrega": "April 2030 (phase 2)"
     "descripcion": "81 to 82 m² apartment: living-dining room, kitchen, 2 bedrooms each with a full bathroom, and guest half bath."

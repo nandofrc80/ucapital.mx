@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Julio 2028 a julio 2029"
 resumen: "Departamentos de 1 a 3 recámaras y villas con alberca propia a unos pasos del mar en San Benito, en la costa de Yucatán, a 15–20 minutos de Progreso. Alberca con bar, cancha de volleyball playero, pickleball y kids club. Preventa."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución durante los primeros 10 días hábiles)."
 enganche: "Departamentos: desde 10% de enganche, pagos parciales durante la obra y 60% contra escritura. Villas: 20% de enganche, pagos parciales y 60% contra escritura."
 financiamiento: "Pagos con recursos propios durante la obra y el saldo a la firma de la escritura. Pregúntanos por las opciones de crédito para el saldo; te asesoramos sin costo."
@@ -47,7 +47,7 @@ modelos:
     banos: 1.5
     construccion: 43.83
     estacionamientos: 1
-    precio: 2825000
+    precio: 2900000
     entrega: "Julio 2028"
     disponibles: 2
     descripcion: "Departamento de 43.83 m²: recámara, baño completo, medio baño, área de lavado, sala, comedor y cocina, con 1 cajón de estacionamiento. Disponibles: 3A en planta baja con terraza de 27.3 m² y 18A en el último nivel con balcón y rooftop privado de 23.6 m²."
@@ -100,10 +100,10 @@ modelos:
     construccion: 91.43
     estacionamientos: 1
     precio: 4000000
-    precio_max: 4850000
+    precio_max: 4900000
     entrega: "Julio 2028"
-    disponibles: 3
-    descripcion: "Departamento de 91.43 m² con 3 recámaras y 3 baños completos, área de lavado, sala, comedor y cocina, con 1 cajón de estacionamiento. Disponibles: 4A en nivel 1 ($4,000,000) y 7A en nivel 2 ($4,125,000) con balcón de 17 m², y 1A en planta baja con terraza de 34.9 m² ($4,850,000)."
+    disponibles: 2
+    descripcion: "Departamento de 91.43 m² con 3 recámaras y 3 baños completos, área de lavado, sala, comedor y cocina, con 1 cajón de estacionamiento. Disponibles: 4A en nivel 1 con balcón de 17 m² ($4,000,000) y 1A en planta baja con terraza de 34.9 m² ($4,900,000)."
     adicionales: "Cuota de mantenimiento: $3,700 al mes."
     fotos:
       - "/fotos/bahia-san-benito/plano-tres.jpg"
@@ -163,7 +163,7 @@ modelos:
     "adicionales": "Maintenance fee: $2,800 MXN per month."
     "entrega": "July 2029"
   - "niveles": "3 bedrooms · Arena Tower"
-    "descripcion": "91.43 m² apartment with 3 bedrooms and 3 full bathrooms, laundry area, living room, dining room and kitchen, with 1 parking space. Available: 4A on level 1 ($4,000,000 MXN) and 7A on level 2 ($4,125,000) with a 17 m² balcony, and 1A on the ground floor with a 34.9 m² terrace ($4,850,000)."
+    "descripcion": "91.43 m² apartment with 3 bedrooms and 3 full bathrooms, laundry area, living room, dining room and kitchen, with 1 parking space. Available: 4A on level 1 with a 17 m² balcony ($4,000,000 MXN) and 1A on the ground floor with a 34.9 m² terrace ($4,900,000)."
     "adicionales": "Maintenance fee: $3,700 MXN per month."
     "entrega": "July 2028"
   - "niveles": "Villa · 2 floors and rooftop"

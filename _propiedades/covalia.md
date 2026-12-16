@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Marzo 2028"
 resumen: "Conjunto de 56 departamentos de 1 y 2 recámaras en Temozón Norte, con dos elevadores, alberca, terraza, salón social, área zen, pet park y amplias áreas verdes. Preventa con entrega en marzo de 2028."
-precios_actualizados: "3 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "25% de enganche y el saldo contra entrega, a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -76,9 +76,9 @@ modelos:
     construccion: 80
     precio: 2770000
     entrega: "Marzo 2028"
-    disponibles: 4
+    disponibles: 3
     descripcion: "Departamento de 80 m²: sala-comedor, cocina, segunda recámara, baño completo y recámara principal con baño vestidor."
-    adicionales: "Disponibles: departamentos 20, 21, 22 y 27."
+    adicionales: "Disponibles: departamentos 20, 21 y 22."
     fotos:
       - "/fotos/covalia/planta-b1.jpg"
       - "/fotos/covalia/sala-80.jpg"
@@ -113,7 +113,7 @@ modelos:
   - "niveles": "Levels 1 and 2"
     "entrega": "March 2028"
     "descripcion": "80 m² apartment: living-dining room, kitchen, second bedroom, full bathroom and primary bedroom with bathroom and walk-in closet."
-    "adicionales": "Available: apartments 20, 21, 22 and 27."
+    "adicionales": "Available: apartments 20, 21 and 22."
   "descripcion": |-
     Covalia is a community of 56 apartments in Temozón Norte, surrounded by green areas and parks, a few minutes from the universities, malls and hospitals of northern Mérida.
 

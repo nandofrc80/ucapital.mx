@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Verano 2028"
 resumen: "Edificio de 24 departamentos en Temozón Norte con lofts y departamentos de 1 y 2 recámaras, elevador, recepción y amenidades de hotel boutique: piscina y bar en el rooftop, café bar, coworking, private lounge, cardio fitness y gaming room."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (si solicitas la devolución, el reembolso tarda hasta 65 días naturales)."
 enganche: "20% de enganche y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -56,10 +56,9 @@ modelos:
     construccion: 44
     estacionamientos: 1
     precio: 2075000
-    precio_max: 2155000
     entrega: "Verano 2028"
-    disponibles: 3
-    descripcion: "Departamento de 1 recámara con 44 m² (40.7 m² interiores y 3.4 m² de balcón): sala, comedor, cocina equipada con tarja y parrilla, recámara, baño completo, medio baño y nicho de lavado, con 1 cajón de estacionamiento. Disponibles: 9 y 10 en el primer nivel ($2,075,000) y Yo Garden 1 en planta baja, con jardín privado de 6.4 m² ($2,155,000)."
+    disponibles: 2
+    descripcion: "Departamento de 1 recámara con 44 m² (40.7 m² interiores y 3.4 m² de balcón): sala, comedor, cocina equipada con tarja y parrilla, recámara, baño completo, medio baño y nicho de lavado, con 1 cajón de estacionamiento. Disponibles: 9 y 10 en el primer nivel."
     fotos:
       - "/fotos/tu-y-yo/03-departamento-yo.jpg"
       - "/fotos/tu-y-yo/plano-yo.jpg"
@@ -117,7 +116,7 @@ modelos:
   "modelos":
   - "niveles": "1 bedroom"
     "entrega": "Summer 2028"
-    "descripcion": "One-bedroom apartment of 44 m² (40.7 m² interior and 3.4 m² balcony): living room, dining area, kitchen with sink and cooktop, bedroom, full bathroom, half bath and laundry nook, with 1 parking space. Available: 9 and 10 on the first level ($2,075,000) and Yo Garden 1 on the ground floor, with a 6.4 m² private garden ($2,155,000)."
+    "descripcion": "One-bedroom apartment of 44 m² (40.7 m² interior and 3.4 m² balcony): living room, dining area, kitchen with sink and cooktop, bedroom, full bathroom, half bath and laundry nook, with 1 parking space. Available: 9 and 10 on the first level."
   - "niveles": "1 bedroom · 2 floors"
     "entrega": "Summer 2028"
     "descripcion": "62 m² two-story loft with a double-height living room: downstairs living room, dining area, kitchen with sink and cooktop, half bath, laundry nook and balcony; upstairs bedroom with walk-in closet and full bathroom. Includes 1 parking space. Available: 17 and 18 on the second level."

@@ -14,7 +14,11 @@ precio: 0
 precio_desde: true
 entrega: "Agosto 2027"
 resumen: "Casas de una planta con 3 recámaras y alberca, en terrenos de 600 a 755 m², dentro de una privada con casa club, canchas de pádel y futbol. A unos 13 minutos del Periférico, rumbo a Progreso."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
+promociones:
+  - texto: "Cierre de año: la casa Alena con equipamiento al precio de la versión base, $5,198,000 (antes $5,678,000). Incluye cocina con granito y carpintería, clósets en las 3 recámaras, 4 aires acondicionados, pasto con riego, impermeabilización e internet instalado. Aplican restricciones."
+    en: "Year-end offer: the upgraded Alena home at the base-version price, $5,198,000 MXN (was $5,678,000). Includes kitchen with granite and cabinetry, closets in all 3 bedrooms, 4 air conditioners, lawn with irrigation, waterproofing and internet installed. Restrictions apply."
+    hasta: "2026-12-31"
 apartado: "Aparta con $20,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días naturales)."
 enganche: "30% durante la preventa (10 meses) y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

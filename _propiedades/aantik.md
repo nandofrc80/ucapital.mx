@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "2029 (fecha estimada)"
 resumen: "Residencias verticales de lujo de 3 recámaras en la torre Elevated de Aantik, en Santa Gertrudis Copó: de 154 a 234 m² interiores más terraza con plunge pool, cuarto de servicio y 3 cajones. Rooftop con alberca y sky bar, spa, simulador de golf y las amenidades del complejo Aantik."
-precios_actualizados: "4 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN; congela precio y unidad por 7 días naturales y es reembolsable."
 enganche: "20% de enganche, 20% en mensualidades sin intereses hasta la entrega y 60% contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

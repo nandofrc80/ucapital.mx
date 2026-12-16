@@ -14,7 +14,14 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a junio 2027"
 resumen: "Casas de una planta con 3 recámaras, alberca y cuarto de servicio, en terrenos de 890 a 1,000 m², dentro de una privada con lago, casa club y canchas sobre la carretera a Progreso. Hay casas listas para entregar y en preventa."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
+promociones:
+  - texto: "Cierre de año en entrega inmediata: las casas Haana y Ka'an, en terreno de 1,000 m², ahora incluyen paneles solares con batería, refrigerador French Door, estufa, campana y tanque de gas instalado, en $8,200,000. Solo 2 casas. Aplican restricciones."
+    en: "Year-end move-in ready offer: the Haana and Ka'an homes, on 1,000 m² lots, now include solar panels with battery, French-door refrigerator, stove, range hood and installed gas tank for $8,200,000 MXN. Only 2 homes. Restrictions apply."
+    hasta: "2026-12-31"
+  - texto: "Cierre de año en preventa: las casas Sáasil, K'áax y Nikté incluyen paneles solares con batería, refrigerador, estufa, campana y tanque de gas, al mismo precio publicado. Aplican restricciones; pregúntanos por las condiciones."
+    en: "Year-end pre-sale offer: the Sáasil, K'áax and Nikté homes include solar panels with battery, refrigerator, stove, range hood and gas tank at the same listed price. Restrictions apply; ask us for the terms."
+    hasta: "2026-12-31"
 apartado: "Aparta con $25,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días naturales)."
 enganche: "30% del valor de la casa."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

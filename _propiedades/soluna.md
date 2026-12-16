@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero 2027"
 resumen: "Residencias de lujo en Soluna Residencial, en Temozón Norte: 3 recámaras con vestidor y baño propio más estudio o suite de visitas en planta baja, alberca, terraza techada, cocina equipada y carpintería de encino americano. Dos casas disponibles, Elora 23 y Temisto 19."
-precios_actualizados: "4 de diciembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $150,000 MXN."
 enganche: "20% a la firma de la promesa de compraventa y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -40,7 +40,7 @@ modelos:
     construccion: 296.25
     terreno: 272.76
     estacionamientos: 2
-    precio: 7750000
+    precio: 7600000
     entrega: "Enero 2027"
     disponibles: 1
     descripcion: "3 recámaras y estudio, 4 baños completos y 2 medios baños. Planta baja: garaje para 2 autos con acabado de chukum, acceso peatonal independiente, vestíbulo, medio baño de visitas, sala y comedor de concepto abierto con vista al jardín, cocina equipada con alacena oculta, estudio o suite de visitas, lavandería, bodega y baño de servicio, terraza techada, alberca con asoleadero y jardín. Planta alta: recámara principal con vestidor y baño tipo spa, 2 recámaras con clóset vestidor o de pared y baño propio, y family room. Imágenes de referencia (renders)."
@@ -95,8 +95,8 @@ modelos:
   "descripcion": |-
     Soluna Residencial is a residential community in Temozón Norte, north of Mérida, with contemporary luxury homes.
 
-    Two homes are available: Elora 23 ($7,750,000 MXN, 296 m² of construction on a 273 m² lot) and Temisto 19 ($8,100,000 MXN, 297 m² of construction on a 347 m² lot). Both have 3 bedrooms upstairs, each with its own bathroom, plus a ground-floor study or guest suite, 4 full bathrooms and 2 half baths, private pool, covered terrace, equipped kitchen with American oak cabinetry and a service area with bathroom. Delivery in January 2027.
+    Two homes are available: Elora 23 ($7,600,000 MXN, 296 m² of construction on a 273 m² lot) and Temisto 19 ($8,100,000 MXN, 297 m² of construction on a 347 m² lot). Both have 3 bedrooms upstairs, each with its own bathroom, plus a ground-floor study or guest suite, 4 full bathrooms and 2 half baths, private pool, covered terrace, equipped kitchen with American oak cabinetry and a service area with bathroom. Delivery in January 2027.
 ---
 Soluna Residencial es una privada en Temozón Norte, al norte de Mérida, con residencias contemporáneas de lujo.
 
-Hay dos casas disponibles: Elora 23 ($7,750,000; 296 m² de construcción en 273 m² de terreno) y Temisto 19 ($8,100,000; 297 m² de construcción en 347 m² de terreno). Las dos tienen 3 recámaras en planta alta, cada una con su baño, más un estudio o suite de visitas en planta baja, 4 baños completos y 2 medios baños, alberca propia, terraza techada, cocina equipada con carpintería de encino americano y área de servicio con baño. Entrega en enero de 2027.
+Hay dos casas disponibles: Elora 23 ($7,600,000; 296 m² de construcción en 273 m² de terreno) y Temisto 19 ($8,100,000; 297 m² de construcción en 347 m² de terreno). Las dos tienen 3 recámaras en planta alta, cada una con su baño, más un estudio o suite de visitas en planta baja, 4 baños completos y 2 medios baños, alberca propia, terraza techada, cocina equipada con carpintería de encino americano y área de servicio con baño. Entrega en enero de 2027.
