@@ -15,6 +15,10 @@ precio_desde: true
 entrega: "Inmediata a marzo 2027"
 resumen: "Privada de 75 residencias de 3 y 4 recámaras en Temozón Norte, todas con alberca y paneles solares. Ocho modelos, de una y dos plantas."
 precios_actualizados: "16 de diciembre de 2026"
+promociones:
+  - texto: "Con tu casa recibes 4 aires acondicionados de regalo (se entregan sin instalar). Sujeto a disponibilidad; pregúntanos por las condiciones."
+    en: "Your home comes with 4 air conditioners at no extra cost (delivered uninstalled). Subject to availability; ask us for the terms."
+    hasta: "2026-12-31"
 apartado: "Aparta con $25,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% del valor de la casa. No se aceptan enganches en efectivo."
 financiamiento: "Crédito bancario o recursos propios mediante transferencia. Te asesoramos sin costo con las opciones y requisitos."
