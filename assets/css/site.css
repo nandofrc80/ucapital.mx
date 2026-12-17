@@ -951,6 +951,6 @@ a.tab { text-decoration: none; text-align: center; display: inline-flex; align-i
 }
 /* Tarjetas angostas: el número de modelos baja para no encimarse con las etiquetas */
 .card__media { container-type: inline-size; }
-@container (max-width: 372px) {
+@container (max-width: 410px) {
   .card__media .card__count { top: auto; bottom: 12px; }
 }
