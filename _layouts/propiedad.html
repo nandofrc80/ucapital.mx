@@ -194,6 +194,8 @@ body_class: pagina-propiedad
 
 {%- comment -%} Barra fija de WhatsApp en celular: aparece cuando el botón de la ficha sale de la pantalla.
   Va dentro de .ficha__movil para que el contacto se mida con origen "ficha" (regla del proyecto de Google Ads). {%- endcomment %}
+{%- comment -%} Se recalcula: las tarjetas de "Más propiedades" pisan st_precio {%- endcomment -%}
+{%- include stats.html p=p %}
 <div class="ficha__movil ficha__barra" data-barra>
   <div class="ficha__barra-precio"><small>{{ p.nombre }}</small><p class="precio">{% include precio.html p=p monto=st_precio %}</p></div>
   <a class="btn btn--wa" href="{{ wa_url }}" target="_blank" rel="noopener">{% include icono.html n="whatsapp" %}WhatsApp</a>
