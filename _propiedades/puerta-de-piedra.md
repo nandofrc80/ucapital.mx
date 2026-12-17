@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Casas nuevas de dos plantas con entrega inmediata, a pie de calle en Dzityá, a pocos minutos del Periférico. Modelos de 2 y 3 recámaras en terrenos desde 160 m², sin cuota de mantenimiento ni enganche."
-precios_actualizados: "28 de noviembre de 2026"
+precios_actualizados: "16 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN."
 enganche: "Sin enganche: solo apartas y se va directo a escritura, porque la entrega es inmediata."
 financiamiento: "Recursos propios, crédito bancario, Infonavit o Cofinavit. Te asesoramos sin costo con las opciones y requisitos."
