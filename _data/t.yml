@@ -121,6 +121,8 @@ es:
   ficha_nota: "Precios, disponibilidad e imágenes son referenciales y pueden cambiar sin previo aviso. Te confirmamos la información vigente al momento de tu solicitud."
   tambien: "También te puede interesar"
   mas_propiedades: "Más <em>propiedades</em>"
+  mas_tipo: { Casa: "Más <em>casas</em>", Departamento: "Más <em>departamentos</em>", Terreno: "Más <em>terrenos</em>" }
+  ver_todos: "Ver todos"
   ver_todas: "Ver todas"
   galeria_de: "Galería de"
   cerrar: "Cerrar"
@@ -289,6 +291,8 @@ en:
   ficha_nota: "Prices, availability and images are for reference only and may change without notice. We'll confirm current information when you contact us."
   tambien: "You may also like"
   mas_propiedades: "More <em>properties</em>"
+  mas_tipo: { Casa: "More <em>homes</em>", Departamento: "More <em>apartments</em>", Terreno: "More <em>land</em>" }
+  ver_todos: "View all"
   ver_todas: "View all"
   galeria_de: "Gallery of"
   cerrar: "Close"

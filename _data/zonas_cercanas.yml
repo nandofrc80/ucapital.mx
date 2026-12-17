@@ -1,0 +1,28 @@
+# Zonas vecinas, para elegir las opciones parecidas al final de cada ficha (ver _includes/similares.html).
+# Si una zona no aparece aquí, solo se considera cercana a sí misma.
+"Cholul": oriente
+"Santa Rita Cholul": oriente
+"Conkal": oriente
+"Sitpach": oriente
+"Chichí Suárez": oriente
+"Temozón Norte": norte
+"Santa Gertrudis Copó": norte
+"Montebello": norte
+"Altabrisa": norte
+"Montes de Amé": norte
+"Xcanatún": norte
+"San Ramón Norte": norte
+"Dzibilchaltún": norte
+"Chablekal (zona Country Club)": norte
+"Zona Country": norte
+"Norte de Mérida": norte
+"Dzityá": norponiente
+"Real Montejo": norponiente
+"Dzidzilché": norponiente
+"Colonia México": ciudad
+"Benito Juárez Norte": ciudad
+"Campestre": ciudad
+"Colonia Maya": ciudad
+"San Ignacio": costa
+"San Benito": costa
+"Telchac Puerto": costa

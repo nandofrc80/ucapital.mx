@@ -1,0 +1,31 @@
+{%- comment -%}
+  Elige las 3 propiedades más parecidas a include.p. Siempre del MISMO tipo (departamento con departamentos, casa con casas, terreno con terrenos).
+  Puntos (gana el menor): diferencia de precio en % + zona (misma 0 · vecina 15 · otra 35) + 100 si una es de playa y la otra no.
+  Resultado en la variable: sim_slugs (arreglo de slugs)
+{%- endcomment -%}
+{%- assign _sp = include.p -%}
+{%- assign _s_base = _sp.precio | default: 0 -%}
+{%- assign _s_con = _sp.modelos | where_exp: "m", "m.precio > 0" | map: "precio" | sort -%}
+{%- if _s_con.size > 0 %}{% assign _s_base = _s_con.first %}{% endif -%}
+{%- assign _s_gpo = site.data.zonas_cercanas[_sp.zona] -%}
+{%- assign _s_cand = site.propiedades | where: "tipo", _sp.tipo | where_exp: "o", "o.publicado != false" -%}
+{%- capture _s_lista -%}
+{%- for o in _s_cand -%}{%- if o.slug != _sp.slug -%}
+  {%- assign _s_pre = o.precio | default: 0 -%}
+  {%- assign _s_con = o.modelos | where_exp: "m", "m.precio > 0" | map: "precio" | sort -%}
+  {%- if _s_con.size > 0 %}{% assign _s_pre = _s_con.first %}{% endif -%}
+  {%- assign _s_pts = 60 -%}
+  {%- if _s_base > 0 and _s_pre > 0 %}{% assign _s_pts = _s_pre | minus: _s_base | abs | times: 100 | divided_by: _s_base | round %}{% endif -%}
+  {%- if o.zona != _sp.zona -%}
+    {%- assign _s_g = site.data.zonas_cercanas[o.zona] -%}
+    {%- if _s_g and _s_g == _s_gpo %}{% assign _s_pts = _s_pts | plus: 15 %}{% else %}{% assign _s_pts = _s_pts | plus: 35 %}{% endif -%}
+  {%- endif -%}
+  {%- assign _s_a = false %}{% if o.playa == true %}{% assign _s_a = true %}{% endif -%}
+  {%- assign _s_b = false %}{% if _sp.playa == true %}{% assign _s_b = true %}{% endif -%}
+  {%- if _s_a != _s_b %}{% assign _s_pts = _s_pts | plus: 100 %}{% endif -%}
+  {{ _s_pts | plus: 1000000 }}:{{ o.slug }}|
+{%- endif -%}{%- endfor -%}
+{%- endcapture -%}
+{%- assign _s_ord = _s_lista | strip_newlines | remove: " " | split: "|" | sort -%}
+{%- capture _s_tres %}{% for x in _s_ord limit: 3 %}{{ x | split: ":" | last }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture -%}
+{%- assign sim_slugs = _s_tres | split: "," -%}
