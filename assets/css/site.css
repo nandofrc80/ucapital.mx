@@ -921,3 +921,36 @@ a.tab { text-decoration: none; text-align: center; display: inline-flex; align-i
   .asis__teaser { display: none !important; }
 }
 @media (prefers-reduced-motion: reduce) { .ficha__movil.ficha__barra { transition: none; } }
+
+/* ---- Ficha: "Esquema de compra" y "Más propiedades" compactos ---- */
+.section--compra { padding: 36px 0 44px; }
+.section--compra .section__head { margin-bottom: 22px; }
+.section--compra .compra { gap: 18px; }
+.section--compra .compra > div { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: baseline; align-content: start; padding: 18px 22px 20px; }
+.section--compra .compra__n { font-size: 1.5rem; margin: 0; }
+.section--compra .compra h3 { margin: 0; }
+.section--compra .compra p { grid-column: 1 / -1; margin-top: 8px; line-height: 1.5; }
+.section--compra .ficha__nota { margin: 30px 0 0; padding-top: 16px; }
+.section--otras { padding: 44px 0 52px; }
+.section--otras .section__head { margin-bottom: 24px; }
+.section--otras .card__media { aspect-ratio: 16 / 9; }
+.section--otras .card__body { padding: 16px 20px; }
+.section--otras .card__title { font-size: 1.55rem; margin-bottom: 4px; }
+.section--otras .card__loc { margin-bottom: 8px; }
+.section--otras .precio { margin-bottom: 12px; }
+.section--otras .specs { padding-top: 12px; }
+@container (min-width: 320px) {
+  .section--otras .card .specs--rangos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .section--otras .card .specs--rangos li { column-gap: 5px; font-size: .86rem; }
+  .section--otras .card .specs--rangos li .ico { width: 17px; height: 17px; }
+}
+@media (max-width: 640px) {
+  .section--otras .grid--3 { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 86%; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 16px 12px; margin: -4px -16px 0; scroll-padding-left: 16px; }
+  .section--otras .grid--3::-webkit-scrollbar { display: none; }
+  .section--otras .card { scroll-snap-align: start; }
+}
+/* Tarjetas angostas: el número de modelos baja para no encimarse con las etiquetas */
+.card__media { container-type: inline-size; }
+@container (max-width: 372px) {
+  .card__media .card__count { top: auto; bottom: 12px; }
+}

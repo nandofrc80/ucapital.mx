@@ -160,7 +160,7 @@ body_class: pagina-propiedad
 {%- endif %}
 
 {%- if p_apartado or p_enganche or p_financ %}
-<section class="section section--tight" id="como-comprar">
+<section class="section section--tight section--compra" id="como-comprar">
   <div class="shell">
     <header class="section__head"><div><p class="eyebrow">{{ T.como_comprar }}</p><h2>{{ T.esquema_compra }}</h2></div></header>
     <div class="compra">
@@ -177,7 +177,7 @@ body_class: pagina-propiedad
 
 {%- assign otras = site.propiedades | where_exp: "o", "o.publicado != false" | where_exp: "o", "o.url != p.url" | sort: "orden" -%}
 {%- if otras.size > 0 %}
-<section class="section section--sand">
+<section class="section section--sand section--otras">
   <div class="shell">
     <header class="section__head">
       <div><p class="eyebrow">{{ T.tambien }}</p><h2>{{ T.mas_propiedades }}</h2></div>
