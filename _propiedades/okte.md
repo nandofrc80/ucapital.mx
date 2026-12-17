@@ -48,7 +48,7 @@ modelos:
     cochera_techada: "si"
     recamaras: 2
     banos: 2.5
-    construccion: 127.43
+    construccion: 131
     terreno: 78.9
     estacionamientos: 2
     precio: 3199000
@@ -87,18 +87,18 @@ modelos:
     "descripcion": "Ground floor: covered parking for 2 cars, kitchen with granite breakfast bar and lower cabinets, living-dining room opening to the garden, and a guest half bath. Upstairs: 2 bedrooms, each with a walk-in closet and full bathroom. 5.60 × 14.09 m lot. Includes electric cooktop and water heater, marble bathroom countertops and large-format floors. Available: townhouses 3 and 4."
     "adicionales": "Not included: air conditioners, shower panels, closet cabinetry, stair railing, or the furniture, lamps and appliances shown in the photos. Available at an extra cost: installed 12,000 BTU inverter air conditioner ($7,000 MXN) or 18,000 BTU ($10,000), shower panel ($4,900 each), closet cabinetry without doors ($17,500 each), tempered glass railing ($22,000), window screens ($16,500), upper kitchen cabinets ($14,500) and laundry area ($45,000)."
   "descripcion": |-
-    Okté is a community of just 8 townhouses in Temozón Norte, in northern Mérida, one block from Las Fincas and close to La Isla, The Harbor and Hospital Faro del Mayab. It's finished, with immediate delivery, and only 2 townhouses are left.
+    Okté is a community of just 8 townhouses in Temozón Norte, in northern Mérida, one block from Las Fincas and close to La Isla, The Harbor and Hospital Faro del Mayab. It's finished, with immediate delivery and deed transfer, and only 2 townhouses are left.
 
     Each one has two floors. Downstairs, the kitchen with its granite bar, the living-dining room and the garden flow together; upstairs, both bedrooms have their own walk-in closet and full bathroom. Covered parking fits two cars.
 
     The finishes are warm and easy to maintain: chukum-style stucco on the facade, marble in the bathrooms, granite in the kitchen and large-format floors.
 
-    Good to know: there are no shared amenities, which keeps the HOA fee low, at about $1,200 to $1,500 MXN per month. Schedule a visit to see it in person.
+    Good to know: there are no shared amenities, which keeps the HOA fee low, at about $1,200 MXN per month. Schedule a visit to see it in person.
 ---
-Okté es un conjunto de solo 8 townhouses en Temozón Norte, al norte de Mérida, a una cuadra de Las Fincas y cerca de La Isla, The Harbor y el Hospital Faro del Mayab. Está terminado, con entrega inmediata, y quedan 2 townhouses disponibles.
+Okté es un conjunto de solo 8 townhouses en Temozón Norte, al norte de Mérida, a una cuadra de Las Fincas y cerca de La Isla, The Harbor y el Hospital Faro del Mayab. Está terminado, con entrega y escrituración inmediatas, y quedan 2 townhouses disponibles.
 
 Cada uno tiene dos plantas. Abajo, la cocina con barra de granito, la sala-comedor y el jardín quedan integrados; arriba, las dos recámaras tienen su propio clóset vestidor y baño completo. La cochera techada es para dos autos.
 
 Los acabados son cálidos y fáciles de mantener: pasta tipo chukum en fachada, mármol en baños, granito en cocina y pisos de gran formato.
 
-Toma en cuenta: no tiene amenidades compartidas, por lo que la cuota de mantenimiento es baja, de unos $1,200 a $1,500 al mes. Agenda una visita para conocerlo.
+Toma en cuenta: no tiene amenidades compartidas, por lo que la cuota de mantenimiento es baja, de unos $1,200 al mes. Agenda una visita para conocerlo.
