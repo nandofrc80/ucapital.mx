@@ -13,10 +13,10 @@ mapa: "https://maps.app.goo.gl/gkjb9MbrXa32M8P7A"
 precio: 0
 precio_desde: true
 entrega: "Torre City: inmediata · Torre Vita: marzo 2028"
-resumen: "Torres de departamentos de 8 niveles junto a Plaza Galerías, Costco y el Centro de Convenciones Siglo XXI. Torre City, de 2 recámaras y penthouses de 3, con entrega inmediata; Torre Vita, suites de 1 recámara en preventa. Dos elevadores por torre, alberca, casa club y estacionamiento techado."
+resumen: "Torres de departamentos de 8 niveles junto a Plaza Galerías, Costco y el Centro de Convenciones Siglo XXI. Torre City, de 2 recámaras y penthouses de 3, con entrega y escrituración inmediatas; Torre Vita, suites de 1 recámara en preventa. Dos elevadores por torre, alberca, casa club y estacionamiento techado."
 precios_actualizados: "17 de diciembre de 2026"
 apartado: "$30,000 MXN en suites y departamentos de 2 recámaras, $50,000 MXN en penthouses. Reembolsable dentro de los primeros 10 días naturales."
-enganche: "Torre City: 15% de enganche y 85% a la entrega. Torre Vita: 15% a la firma de la promesa, 10% a los 12 meses y 75% contra entrega."
+enganche: "Torre City: 15% de enganche y 85% a la entrega, con escrituración inmediata. Torre Vita: 15% a la firma de la promesa, 10% a los 12 meses y 75% contra entrega."
 financiamiento: "Crédito bancario o recursos propios; en Torre City también Cofinavit. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/galerias-apartments/conjunto.jpg
 fotos:
@@ -32,15 +32,16 @@ fotos:
   - /fotos/galerias-apartments/torre-city.jpg
   - /fotos/galerias-apartments/plano-conjunto.jpg
 amenidades:
-  - Alberca con asoleadero
-  - Casa club
-  - Gimnasio
-  - Cancha de pádel
-  - Área de grill
-  - Juegos infantiles
+  - Alberca (terminada)
+  - Casa club (terminada)
+  - Gimnasio (en proyecto)
+  - Cancha de pádel (en proyecto)
+  - Área de grill (en proyecto)
+  - Juegos infantiles (en proyecto)
   - Dos elevadores por torre
   - Estacionamiento techado
   - Acceso controlado y seguridad 24/7
+  - "Cuota de mantenimiento: por definir"
 modelos:
   - nombre: "Torre City · 2 Recámaras"
     niveles: "Niveles 1 a 6"
@@ -105,19 +106,20 @@ modelos:
 "en":
   "entrega": "Torre City: move-in ready · Torre Vita: March 2028"
   "apartado": "$30,000 MXN for suites and 2-bedroom apartments, $50,000 MXN for penthouses. Refundable within the first 10 calendar days."
-  "enganche": "Torre City: 15% down and 85% on delivery. Torre Vita: 15% when signing the purchase agreement, 10% at 12 months and 75% on delivery."
+  "enganche": "Torre City: 15% down and 85% on delivery, with immediate deed signing. Torre Vita: 15% when signing the purchase agreement, 10% at 12 months and 75% on delivery."
   "financiamiento": "Bank mortgage or your own funds; Cofinavit also accepted in Torre City. We'll walk you through the options and requirements at no cost."
-  "resumen": "Eight-story apartment towers next to Galerías mall, Costco and the Siglo XXI Convention Center. Torre City offers move-in ready 2-bedroom apartments and 3-bedroom penthouses; Torre Vita offers 1-bedroom suites in pre-sale. Two elevators per tower, pool, clubhouse and covered parking."
+  "resumen": "Eight-story apartment towers next to Galerías mall, Costco and the Siglo XXI Convention Center. Torre City offers move-in ready 2-bedroom apartments and 3-bedroom penthouses, ready for deed signing; Torre Vita offers 1-bedroom suites in pre-sale. Two elevators per tower, pool, clubhouse and covered parking."
   "amenidades":
-  - "Pool with sun deck"
-  - "Clubhouse"
-  - "Gym"
-  - "Padel court"
-  - "Grill area"
-  - "Playground"
+  - "Pool (completed)"
+  - "Clubhouse (completed)"
+  - "Gym (planned)"
+  - "Padel court (planned)"
+  - "Grill area (planned)"
+  - "Playground (planned)"
   - "Two elevators per tower"
   - "Covered parking"
   - "Controlled access and 24/7 security"
+  - "Maintenance fee: to be defined"
   "modelos":
   - "niveles": "Levels 1 to 6"
     "entrega": "Move-in ready"
@@ -134,12 +136,12 @@ modelos:
   "descripcion": |-
     Galerías Apartments is a gated community of 8-story apartment towers in Xcumpich, in the commercial and corporate heart of northern Mérida. Galerías mall, Costco, the Siglo XXI Convention Center, the Gran Museo del Mundo Maya, The Harbor and the new U.S. Consulate are all close by, with easy access to the northern ring road.
 
-    Torre City is move-in ready, with 83.10 m² two-bedroom apartments and 153.89 m² three-bedroom penthouses. Torre Vita, in pre-sale with delivery in March 2028, has only 16 one-bedroom suites of 64 m², two per floor, designed to live in or to rent on platforms such as Airbnb.
+    Torre City is move-in ready and ready for deed signing, with 83.10 m² two-bedroom apartments and 153.89 m² three-bedroom penthouses. Torre Vita, in pre-sale with delivery in March 2028, has only 16 one-bedroom suites of 64 m², two per floor, designed to live in or to rent on platforms such as Airbnb.
 
-    The project includes a pool with sun deck, clubhouse, gym, padel court, grill area and playground, plus two elevators per tower, covered parking, controlled access and 24/7 security.
+    The pool and clubhouse are already completed. The project also plans a gym, padel court, grill area and playground, plus two elevators per tower, covered parking, controlled access and 24/7 security.
 ---
 Galerías Apartments es un conjunto cerrado de torres de departamentos de 8 niveles en Xcumpich, en el corazón comercial y corporativo del norte de Mérida. Tiene cerca Plaza Galerías, Costco, el Centro de Convenciones Siglo XXI, el Gran Museo del Mundo Maya, The Harbor y el nuevo Consulado de Estados Unidos, con salida rápida al Periférico Norte.
 
-Torre City está lista para entrega, con departamentos de 2 recámaras de 83.10 m² y penthouses de 3 recámaras de 153.89 m². Torre Vita, en preventa con entrega en marzo de 2028, tiene solo 16 suites de 1 recámara de 64 m², dos por nivel, pensadas para vivir o para rentar en plataformas como Airbnb.
+Torre City está lista para entregar y escriturar, con departamentos de 2 recámaras de 83.10 m² y penthouses de 3 recámaras de 153.89 m². Torre Vita, en preventa con entrega en marzo de 2028, tiene solo 16 suites de 1 recámara de 64 m², dos por nivel, pensadas para vivir o para rentar en plataformas como Airbnb.
 
-El proyecto contempla alberca con asoleadero, casa club, gimnasio, cancha de pádel, área de grill y juegos infantiles, además de dos elevadores por torre, estacionamiento techado, acceso controlado y seguridad 24/7.
+La alberca y la casa club ya están terminadas. El proyecto contempla también gimnasio, cancha de pádel, área de grill y juegos infantiles, además de dos elevadores por torre, estacionamiento techado, acceso controlado y seguridad 24/7.
