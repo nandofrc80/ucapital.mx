@@ -13,10 +13,10 @@ mapa: https://www.google.com/maps/place/Azana/data=!4m2!3m1!19sChIJDW6rc0R3Vo8RP
 precio: 0
 precio_desde: true
 entrega: Inmediata
-resumen: Complejo privado de solo 6 townhouses y 12 departamentos en Temozón Norte, alrededor de un jardín central, con alberca, terraza bar-grill, salón de usos múltiples y caseta de vigilancia. Últimos 2 departamentos de 1 recámara en el tercer nivel, con roof garden privado de 34.63 m², listos para entregar.
-precios_actualizados: 7 de diciembre de 2026
-apartado: Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo de 7 días naturales).
-enganche: Al ser de entrega inmediata, el saldo se paga directo a la firma de la escritura.
+resumen: Complejo privado de solo 6 townhouses y 12 departamentos en Temozón Norte, alrededor de un jardín central, con alberca, terraza bar-grill, salón de usos múltiples y caseta de vigilancia. Último departamento disponible: 1 recámara en el tercer nivel, con roof garden privado, amueblado, equipado y listo para entregar.
+precios_actualizados: 21 de diciembre de 2026
+apartado: Aparta con $15,000 MXN (el apartado tiene vigencia de 7 días naturales).
+enganche: 30% a la firma de la promesa y 70% a la entrega, o directo a escritura sin enganche.
 financiamiento: Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos.
 portada: /fotos/azana/roof-garden.jpg
 fotos:
@@ -52,11 +52,11 @@ modelos:
   recamaras: 1
   banos: 1.5
   construccion: 65
-  construccion_max: 99.63
-  precio: 2400000
+  construccion_max: 80
+  precio: 2500000
   entrega: Inmediata
-  disponibles: 2
-  descripcion: 'Departamentos 301-A y 301-B, en el tercer nivel: 65 m² interiores más 34.63 m² de roof garden privado, un espacio para reuniones, descanso o home office. Recámara principal con vestidor, baño completo, medio baño, sala, comedor, cocina y área de lavado. Se entregan con aires acondicionados, clósets y carpintería inferior en cocina.'
+  disponibles: 1
+  descripcion: 'Departamento A-301, la última unidad disponible, en el tercer nivel: 65 m² interiores más 15 m² de roof garden privado, un espacio para reuniones, descanso o home office. Recámara principal con vestidor, baño completo, medio baño, sala, comedor, cocina y área de lavado. Se entrega amueblado y equipado.'
   fotos:
   - /fotos/azana/depto-roof-garden.jpg
   - /fotos/azana/depto-roof-garden-2.jpg
@@ -67,10 +67,10 @@ modelos:
   - /fotos/azana/depto-bano.jpg
 en:
   entrega: Move-in ready
-  apartado: Reserve with $10,000 MXN (refundable if requested within 7 calendar days).
-  enganche: Since units are move-in ready, the balance is paid directly at the deed signing.
+  apartado: Reserve with $15,000 MXN (the reservation is valid for 7 calendar days).
+  enganche: 30% when signing the purchase agreement and 70% on delivery, or pay in full at the deed signing with no down payment.
   financiamiento: Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost.
-  resumen: A private complex of just 6 townhouses and 12 apartments in Temozón Norte, set around a central garden, with pool, bar-grill terrace, multi-purpose room and guard house. Last two 1-bedroom apartments on the third floor, each with a 34.63 m² private roof garden, ready to move in.
+  resumen: A private complex of just 6 townhouses and 12 apartments in Temozón Norte, set around a central garden, with pool, bar-grill terrace, multi-purpose room and guard house. Last available apartment: 1 bedroom on the third floor with a private roof garden, furnished, equipped and ready to move in.
   amenidades:
   - Central garden
   - Pool
@@ -81,17 +81,17 @@ en:
   modelos:
   - niveles: Third floor with roof garden
     entrega: Move-in ready
-    descripcion: 'Units 301-A and 301-B on the third floor: 65 m² inside plus a 34.63 m² private roof garden, a space for gatherings, relaxing or working from home. Primary bedroom with walk-in closet, full bathroom, half bath, living room, dining room, kitchen and laundry area. Delivered with air conditioners, closets and lower kitchen cabinetry.'
+    descripcion: 'Unit A-301, the last one available, on the third floor: 65 m² inside plus a 15 m² private roof garden, a space for gatherings, relaxing or working from home. Primary bedroom with walk-in closet, full bathroom, half bath, living room, dining room, kitchen and laundry area. Delivered furnished and equipped.'
   descripcion: 'Azana is a private complex of just 6 townhouses and 12 apartments in Temozón Norte, the fastest-growing area in northern Mérida, minutes from the city''s top universities, shopping centers and hospitals, close to the Periférico and about 20 minutes from the beach at Progreso.
 
 
-    The project is built around a central garden that separates the townhouses from the apartment building, with a pool, bar-grill terrace, multi-purpose room, guard house and controlled pedestrian and vehicle access. HOA fee: $1,750 MXN per month (may be adjusted at closing).
+    The project is built around a central garden that separates the townhouses from the apartment building, with a pool, bar-grill terrace, multi-purpose room, guard house and controlled pedestrian and vehicle access. HOA fee: $1,800 MXN per month (may be adjusted at closing).
 
 
-    The last available units are two 1-bedroom apartments on the third floor, each with its own 34.63 m² roof garden. They are move-in ready and delivered with air conditioners, closets and kitchen cabinetry.'
+    The last available unit is a 1-bedroom apartment on the third floor with its own 15 m² roof garden. It is move-in ready and delivered furnished and equipped.'
 ---
 Azana es un complejo privado de solo 6 townhouses y 12 departamentos en Temozón Norte, la zona de mayor crecimiento del norte de Mérida, a minutos de las principales universidades, plazas comerciales y hospitales, cerca del Periférico y a unos 20 minutos de la playa en Progreso.
 
-El proyecto se organiza alrededor de un jardín central que separa los townhouses del edificio de departamentos, con alberca, terraza bar-grill, salón de usos múltiples, caseta de vigilancia y accesos peatonal y vehicular controlados. Cuota de mantenimiento: $1,750 al mes (puede ajustarse al momento de escriturar).
+El proyecto se organiza alrededor de un jardín central que separa los townhouses del edificio de departamentos, con alberca, terraza bar-grill, salón de usos múltiples, caseta de vigilancia y accesos peatonal y vehicular controlados. Cuota de mantenimiento: $1,800 al mes (puede ajustarse al momento de escriturar).
 
-Quedan disponibles dos departamentos de 1 recámara en el tercer nivel, cada uno con su propio roof garden de 34.63 m². Están listos para entregar y se entregan con aires acondicionados, clósets y carpintería en cocina.
+Queda disponible un solo departamento de 1 recámara en el tercer nivel, con su propio roof garden de 15 m². Está listo para entregar y se entrega amueblado y equipado.
