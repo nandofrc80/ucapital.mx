@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (Nazaret) · Diciembre 2026 (Nazaret Plus)"
 resumen: "Privada residencial en Conkal con caseta de vigilancia, pista de jogging, cancha de fútbol, media cancha de baloncesto y terraza techada. Casas de 3 y 4 recámaras en terrenos de 324 m², todas con alberca y cochera techada para 2 autos, con entrega inmediata y en diciembre de 2026."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "30% a la firma de la promesa de compraventa y el 70% restante a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Otros créditos se validan con el desarrollo según tu perfil. Te asesoramos sin costo con las opciones y requisitos."

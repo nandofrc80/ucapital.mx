@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2026"
 resumen: "Casa de 3 recámaras con estudio, alberca y cochera techada para 2 autos en Tamora, privada residencial de Conkal con casa club, alberca con canal de nado, gimnasio, cancha de pádel y seguridad 24/7. Terreno de 300 m² y 253 m² de construcción."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "30% a la firma de la promesa de compraventa y el 70% restante a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2028"
 resumen: "Resort residencial en Temozón Norte con amenidades por etapas: cancha de pádel, gym, salón con bar y, más adelante, piscina con carril de nado. Departamentos de 1 y 2 recámaras y lofts, de 51 a 76 m²."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (el apartado tiene vigencia de 7 días naturales)."
 enganche: "Cinco esquemas a elegir, todos con 18 meses para el pago financiado: desde 15% de enganche, 10% en mensualidades y 75% contra entrega, hasta 90% de enganche y 10% contra entrega. A mayor enganche, mayor descuento: 1%, 2.5%, 4% o 7% (con 20%, 25%, 40% o 90% de enganche), aplicado al saldo final."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -50,9 +50,10 @@ modelos:
     construccion: 51
     estacionamientos: 1
     precio: 2250000
+    precio_max: 2350000
     entrega: "Diciembre 2028"
-    disponibles: 2
-    descripcion: "Departamento de 51 m² interiores en el nivel 2: cocina equipada con barra, sala-comedor, medio baño de visitas, área de lavado y secado, y recámara principal con clóset vestidor y baño. Incluye 1 cajón de estacionamiento techado."
+    disponibles: 3
+    descripcion: "Departamento de 51 m² interiores en el nivel 2, sin balcón ($2,250,000) o con balcón de 3 m² ($2,350,000): cocina equipada con barra, sala-comedor, medio baño de visitas, área de lavado y secado, y recámara principal con clóset vestidor y baño. Incluye 1 cajón de estacionamiento techado."
     fotos:
       - "/fotos/punta-norte/aposento.jpg"
       - "/fotos/punta-norte/planta-aposento.jpg"
@@ -64,7 +65,7 @@ modelos:
     estacionamientos: 1
     precio: 2650000
     entrega: "Diciembre 2028"
-    disponibles: 2
+    disponibles: 1
     descripcion: "Loft de 52 m² en el nivel más alto. Planta baja: cocina equipada con barra, sala, medio baño de visitas y clóset de lavado. Planta alta: recámara principal con clóset vestidor y baño. Incluye 1 cajón de estacionamiento techado."
     fotos:
       - "/fotos/punta-norte/casa-del-patron.jpg"
@@ -119,7 +120,7 @@ modelos:
   "modelos":
   - "niveles": "1 bedroom · Level 2"
     "entrega": "December 2028"
-    "descripcion": "51 m² indoors on level 2: fitted kitchen with bar, living-dining area, guest half bath, laundry area, and main bedroom with walk-in closet and bathroom. Includes 1 covered parking space."
+    "descripcion": "51 m² indoors on level 2, without balcony ($2,250,000 MXN) or with a 3 m² balcony ($2,350,000 MXN): fitted kitchen with bar, living-dining area, guest half bath, laundry area, and main bedroom with walk-in closet and bathroom. Includes 1 covered parking space."
   - "niveles": "Two-level loft"
     "entrega": "December 2028"
     "descripcion": "52 m² loft on the top level. Lower floor: fitted kitchen with bar, living area, guest half bath and laundry closet. Upper floor: main bedroom with walk-in closet and bathroom. Includes 1 covered parking space."

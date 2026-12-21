@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (lotes 72 y 80) · Noviembre 2027 a marzo 2028"
 resumen: "Parque residencial en Conkal, sobre el eje Mérida–Conkal, con 40% de áreas verdes y más de 20 amenidades en 5 parques: cine al aire libre, cancha de pádel, fuentes bailarinas y pista de jogging. Casas de 3 y 4 recámaras; dos listas para escriturar y equipadas."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Cierre de año: enganche de 10% en dos pagos en las casas en preventa, $200,000 en diciembre y el resto en marzo de 2027. Las dos casas listas para escriturar (lotes 72 y 80) se aseguran con un primer pago de $250,000 en diciembre."
     en: "Year-end offer: 10% down payment in two installments on pre-sale homes, $200,000 MXN in December and the rest in March 2027. The two homes ready to close (lots 72 and 80) can be secured with a first payment of $250,000 MXN in December."
