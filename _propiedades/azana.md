@@ -13,7 +13,7 @@ mapa: https://www.google.com/maps/place/Azana/data=!4m2!3m1!19sChIJDW6rc0R3Vo8RP
 precio: 0
 precio_desde: true
 entrega: Inmediata
-resumen: Complejo privado de solo 6 townhouses y 12 departamentos en Temozón Norte, alrededor de un jardín central, con alberca, terraza bar-grill, salón de usos múltiples y caseta de vigilancia. Último departamento disponible: 1 recámara en el tercer nivel, con roof garden privado, amueblado, equipado y listo para entregar.
+resumen: Complejo privado de solo 6 townhouses y 12 departamentos en Temozón Norte, alrededor de un jardín central, con alberca, terraza bar-grill, salón de usos múltiples y caseta de vigilancia. Último departamento disponible, de 1 recámara en el tercer nivel, con roof garden privado, amueblado, equipado y listo para entregar.
 precios_actualizados: 21 de diciembre de 2026
 apartado: Aparta con $15,000 MXN (el apartado tiene vigencia de 7 días naturales).
 enganche: 30% a la firma de la promesa y 70% a la entrega, o directo a escritura sin enganche.
@@ -70,7 +70,7 @@ en:
   apartado: Reserve with $15,000 MXN (the reservation is valid for 7 calendar days).
   enganche: 30% when signing the purchase agreement and 70% on delivery, or pay in full at the deed signing with no down payment.
   financiamiento: Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost.
-  resumen: A private complex of just 6 townhouses and 12 apartments in Temozón Norte, set around a central garden, with pool, bar-grill terrace, multi-purpose room and guard house. Last available apartment: 1 bedroom on the third floor with a private roof garden, furnished, equipped and ready to move in.
+  resumen: A private complex of just 6 townhouses and 12 apartments in Temozón Norte, set around a central garden, with pool, bar-grill terrace, multi-purpose room and guard house. Last available 1-bedroom apartment, on the third floor with a private roof garden, furnished, equipped and ready to move in.
   amenidades:
   - Central garden
   - Pool
