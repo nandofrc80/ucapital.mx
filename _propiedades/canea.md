@@ -12,9 +12,9 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/sd7yzjRjaYRTaS4e9"
 precio: 0
 precio_desde: true
-entrega: "Diciembre 2026 a marzo 2027 (estimada)"
+entrega: "Enero a marzo 2027 (estimada)"
 resumen: "Edificio boutique de 26 departamentos en Temozón Norte, rodeado de vegetación: departamentos de 1 y 2 recámaras con piso de mármol travertino, cocina equipada y estacionamiento techado, con azotea social, caseta de vigilancia y portón eléctrico."
-precios_actualizados: "1 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (válido por 10 días naturales; si solicitas la devolución, el reembolso tarda hasta 60 días naturales)."
 enganche: "10% de enganche y el 90% restante contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -52,7 +52,7 @@ modelos:
     estacionamientos: 1
     precio: 1820000
     precio_max: 1890000
-    entrega: "Diciembre 2026 a marzo 2027 (estimada)"
+    entrega: "Enero a marzo 2027 (estimada)"
     disponibles: 6
     descripcion: "Departamento de 1 recámara con 50.5 m² interiores: sala, comedor, cocina, recámara con clóset integrado y baño completo, con 1 cajón de estacionamiento. El E3 tiene balcón de 6.5 m² ($1,890,000). Se entrega con piso de mármol travertino, meseta de mármol crema marfil en baño, cancelería línea europea, parrilla eléctrica, calentador eléctrico e iluminación LED. Disponibles: D3, E4 y F3 en nivel 1 ($1,870,000), D4 y E3 con balcón ($1,890,000), y D5, E6 y F5 en nivel 2 ($1,820,000)."
     fotos:
@@ -68,7 +68,7 @@ modelos:
     estacionamientos: 1
     precio: 1940000
     precio_max: 1980000
-    entrega: "Diciembre 2026 a marzo 2027 (estimada)"
+    entrega: "Enero a marzo 2027 (estimada)"
     disponibles: 2
     descripcion: "Departamento de 1 recámara en planta baja con 50.5 m² interiores y jardín privado de 14.5 a 17.5 m²: sala, comedor, cocina, recámara con clóset integrado, baño completo y clóset de lavado, con 1 cajón de estacionamiento. Opcional: jacuzzi en el patio. Se entrega con piso de mármol travertino, cancelería línea europea, parrilla eléctrica, calentador eléctrico e iluminación LED. Disponibles: D1 y D2."
     fotos:
@@ -83,7 +83,7 @@ modelos:
     estacionamientos: 2
     precio: 3240000
     precio_max: 3290000
-    entrega: "Diciembre 2026 a marzo 2027 (estimada)"
+    entrega: "Enero a marzo 2027 (estimada)"
     disponibles: 3
     descripcion: "Departamento de 2 recámaras con 98.7 m² interiores y balcón de 10.4 m²: sala, comedor, cocina amplia con desayunador, recámara principal con clóset vestidor y baño, recámara secundaria con clóset y baño, medio baño de visitas y clóset de lavado, con 2 cajones de estacionamiento. Se entrega con piso de mármol travertino, cancelería línea europea, parrilla eléctrica, calentador eléctrico e iluminación LED. Disponibles: A2 y B2 en nivel 1 ($3,290,000) y C3 en nivel 2 ($3,240,000)."
     fotos:
@@ -94,7 +94,7 @@ modelos:
       - "/fotos/canea/10-bano.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "December 2026 to March 2027 (estimated)"
+  "entrega": "January to March 2027 (estimated)"
   "apartado": "Reserve with $10,000 MXN (valid for 10 calendar days; if you request a refund, it takes up to 60 calendar days)."
   "enganche": "10% down payment and the remaining 90% at delivery."
   "financiamiento": "Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost."
@@ -110,13 +110,13 @@ modelos:
   - "HOA fee of $15 per m² per month"
   "modelos":
   - "niveles": "1 bedroom · Levels 1 and 2"
-    "entrega": "December 2026 to March 2027 (estimated)"
+    "entrega": "January to March 2027 (estimated)"
     "descripcion": "One-bedroom apartment with 50.5 m² of interior space: living room, dining area, kitchen, bedroom with built-in closet and full bathroom, with 1 parking space. Unit E3 has a 6.5 m² balcony ($1,890,000). Delivered with travertine marble floors, crema marfil marble bathroom countertop, European-style window frames, electric cooktop, electric water heater and LED lighting. Available: D3, E4 and F3 on level 1 ($1,870,000), D4 and E3 with balcony ($1,890,000), and D5, E6 and F5 on level 2 ($1,820,000)."
   - "niveles": "1 bedroom · Ground floor"
-    "entrega": "December 2026 to March 2027 (estimated)"
+    "entrega": "January to March 2027 (estimated)"
     "descripcion": "Ground-floor one-bedroom apartment with 50.5 m² of interior space and a 14.5 to 17.5 m² private garden: living room, dining area, kitchen, bedroom with built-in closet, full bathroom and laundry closet, with 1 parking space. Optional: patio jacuzzi. Delivered with travertine marble floors, European-style window frames, electric cooktop, electric water heater and LED lighting. Available: D1 and D2."
   - "niveles": "2 bedrooms · Levels 1 and 2"
-    "entrega": "December 2026 to March 2027 (estimated)"
+    "entrega": "January to March 2027 (estimated)"
     "descripcion": "Two-bedroom apartment with 98.7 m² of interior space and a 10.4 m² balcony: living room, dining area, large kitchen with breakfast bar, primary bedroom with walk-in closet and bathroom, second bedroom with closet and bathroom, guest half bath and laundry closet, with 2 parking spaces. Delivered with travertine marble floors, European-style window frames, electric cooktop, electric water heater and LED lighting. Available: A2 and B2 on level 1 ($3,290,000) and C3 on level 2 ($3,240,000)."
   "descripcion": |-
     Canea is a boutique building of 26 apartments in Temozón Norte, one of the fastest-growing areas in northern Mérida, designed around abundant greenery.

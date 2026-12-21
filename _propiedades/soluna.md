@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero 2027"
 resumen: "Residencias de lujo en Soluna Residencial, en Temozón Norte: 3 recámaras con vestidor y baño propio más estudio o suite de visitas en planta baja, alberca, terraza techada, cocina equipada y carpintería de encino americano. Dos casas disponibles, Elora 23 y Temisto 19."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $150,000 MXN."
 enganche: "20% a la firma de la promesa de compraventa y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

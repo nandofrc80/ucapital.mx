@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: Inmediata
 resumen: Privada boutique de 16 casas en Temozón Norte, con alberca propia, comedor de doble altura, recámara en planta baja y hasta 4 recámaras con rooftop. Eliges tu lote y el modelo que mejor se adapte a tu familia.
-precios_actualizados: 5 de diciembre de 2026
+precios_actualizados: "21 de diciembre de 2026"
 apartado: Aparta con $20,000 MXN.
 enganche: 10% de enganche y el 90% restante al escriturar.
 financiamiento: Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos.

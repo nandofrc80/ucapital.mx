@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Junio 2027"
 resumen: "Casas de 3 recámaras en Dzityá, con recámara en planta baja, alberca propia y cuarto de servicio. Calle abierta, sin cuota de mantenimiento."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Cierre de año: firma con solo 10% de enganche en lugar del 30%. Son $585,000 en la casa con equipamiento estándar y $625,000 en la equipada. Aplican restricciones."
     en: "Year-end offer: sign with just 10% down instead of 30%. That's $585,000 MXN for the standard home and $625,000 MXN for the upgraded one. Restrictions apply."

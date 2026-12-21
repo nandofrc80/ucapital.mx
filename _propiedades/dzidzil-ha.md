@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a junio 2027"
 resumen: "Casas de una planta con 3 recámaras, alberca y cuarto de servicio, en terrenos de 890 a 1,000 m², dentro de una privada con lago, casa club y canchas sobre la carretera a Progreso. Hay casas listas para entregar y en preventa."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Cierre de año en entrega inmediata: las casas Haana y Ka'an, en terreno de 1,000 m², ahora incluyen paneles solares con batería, refrigerador French Door, estufa, campana y tanque de gas instalado, en $8,200,000. Solo 2 casas. Aplican restricciones."
     en: "Year-end move-in ready offer: the Haana and Ka'an homes, on 1,000 m² lots, now include solar panels with battery, French-door refrigerator, stove, range hood and installed gas tank for $8,200,000 MXN. Only 2 homes. Restrictions apply."
@@ -105,7 +105,7 @@ modelos:
     terreno: 887.5
     estacionamientos: 2
     precio: 7150000
-    entrega: "Diciembre 2026"
+    entrega: "Enero 2027"
     disponibles: 1
     descripcion: "Casa de una planta en terreno de 25 x 35.5 m: sala, comedor y cocina con isla en concepto abierto, terraza techada de 5.23 x 4 m, terraza exterior con barra y tarja junto a la piscina, medio baño de visitas, bodega, recámara principal con clóset vestidor y baño con 2 lavabos, 2 recámaras secundarias con clóset vestidor y baño propio, recámara de servicio con área de lavado y baño completo, cochera techada para 2 autos, jardín con riego automatizado y alberca tipo infinito de 6 x 3.25 m con acabado de chukum."
     adicionales: "Incluye clósets vestidores instalados en las 3 recámaras, cocina con gavetas de madera y meseta de granito, pisos y muros de baño en mármol travertino, preparación para aire acondicionado, hidroneumático, impermeabilización, fachada con piedra chapa y mesa de piedra de la región en la terraza."
@@ -211,7 +211,7 @@ modelos:
     "entrega": "April 2027"
   - "descripcion": "One-story home on a 25 x 35.5 m lot: open living, dining and kitchen with island, 5.23 x 4 m covered terrace, outdoor pool terrace with bar and sink, guest half bath, storage room, primary bedroom with walk-in closet and double-sink bathroom, 2 secondary bedrooms with walk-in closet and private bathroom, service room with laundry area and full bathroom, covered carport for 2 cars, garden with automatic irrigation and a 6 x 3.25 m infinity-style pool with chukum finish."
     "adicionales": "Includes built-in walk-in closets in all 3 bedrooms, kitchen with wood cabinets and granite counter, travertine marble floors and bathroom walls, A/C pre-installation, pressure pump, roof waterproofing, stone-veneer façade and a local stone table on the terrace."
-    "entrega": "December 2026"
+    "entrega": "January 2027"
   - "descripcion": "One-story home on a 25 x 40 m lot: open living, dining and kitchen with island, 6.35 x 4 m covered terrace, outdoor pool terrace with bar and sink, guest half bath, storage room, primary bedroom with walk-in closet and double-sink bathroom with tub, 2 secondary bedrooms with walk-in closet and private bathroom, service room with laundry area and full bathroom, covered carport for 2 cars, garden with automatic irrigation and a 5.25 x 5.25 m infinity-style pool with chukum finish."
     "adicionales": "Includes built-in walk-in closets in all 3 bedrooms, kitchen with wood cabinets and granite counter, travertine marble floors and bathroom walls, chukum-finish accent walls, A/C pre-installation (units not included) and pressure pump."
     "entrega": "Pre-sale"
@@ -224,12 +224,12 @@ modelos:
   "descripcion": |-
     Dzidzil-Há is a gated residential community in Dzidzilché, on the Mérida–Progreso highway: about 17 minutes from the ring road, 14 minutes from Foro GNP and 17 minutes from the port of Progreso. It is built around a lake with kayaks, a clubhouse with café, pools with jacuzzi and water slide, an air-conditioned event room, padel and soccer courts and a jogging track.
 
-    All homes are one-story with 3 bedrooms, each with its own bathroom, a service room, covered carport and private pool, on large lots of 890 to 1,000 m². Ka'an and Haana are move-in ready and fully equipped; Sáasil delivers in December 2026, and K'áax, Nikté and Ya'ax are in pre-sale.
+    All homes are one-story with 3 bedrooms, each with its own bathroom, a service room, covered carport and private pool, on large lots of 890 to 1,000 m². Ka'an and Haana are move-in ready and fully equipped; Sáasil delivers in January 2027, and K'áax, Nikté and Ya'ax are in pre-sale.
 
     Schedule a visit and we'll show you the available homes and help you compare models.
 ---
 Dzidzil-Há es una privada residencial en Dzidzilché, sobre la carretera Mérida–Progreso: a unos 17 minutos del Periférico, 14 minutos del Foro GNP y 17 minutos del puerto de Progreso. Está construida alrededor de un lago con kayak, casa club con cafetería, piscinas con jacuzzi y tobogán, salón de eventos climatizado, canchas de pádel y futbol y pista de jogging.
 
-Todas las casas son de una planta, con 3 recámaras con baño propio, cuarto de servicio, cochera y alberca propia, en terrenos amplios de 890 a 1,000 m². Ka'an y Haana están listas para entregar y totalmente equipadas; Sáasil se entrega en diciembre de 2026, y K'áax, Nikté y Ya'ax están en preventa.
+Todas las casas son de una planta, con 3 recámaras con baño propio, cuarto de servicio, cochera y alberca propia, en terrenos amplios de 890 a 1,000 m². Ka'an y Haana están listas para entregar y totalmente equipadas; Sáasil se entrega en enero de 2027, y K'áax, Nikté y Ya'ax están en preventa.
 
 Agenda una visita y te mostramos las casas disponibles y te ayudamos a comparar modelos.

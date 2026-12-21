@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Conjunto de solo 8 townhouses en Temozón Norte, a una cuadra de Las Fincas. Últimos 2 disponibles: 2 recámaras con clóset vestidor y baño propio, 2.5 baños, jardín y cochera techada para 2 autos, con entrega inmediata."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Este diciembre, tu townhouse incluye 4 paneles solares ya instalados. Aplican restricciones."
     en: "This December, your townhouse comes with 4 solar panels already installed. Restrictions apply."

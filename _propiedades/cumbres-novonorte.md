@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a julio 2027"
 resumen: "Casas en la privada Sierra Madre, dentro de una comunidad planeada de 35 hectáreas en Conkal con gran parque central. Ocho modelos de 1 y 2 plantas."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 portada: /fotos/cumbres-novonorte/portada.jpg
 fotos:
   - /fotos/cumbres-novonorte/portada.jpg
@@ -169,7 +169,7 @@ modelos:
     estacionamientos: 2
     precio: 3415000
     disponibles: 1
-    entrega: "Junio 2027"
+    entrega: "Julio 2027"
     descripcion: "Tres recámaras, la principal con clóset vestidor. Sala y comedor, cocina con meseta de granito, área de lavado, pasillo de servicio y jardín frontal."
     fotos:
       - /fotos/cumbres-novonorte/elbrus-1.jpg

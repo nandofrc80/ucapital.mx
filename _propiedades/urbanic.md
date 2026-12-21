@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Abril 2027"
 resumen: "Torre de 19 niveles y 82 departamentos sobre el Periférico Norte, en la zona de Altabrisa, con más de 15 amenidades y servicios tipo hotel: concierge, valet parking y housekeeping. Departamentos de 1 recámara con estudio, 2 y 3 recámaras, y penthouses de doble altura."
-precios_actualizados: "17 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta desde $25,000 MXN, reembolsable. La promesa se firma de 7 a 12 días hábiles después de entregar tu documentación."
 enganche: "20% de enganche y 80% contra entrega. Si pagas el total en 30 días, hay 2.5% de descuento en unidades participantes (no acumulable con otros descuentos)."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Etapa 1: abril 2029 · Etapa 2: abril 2030"
 resumen: "Conjunto de 64 departamentos de 1 y 2 recámaras en Santa Gertrudis Copó, al norte de Mérida. Alberca con canal de nado, terraza, salón social, dos elevadores y estacionamiento techado. Los de planta baja tienen alberca y jardín privados."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "25% a la firma de la promesa de compraventa y el saldo a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

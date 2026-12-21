@@ -13,8 +13,8 @@ mapa: "https://maps.app.goo.gl/vW5PQHKe6WKk1iiD9"
 precio: 0
 precio_desde: true
 entrega: "Verano 2028"
-resumen: "Edificio de 24 departamentos en Temozón Norte con lofts y departamentos de 1 y 2 recámaras, elevador, recepción y amenidades de hotel boutique: piscina y bar en el rooftop, café bar, coworking, private lounge, cardio fitness y gaming room."
-precios_actualizados: "16 de diciembre de 2026"
+resumen: "Edificio de 24 departamentos en Temozón Norte con lofts de 1 recámara y departamentos de 2 recámaras disponibles, elevador, recepción y amenidades de hotel boutique: piscina y bar en el rooftop, café bar, coworking, private lounge, cardio fitness y gaming room."
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (si solicitas la devolución, el reembolso tarda hasta 65 días naturales)."
 enganche: "20% de enganche y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -49,20 +49,6 @@ amenidades:
   - Wi-fi en áreas comunes, fibra óptica y agua de pozo
   - Cuota de mantenimiento aproximada de $1,600 a $2,300 al mes
 modelos:
-  - nombre: "Yo"
-    niveles: "1 recámara"
-    recamaras: 1
-    banos: 1.5
-    construccion: 44
-    estacionamientos: 1
-    precio: 2075000
-    entrega: "Verano 2028"
-    disponibles: 2
-    descripcion: "Departamento de 1 recámara con 44 m² (40.7 m² interiores y 3.4 m² de balcón): sala, comedor, cocina equipada con tarja y parrilla, recámara, baño completo, medio baño y nicho de lavado, con 1 cajón de estacionamiento. Disponibles: 9 y 10 en el primer nivel."
-    fotos:
-      - "/fotos/tu-y-yo/03-departamento-yo.jpg"
-      - "/fotos/tu-y-yo/plano-yo.jpg"
-      - "/fotos/tu-y-yo/plano-yo-garden.jpg"
   - nombre: "Loft"
     niveles: "1 recámara · 2 plantas"
     recamaras: 1
@@ -98,7 +84,7 @@ modelos:
   "apartado": "Reserve with $10,000 MXN (if you request a refund, it takes up to 65 calendar days)."
   "enganche": "20% down payment, balance at delivery."
   "financiamiento": "Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost."
-  "resumen": "A 24-unit building in Temozón Norte with lofts and one- and two-bedroom apartments, elevator, reception and boutique-hotel amenities: rooftop pool and bar, café bar, coworking, private lounge, cardio fitness and gaming room."
+  "resumen": "A 24-unit building in Temozón Norte with one-bedroom lofts and two-bedroom apartments available, elevator, reception and boutique-hotel amenities: rooftop pool and bar, café bar, coworking, private lounge, cardio fitness and gaming room."
   "amenidades":
   - "Pool and rooftop bar"
   - "Grill area"
@@ -114,9 +100,6 @@ modelos:
   - "Wi-fi in common areas, fiber-optic internet and well water"
   - "HOA fee of approx. $1,600 to $2,300 per month"
   "modelos":
-  - "niveles": "1 bedroom"
-    "entrega": "Summer 2028"
-    "descripcion": "One-bedroom apartment of 44 m² (40.7 m² interior and 3.4 m² balcony): living room, dining area, kitchen with sink and cooktop, bedroom, full bathroom, half bath and laundry nook, with 1 parking space. Available: 9 and 10 on the first level."
   - "niveles": "1 bedroom · 2 floors"
     "entrega": "Summer 2028"
     "descripcion": "62 m² two-story loft with a double-height living room: downstairs living room, dining area, kitchen with sink and cooktop, half bath, laundry nook and balcony; upstairs bedroom with walk-in closet and full bathroom. Includes 1 parking space. Available: 17 and 18 on the second level."
@@ -126,12 +109,12 @@ modelos:
   "descripcion": |-
     Tú y Yo is a 24-unit apartment building in Temozón Norte, north of Mérida, designed with the services of a boutique hotel: reception, elevator, video intercom and self-service coffee.
 
-    The amenities are spread across the building: café bar, coworking, private lounge, cardio fitness and gaming room, and a rooftop with pool, bar and grill area. There are three types of units: Yo (1 bedroom), Loft (1 bedroom on two floors with double-height living room) and Duplex (2 bedrooms), some on the ground floor with a private garden.
+    The amenities are spread across the building: café bar, coworking, private lounge, cardio fitness and gaming room, and a rooftop with pool, bar and grill area. Two types of units are still available: Loft (1 bedroom on two floors with double-height living room) and Duplex (2 bedrooms), one of them on the ground floor with a private garden.
 
     Delivery is planned for summer 2028.
 ---
 Tú y Yo es un edificio de 24 departamentos en Temozón Norte, al norte de Mérida, pensado con servicios de hotel boutique: recepción, elevador, videoportero y café self-service.
 
-Las amenidades se reparten en el edificio: café bar, coworking, private lounge, cardio fitness y gaming room, y un rooftop con piscina, bar y área grill. Hay tres tipos de departamento: Yo (1 recámara), Loft (1 recámara en dos plantas con sala a doble altura) y Duplex (2 recámaras), algunos en planta baja con jardín privado.
+Las amenidades se reparten en el edificio: café bar, coworking, private lounge, cardio fitness y gaming room, y un rooftop con piscina, bar y área grill. Quedan disponibles dos tipos de departamento: Loft (1 recámara en dos plantas con sala a doble altura) y Duplex (2 recámaras), uno de ellos en planta baja con jardín privado.
 
 La entrega está prevista para el verano de 2028.

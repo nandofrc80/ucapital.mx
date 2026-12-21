@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: 2028 (estimada)
 resumen: Edificio de 51 departamentos y 8 niveles en Montes de Amé, dentro del Periférico, con rooftop con piscina, gimnasio, bar, kid's club y 2 elevadores. Departamentos de 1 recámara + flex y 2 recámaras + office, pent gardens con alberca privada y penthouses de 3 recámaras, entregados equipados.
-precios_actualizados: 4 de diciembre de 2026
+precios_actualizados: "21 de diciembre de 2026"
 apartado: Aparta con $20,000 MXN; bloquea precio y unidad por 7 días naturales y es 100% reembolsable.
 enganche: '15% de enganche, 15% a meses sin intereses durante la obra y 70% a la entrega. Si anticipas más, hay descuento sobre el precio de lista: 9% pagando el 70%, 11% pagando el 80% y 13% pagando el 90% antes de la entrega.'
 financiamiento: Crédito bancario o recursos propios para el saldo a la entrega. Te asesoramos sin costo con las opciones y requisitos.
