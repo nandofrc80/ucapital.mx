@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2029"
 resumen: "Departamentos configurables de 1 y 2 recámaras sobre la carretera Mérida–Progreso, a la altura de Temozón: eliges tonos de pisos, muros y carpintería. Rooftop con alberca, gimnasio, coworking, bar y cancha de pickleball."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Esta Navidad, estrena tu departamento con el equipamiento de regalo: aires acondicionados, refrigerador, TV de 50\", sala, comedor con sillas, burós y cama matrimonial (en 2 recámaras: 3 aires, 2 TVs y 2 camas)."
     en: "This Christmas, move into your apartment with free furnishings: air conditioners, refrigerator, 50\" TV, living room set, dining table with chairs, nightstands and a double bed (2-bedroom units: 3 ACs, 2 TVs and 2 beds)."
@@ -90,7 +90,7 @@ modelos:
     precio: 1995000
     precio_max: 2205000
     entrega: "Diciembre 2029"
-    disponibles: 18
+    disponibles: 17
     descripcion: "Departamento de 34.88 m² con balcón (versiones C1 y C2): sala, cocineta, recámara y baño completo. Incluye 1 cajón de estacionamiento. El precio sube según el nivel."
     fotos:
       - "/fotos/urban-district/sala-c.jpg"

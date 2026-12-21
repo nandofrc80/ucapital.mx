@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a abril 2027"
 resumen: "Fraccionamiento cerrado en Conkal, sin cuota de mantenimiento, con casas de una planta y 2 recámaras o de dos plantas y 3 recámaras, en terrenos desde 192 m², con techos a 3 m de altura y cocina con carpintería. Hay casas listas para entregar y otras con entrega hasta abril de 2027."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Este diciembre te regalamos los clósets de las recámaras."
     en: "This December, bedroom closets are included at no cost."

@@ -17,7 +17,7 @@ resumen: "Privada residencial sobre la carretera a Chicxulub con más de 10,000 
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor de la casa."
 financiamiento: "Crédito bancario, recursos propios, Infonavit Total o Cofinavit. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 portada: /fotos/gran-bosco/acceso.jpg
 fotos:
   - /fotos/gran-bosco/acceso.jpg

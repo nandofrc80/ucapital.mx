@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Departamentos casi listos de 3 recámaras y 3.5 baños dentro de la privada Pájaro en Piedra, sobre la avenida Paseo Norte, con parque central de 4,000 m², piscina con carril de nado, terraza bar y cancha de pádel."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN por 15 días naturales; si cancelas dentro de ese plazo, se te devuelve completo."
 enganche: "10% de enganche, 5% diferido en algunos meses mientras se terminan de acondicionar los departamentos, y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

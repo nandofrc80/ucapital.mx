@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Townhouses de 2 recámaras y 2.5 baños con rooftop y cochera para 2 autos, listos para entregar en Kima, la etapa 3 de Seremos, en Dzityá. Alberca tipo laguna, comedor de amigos, cowork, pet garden y seguridad 24/7."
-precios_actualizados: "3 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN por 7 días naturales. Es reembolsable mientras no se haya enviado la promesa de compraventa."
 enganche: "10% a la firma de la promesa de compraventa y el 90% restante a la firma de escrituras."
 financiamiento: "Crédito bancario o recursos propios. Infonavit, Banjercito y Pemex pueden aplicar con costo adicional y previa confirmación del desarrollo. Te asesoramos sin costo con las opciones y requisitos."

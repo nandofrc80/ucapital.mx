@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "De abril a septiembre de 2027"
 resumen: "Privada residencial de 57 lotes en Conkal con casas de 3 recámaras, piscina propia y acabados personalizables. Casa club con piscina, sport bar, canchas de pádel y de usos múltiples, área de calistenia, salón de usos múltiples y pet park."
-precios_actualizados: "3 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $30,000 MXN y congela el precio."
 enganche: "30% a la firma de la promesa de compraventa y el 70% contra entrega, a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

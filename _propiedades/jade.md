@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Abril 2027"
 resumen: "Últimas 2 casas de 3 recámaras en Chichí Suárez, al nororiente de Mérida, con alberca, cocina integral y barda perimetral. Fraccionamiento abierto, sin cuota de mantenimiento, cerca de Altabrisa y Macroplaza."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Promoción de diciembre en las últimas dos casas: carpintería en cocina y canceles de baño incluidos, con 10% de enganche."
     en: "December promotion on the last two homes: kitchen cabinetry and bathroom shower enclosures included, with a 10% down payment."

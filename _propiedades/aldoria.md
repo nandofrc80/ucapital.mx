@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a abril 2027"
 resumen: "Casas en privada con casa club y tres parques con más de 15 amenidades. Cuatro modelos de 2 a 4 recámaras al norte de Mérida."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Cierre de año en la Etapa 2.4: $60,000 MXN de descuento, más aires acondicionados inverter de regalo en las habitaciones. Solo quedan 3 de 4 promociones. Vigente al 31 de diciembre o hasta agotar las cuatro."
     en: "Year-end offer on Phase 2.4: $60,000 MXN off, plus free inverter air conditioners in the bedrooms. Only 3 of 4 offers left. Valid through December 31 or until all four are taken."

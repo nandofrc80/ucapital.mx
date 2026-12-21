@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "30 de abril de 2027"
 resumen: "Residencia de 365 m² en el lote 9 de la privada Tres Lunas, en Cholul: 3 recámaras con baño y clóset vestidor, sala de doble altura, family room, piscina y cuarto de servicio. Colinda con la barda perimetral, así que tiene un solo vecino. Acabados personalizables."
-precios_actualizados: "3 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $30,000 MXN."
 enganche: "30% a la firma de la promesa de compraventa y el 70% contra entrega, a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

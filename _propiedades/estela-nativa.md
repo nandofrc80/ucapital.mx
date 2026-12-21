@@ -12,12 +12,12 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/MW2CwLNBWqkwnWum9"
 precio: 0
 precio_desde: true
-entrega: "Inmediata a octubre 2027"
+entrega: "Inmediata y abril 2027"
 resumen: "Casas de 2 y 3 recámaras en un gran complejo residencial con áreas verdes, cancha de pádel y pet park, a 8 km del periférico de Mérida."
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor total al firmar la promesa de compraventa, 7 días después del apartado."
 financiamiento: "El saldo se cubre con recursos propios, crédito bancario o Infonavit Total. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Últimas casas de entrega inmediata: $100,000 MXN de descuento en el modelo Carey y $50,000 MXN de descuento en los modelos Quetzal y Quetzal Plus. Además, se entregan equipadas con clósets abiertos, canceles en baños, clóset de blancos y carpintería en cocina. Aplica sólo en casas de entrega inmediata y firmando contrato dentro del periodo de la promoción. No acumulable con otras promociones; sujeto a disponibilidad y los beneficios pueden variar según el esquema de compra."
     en: "Last move-in-ready homes: $100,000 MXN off the Carey model and $50,000 MXN off the Quetzal and Quetzal Plus models. Homes also come with open closets, shower enclosures, a linen closet and kitchen cabinetry. Applies only to move-in-ready homes when the contract is signed within the promotion period. Cannot be combined with other promotions; subject to availability, and benefits may vary depending on the payment plan."
@@ -54,8 +54,8 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 2759000
-    disponibles: 5
-    entrega: "Inmediata a diciembre 2026"
+    disponibles: 2
+    entrega: "Inmediata"
     descripcion: "Sala, comedor, cocina, medio baño, jardín interior, terraza techada y área de lavado en planta baja. En planta alta, recámara principal con clóset y baño completo, segunda recámara con clóset y balcón, y baño completo."
     adicionales: "Algunas casas se entregan con piscina y cochera techada, según disponibilidad."
     fotos:
@@ -80,9 +80,9 @@ modelos:
     terreno: 206
     terreno_desde: true
     estacionamientos: 2
-    precio: 3049000
-    disponibles: 13
-    entrega: "Inmediata a diciembre 2026"
+    precio: 3089000
+    disponibles: 4
+    entrega: "Inmediata"
     descripcion: "La versión de 3 recámaras del Quetzal: sala, comedor, cocina, medio baño, jardín interior y terraza techada en planta baja; recámara principal con baño completo, segunda recámara con balcón y tercera recámara con baño completo en planta alta."
     adicionales: "Algunas casas se entregan con piscina y cochera techada, según disponibilidad."
     fotos:
@@ -107,7 +107,7 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 3299000
-    disponibles: 14
+    disponibles: 16
     entrega: "Inmediata"
     descripcion: "Sala, comedor, cocina, medio baño, jardín interior y terraza techada en planta baja. En planta alta, recámara principal con clóset, baño completo y balcón, y dos recámaras más, cada una con clóset y baño completo."
     adicionales: "Algunas casas se entregan con piscina y cochera techada, según disponibilidad."
@@ -135,8 +135,8 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 3549000
-    disponibles: 56
-    entrega: "Abril a octubre 2027"
+    disponibles: 14
+    entrega: "Abril 2027"
     descripcion: "El modelo más amplio: recámara con vestidor y baño completo en planta baja, sala, comedor, cocina, medio baño, terraza y piscina. En planta alta, sala de TV con balcón y dos recámaras con clóset y baño completo."
     fotos:
       - /fotos/estela-nativa/ibis-1.jpg
@@ -148,7 +148,7 @@ modelos:
       - /fotos/estela-nativa/ibis-7.jpg
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "Immediate to October 2027"
+  "entrega": "Immediate and April 2027"
   "apartado": "Reserve with $10,000 MXN."
   "enganche": "10% of the total price when signing the purchase agreement, 7 days after the reservation."
   "financiamiento": "The balance can be paid with your own funds, a bank mortgage or Infonavit Total. We'll walk you through the options and requirements at no cost."
@@ -173,12 +173,12 @@ modelos:
   "descripcion": |-
     A large residential community conceived as a neighborhood, where nature and family life take center stage. It's just 8 km from Mérida's ring road, close to schools, supermarkets, shopping centers and services in the north of the city.
 
-    You can choose from four two-story models with 2 and 3 bedrooms, on 8.25 × 25 m lots. Some homes are ready for immediate delivery, and others are in pre-sale with deliveries scheduled through October 2027.
+    You can choose from four two-story models with 2 and 3 bedrooms, on 8.25 × 25 m lots. Some homes are ready for immediate delivery, and others are in pre-sale with delivery in April 2027.
 
     We'll help you compare models, locations within the community and payment options to find the home that best fits your family.
 ---
 Un gran complejo residencial concebido como comunidad, donde la naturaleza y la convivencia familiar son protagonistas. Está a solo 8 km del periférico de Mérida, cerca de escuelas, supermercados, plazas y servicios del norte de la ciudad.
 
-Puedes elegir entre cuatro modelos de dos plantas, de 2 y 3 recámaras, en terrenos de 8.25 × 25 m. Hay casas con entrega inmediata y otras en preventa con entregas programadas hasta octubre de 2027.
+Puedes elegir entre cuatro modelos de dos plantas, de 2 y 3 recámaras, en terrenos de 8.25 × 25 m. Hay casas con entrega inmediata y otras en preventa con entrega en abril de 2027.
 
 Te ayudamos a comparar modelos, ubicaciones dentro de la privada y opciones de pago para encontrar la casa que mejor se adapta a tu familia.

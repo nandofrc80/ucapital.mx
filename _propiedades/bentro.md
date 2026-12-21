@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Edificio terminado de 28 departamentos en Benito Juárez Norte, dentro de la ciudad y a minutos de City Center y del Hospital Faro del Mayab. Piscina techada con calentador, gimnasio, coworking y terraza con bar. Entrega y escrituración inmediatas."
-precios_actualizados: "2 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% a la firma de la promesa de compraventa y el saldo a la escrituración. El edificio ya tiene régimen de condominio, así que se escritura de inmediato."
 financiamiento: "Crédito bancario o recursos propios. En departamentos de 2 o más recámaras también aplica crédito Infonavit. Te asesoramos sin costo con las opciones y requisitos."

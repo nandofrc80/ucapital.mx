@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Privada de 99 lotes residenciales en Cholul, rodeada de vegetación, con acceso controlado 24/7, piscina familiar, cancha de pádel, salón de eventos climatizado y pet park. Lotes urbanizados de 253 a 323 m², listos para escriturar, para construir tu casa a tu gusto."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Promoción decembrina en lotes a plazos: a 12 meses el m² baja de $4,850 a $4,490, a 18 meses a $4,590 y a 24 meses a $4,690. Terrenos desde $1,135,521 a 12 meses o $1,074,825 de contado, con 10% de enganche y escrituración inmediata."
     en: "December offer on financed lots: the price per m² drops from $4,850 to $4,490 over 12 months, $4,590 over 18 months and $4,690 over 24 months. Lots from $1,135,521 MXN over 12 months or $1,074,825 MXN in cash, with 10% down and immediate deed transfer."

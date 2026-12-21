@@ -1,6 +1,6 @@
 ---
 nombre: "Nikóra"
-publicado: true
+publicado: false
 destacado: false
 datos_de_ejemplo: false
 orden: 38

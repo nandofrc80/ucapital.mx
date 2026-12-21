@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Abril 2027"
 resumen: "Casas de 3 recámaras de una y dos plantas a pie de calle en Real Montejo, en la zona de Dzityá, a 3 minutos del Periférico. Alberca, terraza y cochera techadas como adicionales."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Bono de $75,000 MXN, más 3 aires acondicionados inverter incluidos. Tú eliges cómo usar el bono: carpintería, cancelería, paneles solares, equipamiento y adicionales, gastos de escrituración o descuento directo sobre el precio de la casa, según las condiciones del desarrollo. Los aires se colocan en los espacios que determine el desarrollador y no incluyen instalación. Limitado a 2 casas, sujeto a disponibilidad."
     en: "$75,000 MXN bonus, plus 3 inverter air conditioners included. You choose how to use the bonus: carpentry, window frames, solar panels, fixtures and upgrades, closing costs or a direct discount on the home's price, under the development's terms. The air conditioners go in the spaces the developer determines; installation not included. Limited to 2 homes, subject to availability."
@@ -76,9 +76,9 @@ modelos:
     terreno: 260.96
     terreno_max: 263.15
     estacionamientos: 2
-    precio: 3920000
+    precio: 3930000
     entrega: "Abril 2027"
-    disponibles: 7
+    disponibles: 6
     descripcion: "Planta baja: sala, comedor y cocina corridos, cocina con barra de granito y gavetas inferiores, recámara con clóset y baño completo, medio baño de visitas, área de servicio techada con alacena, área de tendido y cochera para 2 autos. Planta alta: recámara principal con clóset vestidor y baño completo, y recámara con clóset y baño completo."
     adicionales: "Alberca de 3 x 2.50 m con acceso exterior al baño de planta baja ($117,500), terraza techada ($73,500), cochera techada ($156,500), isla de cocina con granito ($20,500), balcón ($80,500), gavetas superiores ($31,500), clósets ($29,500 a $51,500 por recámara) y canceles de baño ($5,500 a $6,000 c/u)."
     fotos:
@@ -115,10 +115,10 @@ modelos:
 
     There are two 3-bedroom models: one-story (132.6 m²) and two-story (151.5 m², with a ground-floor bedroom), both on lots of about 261 m² with parking for 2 cars. You can add a pool, covered terrace and covered carport, among other upgrades.
 
-    14 homes are available, delivering in April 2027. Ask us about visiting the model home.
+    13 homes are available, delivering in April 2027. Ask us about visiting the model home.
 ---
 Alzáre 7 es una nueva etapa de Alzáre Residencial en Real Montejo, en la zona de Dzityá, a unos 3 minutos del Periférico y cerca de escuelas, farmacias, parques y restaurantes. Son casas a pie de calle, no una privada.
 
 Hay dos modelos de 3 recámaras: de una planta (132.6 m²) y de dos plantas (151.5 m², con recámara en planta baja), ambos en terrenos de unos 261 m² con cochera para 2 autos. Puedes agregar alberca, terraza techada y cochera techada, entre otros adicionales.
 
-Hay 14 casas disponibles, con entrega en abril de 2027. Pregúntanos para visitar la casa muestra.
+Hay 13 casas disponibles, con entrega en abril de 2027. Pregúntanos para visitar la casa muestra.

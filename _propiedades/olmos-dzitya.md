@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Casas de 3 recámaras con alberca en Dzityá, listas para entregar, cada recámara con su propio baño. Fraccionamiento abierto, sin cuota de mantenimiento."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Descuento de $100,000: casa de entrega inmediata desde $3,850,000 (precio de lista $3,950,000)."
     en: "$100,000 MXN discount: move-in ready home from $3,850,000 MXN (list price $3,950,000 MXN)."

@@ -12,9 +12,9 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/czSRNB7mZtrjTsrB7"
 precio: 0
 precio_desde: true
-entrega: "Septiembre 2027 a noviembre 2028"
+entrega: "Octubre 2027 a noviembre 2028"
 resumen: "Casas de 2 y 3 recámaras en preventa en Conkal, dentro del mismo gran complejo residencial que Estela Nativa. Desde $2,150,000."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 portada: /fotos/boreal/portada.jpg
 fotos:
   - /fotos/boreal/portada.jpg
@@ -62,8 +62,8 @@ modelos:
     estacionamientos: 2
     precio: 2350000
     precio_max: 2480000
-    disponibles: 47
-    entrega: "Septiembre 2027 a noviembre 2028"
+    disponibles: 44
+    entrega: "Octubre 2027 a noviembre 2028"
     descripcion: "La versión de 3 recámaras del Aurora: sala, comedor, cocina con gavetas inferiores, medio baño, cuarto de lavado y terraza en planta baja; recámara principal con clóset y baño completo, dos recámaras más con clóset y un baño completo en planta alta."
     adicionales: "También hay casas con piscina desde $2,480,000."
     fotos:
@@ -75,7 +75,7 @@ modelos:
       - /fotos/boreal/aurora-plus-6.jpg
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "September 2027 to November 2028"
+  "entrega": "October 2027 to November 2028"
   "resumen": "2- and 3-bedroom pre-sale homes in Conkal, within the same large residential community as Estela Nativa. From $2,150,000 MXN."
   "amenidades":
   - "Swimming pool"
@@ -91,10 +91,10 @@ modelos:
 
     It offers two two-story models with 2 and 3 bedrooms, on 8 × 20 m lots, with parking for two cars. Homes are delivered with lower kitchen cabinets and bathroom vanities.
 
-    It's in pre-sale, with deliveries scheduled between September 2027 and November 2028. We'll help you choose the lot and payment plan that suit you best.
+    It's in pre-sale, with deliveries scheduled between October 2027 and November 2028. We'll help you choose the lot and payment plan that suit you best.
 ---
 Boreal es una privada dentro del mismo gran complejo residencial que Estela Nativa: una comunidad pensada para crecer en armonía, con naturaleza y espacios de convivencia para toda la familia. Está en Conkal, cerca de escuelas, universidades, hospitales, plazas y servicios del norte de Mérida.
 
 Ofrece dos modelos de dos plantas, de 2 y 3 recámaras, en terrenos de 8 × 20 m, con cochera para dos autos. Las casas se entregan con cocina con gavetas inferiores y baños con mueble vanity.
 
-Está en preventa, con entregas programadas entre septiembre de 2027 y noviembre de 2028. Te ayudamos a elegir el lote y el esquema de pago que más te convenga.
+Está en preventa, con entregas programadas entre octubre de 2027 y noviembre de 2028. Te ayudamos a elegir el lote y el esquema de pago que más te convenga.

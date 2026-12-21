@@ -12,9 +12,9 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/5NUPjU7DjbCfAsHV6"
 precio: 0
 precio_desde: true
-entrega: "Diciembre 2026 a abril 2027"
+entrega: "Enero a abril 2027"
 resumen: "Casas de 3 recámaras con alberca en una privada al norte de Mérida, a 500 m de la carretera a Progreso, con casa club, canal de nado, gimnasio, pádel y kids club."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "30% de enganche y el 70% restante a la entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -74,7 +74,7 @@ modelos:
     terreno: 205.16
     estacionamientos: 2
     precio: 4420000
-    entrega: "Diciembre 2026"
+    entrega: "Enero 2027"
     disponibles: 1
     descripcion: "Planta baja: cochera para 2 autos, sala, comedor, cocina integral, medio baño de visitas, jardín interior con ventanales y piscina en chukum. Planta alta: tres recámaras con clóset vestidor y baño; la principal con terraza."
     adicionales: "Preventa: aparta con $20,000, 30% de enganche y 70% a la entrega. Incluye 4 aires acondicionados de 12,000 BTU, carpintería en tzalam, mosquiteros, parrilla de gas de 5 quemadores y tanque estacionario. Imágenes de referencia."
@@ -90,7 +90,7 @@ modelos:
       - /fotos/aire-puro/it-97-9.jpg
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "December 2026 to April 2027"
+  "entrega": "January to April 2027"
   "resumen": "3-bedroom homes with a pool in a gated community north of Mérida, 500 m from the highway to Progreso, with clubhouse, lap pool, gym, padel and kids club."
   "apartado": "Reserve with $20,000 MXN."
   "enganche": "30% down payment and the remaining 70% on delivery."
@@ -114,7 +114,7 @@ modelos:
     "entrega": "April 2027"
   - "descripcion": "Ground floor: parking for 2 cars, living room, dining room, fitted kitchen, guest half bath, interior garden with large windows and chukum pool. Upstairs: three bedrooms with walk-in closet and bathroom; the main bedroom has a terrace."
     "adicionales": "Pre-sale: reserve with $20,000 MXN, 30% down payment and 70% on delivery. Includes 4 air conditioners (12,000 BTU), tzalam wood cabinetry, insect screens, 5-burner gas cooktop and stationary gas tank. Images for reference."
-    "entrega": "December 2026"
+    "entrega": "January 2027"
   "descripcion": |-
     Aire Puro Residencial is a gated community in San Ignacio, just 500 meters from the Mérida–Progreso highway: less than 10 minutes from northern Mérida's main shopping centers, schools and hospitals, and close to the beach in Progreso for weekends and holidays.
 

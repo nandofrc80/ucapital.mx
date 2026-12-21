@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Marzo y abril de 2027"
 resumen: "Casas modelo Amena en Fiora Residencial, privada familiar de 37 lotes en Cholul, a 5 km del Periférico norte. Terrenos de 363 m², 348 m² de construcción, 3 recámaras, 3.5 baños, piscina y terraza techada. Casa club con salón de eventos, pádel, gimnasio y palapa."
-precios_actualizados: "20 de julio de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $30,000 MXN. El apartado es reembolsable durante los 7 días naturales siguientes a la emisión del recibo."
 enganche: "30% a la firma de la promesa de compraventa y el 70% contra entrega, a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

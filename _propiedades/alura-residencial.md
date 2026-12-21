@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Lotes urbanizados de 358 m² y más, a pie de calle y sin régimen de condominio, en Cholul, sobre la carretera Mérida–Chicxulub Puerto. Parque central con juegos infantiles, sin cuota de mantenimiento y financiamiento hasta 48 meses; acepta Infonavit."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "5% de descuento sobre el precio de lista, de contado o en cualquier plan de financiamiento."
     en: "5% off the list price, paying in cash or with any financing plan."

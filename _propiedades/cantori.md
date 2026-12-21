@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Diciembre 2028"
 resumen: "Privada de 372 lotes residenciales sobre la Avenida Cumbres, en Sitpach, todos con orientación norte-sur. Casa club con alberca y canal de nado, rooftop bar, cine lounge, gimnasio, canchas de pádel y parques. Lotes de 176 a 543 m² con 24 mensualidades fijas sin intereses."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "Plan a 24 meses sin intereses: en lotes tipo, 10% de enganche y 24 mensualidades fijas de $5,999; en lotes frente a amenidades, 15% de enganche y 24 mensualidades fijas de $8,999. El saldo se paga al escriturar. De contado ($4,000 por m²): 80% a la firma y 20% contra entrega."
 financiamiento: "Recursos propios. Te asesoramos sin costo con el plan de pagos que más te convenga."
@@ -68,7 +68,7 @@ modelos:
     precio: 933680
     precio_max: 2171800
     entrega: "Diciembre 2028"
-    disponibles: 46
+    disponibles: 44
     descripcion: "Lotes de 233.42 a 542.95 m² frente a la casa club o a los parques. Precio de contado a $4,000 por m²; a 24 meses sin intereses ($4,450 por m²), desde $1,038,719, con 15% de enganche y mensualidades fijas de $8,999."
     fotos:
       - "/fotos/cantori/casa-club.jpg"

@@ -12,9 +12,9 @@ ciudad: Mérida, Yucatán
 mapa: https://maps.app.goo.gl/McSwpGC1gwRCLFtV8
 precio: 0
 precio_desde: true
-entrega: Inmediata (lote 2) · Finales de 2026 (lotes 15 a 18)
+entrega: Inmediata (lote 2) · Enero de 2027 (lotes 15 a 18)
 resumen: Casas de 3 recámaras con alberca, cochera techada y acabados de mármol travertino dentro de Alma Residencial, privada boutique de Cholul con piscina con canal de nado, cancha de pádel, salones climatizados y parque. Una casa lista para escriturar y cuatro por entregar.
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: Aparta con $10,000 MXN.
 enganche: 10% de enganche y el saldo a la escrituración.
 financiamiento: Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos.
@@ -93,7 +93,7 @@ modelos:
   terreno: 225
   estacionamientos: 2
   precio: 4850000
-  entrega: Finales de 2026
+  entrega: Enero 2027
   disponibles: 3
   descripcion: 'Casa en lote de 9 x 25 m. Planta baja: sala y comedor con vista a la terraza, cocina amplia, cuarto de lavado, baño de visitas y cubo de luz. Planta alta: recámara principal con baño, clóset vestidor y balcón, y 2 recámaras con baño completo. Incluye cocina integral con isla de cuarcita Kalahari, credenza en sala-comedor, pisos y escalera de mármol travertino, mesetas de baño de mármol, alberca, cochera techada para 2 autos y sistema hidroneumático (no incluye carpintería en clósets). Lotes 16, 17 y 18.'
   fotos:
@@ -117,7 +117,7 @@ modelos:
   terreno: 250
   estacionamientos: 2
   precio: 5060000
-  entrega: Finales de 2026
+  entrega: Enero 2027
   disponibles: 1
   descripcion: 'Casa en lote de 10 x 25 m, con la misma distribución del modelo D y más espacio: planta baja con sala, comedor, cocina amplia, cuarto de lavado, baño de visitas y cubo de luz; planta alta con recámara principal con baño, clóset vestidor y balcón, y 2 recámaras con baño completo. Incluye cocina integral con isla de cuarcita Kalahari, credenza en sala-comedor, pisos y escalera de mármol travertino, mesetas de baño de mármol, alberca, cochera techada para 2 autos y sistema hidroneumático (no incluye carpintería en clósets). Lote 15.'
   fotos:
@@ -130,7 +130,7 @@ modelos:
   - /fotos/casas-alma/de-terraza-2.jpg
 # ---- Traducción al inglés (páginas /en/) ----
 en:
-  entrega: Move-in ready (lot 2) · Late 2026 (lots 15 to 18)
+  entrega: Move-in ready (lot 2) · January 2027 (lots 15 to 18)
   apartado: Reserve with $10,000 MXN.
   enganche: 10% down payment and the balance at the deed signing.
   financiamiento: Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost.
@@ -153,10 +153,10 @@ en:
     entrega: Move-in ready
     descripcion: 'Ready-to-close home on a 12 x 25 m lot. Ground floor: living and dining room facing the garden, kitchen with island, study or family room, guest bathroom, laundry area, service patio, covered terrace, private pool and covered carport for 2 cars. Upstairs: primary bedroom with bathroom and walk-in closet, and 2 bedrooms with private bathrooms. Includes an equipped kitchen (cabinetry, electric cooktop and oven, hood and microwave), travertine marble floors, marble bathroom countertops, tempered glass and mirrors in bathrooms and a pressure system. Photos are real, of the home itself.'
   - niveles: 2 floors
-    entrega: Late 2026
+    entrega: January 2027
     descripcion: 'Home on a 9 x 25 m lot. Ground floor: living and dining room facing the terrace, large kitchen, laundry room, guest bathroom and light well. Upstairs: primary bedroom with bathroom, walk-in closet and balcony, and 2 bedrooms with full bathrooms. Includes a built-in kitchen with Kalahari quartzite island, a sideboard in the living-dining area, travertine marble floors and stairs, marble bathroom countertops, a pool, a covered carport for 2 cars and a pressure pump system (closet cabinetry not included). Lots 16, 17 and 18.'
   - niveles: 2 floors
-    entrega: Late 2026
+    entrega: January 2027
     descripcion: 'Home on a 10 x 25 m lot with the same layout as model D and more space: ground floor with living room, dining room, large kitchen, laundry room, guest bathroom and light well; upstairs primary bedroom with bathroom, walk-in closet and balcony, and 2 bedrooms with full bathrooms. Includes a built-in kitchen with Kalahari quartzite island, a sideboard in the living-dining area, travertine marble floors and stairs, marble bathroom countertops, a pool, a covered carport for 2 cars and a pressure pump system (closet cabinetry not included). Lot 15.'
   descripcion: 'These homes are built by an independent developer on lots inside Alma Residencial, a boutique gated community of 86 lots in Cholul, north of Mérida, with wide concrete streets, underground fiber-optic internet and a 2.50 m perimeter wall.
 

@@ -17,7 +17,7 @@ resumen: "Casas de 2 plantas y 3 recámaras a pie de calle en la zona de Real Mo
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor de la casa."
 financiamiento: "Recursos propios, crédito bancario o Infonavit Total. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Promoción de diciembre: tu casa incluye 2 aires acondicionados al mismo precio. Sujeta a disponibilidad."
     en: "December offer: your home includes 2 air conditioners at the same price. Subject to availability."

@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Torre City: inmediata · Torre Vita: marzo 2028"
 resumen: "Torres de departamentos de 8 niveles junto a Plaza Galerías, Costco y el Centro de Convenciones Siglo XXI. Torre City, de 2 recámaras y penthouses de 3, con entrega y escrituración inmediatas; Torre Vita, suites de 1 recámara en preventa. Dos elevadores por torre, alberca, casa club y estacionamiento techado."
-precios_actualizados: "17 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "$30,000 MXN en suites y departamentos de 2 recámaras, $50,000 MXN en penthouses. Reembolsable dentro de los primeros 10 días naturales."
 enganche: "Torre City: 15% de enganche y 85% a la entrega, con escrituración inmediata. Torre Vita: 15% a la firma de la promesa, 10% a los 12 meses y 75% contra entrega."
 financiamiento: "Crédito bancario o recursos propios; en Torre City también Cofinavit. Te asesoramos sin costo con las opciones y requisitos."

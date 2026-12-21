@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero 2029"
 resumen: "45 departamentos de 1, 2 y 3 recámaras en Temozón Norte, con casa club con piscina, jardín central, cowork, game room, gimnasio y pet park. Opciones en planta baja con jardín privado y un esquema de enganche diferido a 24 meses."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa, otro 10% diferido en 24 meses y el saldo a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

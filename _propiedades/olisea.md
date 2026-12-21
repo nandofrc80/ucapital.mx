@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a junio 2027"
 resumen: "Privada de 25 residencias de 3 y 4 recámaras en Cholul, con alberca, paneles solares y casa club con gimnasio, canal de nado de 18 m, sport bar y salón infantil climatizados. Casas listas para entregar y en construcción."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Promoción navideña: con tu casa recibes aires acondicionados minisplit inverter instalados (1 de 24,000 BTU y 3 de 12,000 BTU) y clóset en la recámara principal."
     en: "Christmas promotion: your home comes with installed inverter mini-split air conditioners (one 24,000 BTU and three 12,000 BTU) and a closet in the primary bedroom."
@@ -121,11 +121,10 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 4800000
-    precio_max: 4850000
-    entrega: "Inmediata a diciembre 2026"
-    disponibles: 2
+    entrega: "Enero 2027"
+    disponibles: 1
     descripcion: "La versión de 4 recámaras del modelo Nodox: sala a doble altura, cocina abierta con barra, recámara o estudio en planta baja con baño completo, terraza techada, asoleadero, alberca y baño exterior; en planta alta, tres recámaras con baño completo, la principal con clóset vestidor y vista a la alberca."
-    adicionales: "Lote 12 (entrega diciembre 2026): $4,800,000. Lote 23 (entrega inmediata, 335 m²): $4,850,000."
+    adicionales: "Lote 12, entrega enero 2027."
     fotos:
       - "/fotos/olisea/nodox-pa-4rec.jpg"
       - "/fotos/olisea/nodox-pb.jpg"
@@ -159,9 +158,9 @@ modelos:
     "descripcion": "Ground floor: covered parking for 2 cars with front garden, double-height living and dining room, kitchen with breakfast bar, service room with bathroom, bedroom or TV room with full bathroom, guest half bath, storage, pool with wading area, sun deck, pergola terrace and back garden. Upper floor: bedroom with full bathroom and terrace, primary bedroom with walk-in closet and full bathroom, and linen closet."
     "adicionales": "Type A, 230 m²: $4,800,000 MXN. Type B, 241 m²: $4,900,000 MXN. Type C, 253 m²: $4,990,000 MXN."
   - "niveles": "2 floors"
-    "entrega": "Immediate to December 2026"
+    "entrega": "January 2027"
     "descripcion": "The 4-bedroom version of the Nodox model: double-height living room, open kitchen with bar, ground-floor bedroom or study with full bathroom, covered terrace, sun deck, pool and outdoor bathroom; upstairs, three bedrooms with full bathrooms, the primary with walk-in closet and pool view."
-    "adicionales": "Lot 12 (delivery December 2026): $4,800,000 MXN. Lot 23 (immediate delivery, 335 m²): $4,850,000 MXN."
+    "adicionales": "Lot 12, delivery January 2027."
   "descripcion": |-
     Olisea is a gated community of 25 homes with 3 and 4 bedrooms in Cholul, minutes from Mérida's best malls, hospitals and universities, with two home models designed for different family needs.
 

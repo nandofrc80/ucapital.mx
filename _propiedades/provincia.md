@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Lote 131: 8 meses a partir de la firma de la promesa · Lote 355: marzo 2027"
 resumen: "Residencias de lujo en Provincia, desarrollo residencial con golf sobre la carretera Mérida–Progreso (km 19.5): casas de 420 y 491 m² de construcción en terrenos de 463 y 584 m², con alberca, recámaras con baño propio y estacionamiento para 4 a 6 autos."
-precios_actualizados: "4 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $150,000 MXN."
 enganche: "20% a la firma de la promesa de compraventa y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

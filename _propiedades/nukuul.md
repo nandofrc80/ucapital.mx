@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (lotes 30 y 42) · Enero 2027 (lotes 44 y 45)"
 resumen: "Residencias de lujo de 4 recámaras en la Privada Nukuul, en Temozón Norte: 343 m² de construcción en terrenos de 300 m², vestíbulo a doble altura, alberca con chapoteadero, cocina equipada con carpintería de encino americano y garaje para hasta 4 autos. Dos casas listas para entregar con precio especial."
-precios_actualizados: "4 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 apartado: "Aparta con $150,000 MXN."
 enganche: "20% a la firma de la promesa de compraventa y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

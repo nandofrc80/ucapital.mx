@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Conjunto de 41 departamentos en Temozón Norte con alberca y terraza grill. Últimos lofts de 1 recámara y dos departamentos de 2 recámaras, listos para estrenar."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "21 de diciembre de 2026"
 promociones:
   - texto: "Esta Navidad estrena tu departamento desde $1,990,000, 100% amueblado y equipado: refrigerador, microondas, parrilla y calentador eléctricos, TV de 50\", cama, cabecera, burós, sofá, mesa de centro, clósets y aires acondicionados (sin instalar). Últimas unidades, entrega inmediata."
     en: "This Christmas, move into your apartment from $1,990,000 MXN, fully furnished and equipped: refrigerator, microwave, electric cooktop and water heater, 50\" TV, bed, headboard, nightstands, sofa, coffee table, closets and air conditioners (installation not included). Last units, ready to move in."
