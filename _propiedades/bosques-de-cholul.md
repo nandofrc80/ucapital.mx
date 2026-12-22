@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Fraccionamiento cerrado en Cholul, sin cuota de mantenimiento, con parque central, gimnasio al aire libre, pista de jogging, juegos infantiles y cancha de usos múltiples. Casas de entrega inmediata de una y dos plantas, con 2 o 3 recámaras y clóset vestidor."
-precios_actualizados: "16 de diciembre de 2026"
+precios_actualizados: "22 de diciembre de 2026"
 promociones:
   - texto: "Promoción navideña con precio especial: Bianca Plus en $2,790,000 (antes $3,100,000), Amelia Plus en $2,976,000 (antes $3,200,000) y Davalia Plus en $3,514,400 (antes $3,820,000). Por tiempo limitado o hasta agotar inventario. Aplican restricciones."
     en: "Holiday offer with special prices: Bianca Plus at $2,790,000 MXN (was $3,100,000), Amelia Plus at $2,976,000 (was $3,200,000) and Davalia Plus at $3,514,400 (was $3,820,000). For a limited time or while inventory lasts. Restrictions apply."
