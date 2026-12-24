@@ -32,6 +32,8 @@ prohibidas:
   - "buenvi"
   - "in town"
   - "soares capital"
+  - "ascala"
+  - "ascarp"
 
 # Promociones sin fecha que sí son permanentes: agregar en la ficha la línea  permanente: true
 
