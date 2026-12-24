@@ -15,8 +15,8 @@ precio_desde: true
 entrega: "Inmediata"
 resumen: "Edificio de solo 16 departamentos en Altabrisa, a minutos de hospitales, escuelas y plazas comerciales. Unidades de 1, 2 y 3 recámaras, de 102 a 194 m², con terraza, pisos de mármol y carpintería de cedro. Alberca, gimnasio, caseta de vigilancia y estacionamiento techado. Entrega inmediata."
 precios_actualizados: "23 de diciembre de 2026"
-apartado: "Apartado reembolsable durante 7 días naturales. Pregúntanos por el monto vigente."
-enganche: "El primer pago se hace a la firma de la promesa de compraventa y el saldo a la escrituración. Pregúntanos por el porcentaje."
+apartado: "Aparta con $50,000 MXN, reembolsables durante 7 días naturales."
+enganche: "20% a la firma de la promesa de compraventa y el resto a la escrituración."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/aurum/render-fachada.jpg
 fotos:
@@ -106,8 +106,8 @@ modelos:
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
   "entrega": "Move-in ready"
-  "apartado": "Reservation deposit refundable for 7 calendar days. Ask us for the current amount."
-  "enganche": "The first payment is made when signing the purchase agreement and the balance at closing. Ask us for the percentage."
+  "apartado": "Reserve with $50,000 MXN, refundable for 7 calendar days."
+  "enganche": "20% when signing the purchase agreement and the balance at closing."
   "financiamiento": "Your own funds or a bank mortgage. We'll walk you through the options and requirements at no cost."
   "resumen": "Building of just 16 apartments in Altabrisa, minutes from hospitals, schools and shopping centers. 1, 2 and 3-bedroom units from 102 to 194 m², with terrace, marble floors and cedar woodwork. Pool, gym, guardhouse and covered parking. Move-in ready."
   "amenidades":
