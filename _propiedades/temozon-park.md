@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: Inmediata
 resumen: Comunidad de departamentos terminada en Temozón Norte, construida alrededor de un gran parque central arbolado, con alberca, gimnasio, salón de usos múltiples, pet park y seguridad 24/7. Últimos departamentos de 1 recámara, loft y 2 recámaras en dos niveles, listos para entregar.
-precios_actualizados: 5 de diciembre de 2026
+precios_actualizados: "24 de diciembre de 2026"
 apartado: Pregúntanos por el monto del apartado y el proceso para escriturar.
 enganche: Al ser de entrega inmediata, se paga a la firma y escrituración. Pregúntanos por las condiciones vigentes.
 financiamiento: Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos.

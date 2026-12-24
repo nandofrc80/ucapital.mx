@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: Inmediata
 resumen: Edificio boutique de 28 departamentos en Temozón Norte, frente a Las Fincas y a 5 minutos de La Isla, terminado y con entrega inmediata. Departamentos de 1 y 2 recámaras con balcón, estacionamiento techado y bodega; pool & grill, gimnasio, rooftop bar y lounge.
-precios_actualizados: 13 de diciembre de 2026
+precios_actualizados: "24 de diciembre de 2026"
 apartado: Pregúntanos por el monto del apartado.
 enganche: 10% de enganche y el saldo contra entrega.
 financiamiento: Recursos propios o crédito bancario para el saldo. Te asesoramos sin costo con las opciones y requisitos.

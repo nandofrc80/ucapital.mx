@@ -14,7 +14,7 @@ precio: 0
 precio_desde: true
 entrega: 'Villas: junio 2027 (etapas 1 y 3) · Casas: diciembre 2027'
 resumen: Desarrollo residencial de 250 villas y casas sobre la carretera Mérida–Motul, a la altura de Conkal, con casa club, alberca, pool bar, cancha de pádel, business center y seguridad 24/7. Villas de una planta de 2 y 3 recámaras y casas de 1 a 4 recámaras, todas con alberca y pergolado, desde $2,090,000.
-precios_actualizados: 4 de diciembre de 2026
+precios_actualizados: "24 de diciembre de 2026"
 apartado: El apartado es reembolsable durante los primeros 7 días naturales. Pregúntanos por el monto vigente.
 enganche: '8% de enganche, 12% diferido (6 meses en las etapas 1 y 3 de villas; 12 meses en la etapa 4 y en casas) y 80% contra entrega. Precios de pago oportuno: el precio de lista es 10% mayor y aplica si no se paga a tiempo.'
 financiamiento: Crédito bancario o recursos propios para el 80% contra entrega. Te asesoramos sin costo con las opciones y requisitos.
