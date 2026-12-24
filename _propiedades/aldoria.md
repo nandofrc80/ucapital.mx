@@ -12,10 +12,13 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/bFP6yRjAMHc8grrX8"
 precio: 0
 precio_desde: true
-entrega: "Inmediata a abril 2027"
-resumen: "Casas en privada con casa club y tres parques con más de 15 amenidades. Cuatro modelos de 2 a 4 recámaras al norte de Mérida."
-precios_actualizados: "21 de diciembre de 2026"
+entrega: "Inmediata a agosto 2027"
+resumen: "Casas en privada con casa club y tres parques con más de 15 amenidades. Cuatro modelos de 2 a 4 recámaras al norte de Mérida, con casas listas para escriturar y la nueva etapa 3.2 en preventa."
+precios_actualizados: "23 de diciembre de 2026"
 promociones:
+  - texto: "Nueva etapa 3.2 en preventa: 12 casas de los modelos Aurea y Anara con precio especial desde $3,210,000 hasta el 31 de enero de 2027. Los precios suben el 1 de febrero. Terminación de obra en agosto de 2027."
+    en: "New Phase 3.2 in pre-sale: 12 Aurea and Anara homes at special prices from $3,210,000 MXN through January 31, 2027. Prices go up on February 1. Construction completed in August 2027."
+    hasta: "2027-01-31"
   - texto: "Cierre de año en la Etapa 2.4: $60,000 MXN de descuento, más aires acondicionados inverter de regalo en las habitaciones. Solo quedan 3 de 4 promociones. Vigente al 31 de diciembre o hasta agotar las cuatro."
     en: "Year-end offer on Phase 2.4: $60,000 MXN off, plus free inverter air conditioners in the bedrooms. Only 3 of 4 offers left. Valid through December 31 or until all four are taken."
     hasta: "2026-12-31"
@@ -60,9 +63,10 @@ modelos:
     construccion_max: 233
     terreno: 253
     estacionamientos: 2
-    precio: 3345000
-    disponibles: 1
-    entrega: "Abril 2027"
+    precio: 3245000
+    precio_max: 3345000
+    disponibles: 11
+    entrega: "Abril 2027 (1 casa) · agosto 2027 (10 casas)"
     descripcion: "Todo en planta baja: recámara principal con clóset vestidor y baño completo, recámara secundaria con baño, sala-comedor, cocina con isla, jardín interior, área de lavado techada y terraza."
     adicionales: "Cochera techada, terraza techada, piscina y hasta 2 recámaras en planta alta."
     fotos:
@@ -82,8 +86,8 @@ modelos:
     terreno: 248
     estacionamientos: 2
     precio: 3210000
-    disponibles: 4
-    entrega: "Inmediata a abril 2027"
+    disponibles: 6
+    entrega: "Inmediata a agosto 2027"
     terreno_desde: true
     descripcion: "Sala, comedor y cocina con barra de granito, medio baño de visitas, terraza, área de lavado y espacio para bodega en planta baja; en planta alta, recámara con clóset vestidor y baño, y recámara secundaria con baño."
     adicionales: "Cochera techada, terraza techada, piscina, recámara principal en planta alta y recámara en planta baja con vestidor y baño."
@@ -144,8 +148,8 @@ modelos:
       - /fotos/aldoria/cinna-4.jpg
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "Immediate to April 2027"
-  "resumen": "Homes in a gated community with a clubhouse and three parks with more than 15 amenities. Four models with 2 to 4 bedrooms in northern Mérida."
+  "entrega": "Immediate to August 2027"
+  "resumen": "Homes in a gated community with a clubhouse and three parks with more than 15 amenities. Four models with 2 to 4 bedrooms in northern Mérida, with homes ready for deed transfer and the new Phase 3.2 in pre-sale."
   "apartado": "Reserve with $10,000 MXN (7 days; 3 days for homes with immediate deed transfer)."
   "enganche": "10% of the total price when signing the purchase agreement (15% if you add any optional extras)."
   "financiamiento": "Bank mortgages are accepted (Citibanamex, BBVA, Banorte, Santander, Scotiabank, HSBC, Banregio, Inbursa, Mifel, HIR Casa, Banjercito and Pemex; ISSFAM not accepted), as well as Infonavit Total, Cofinavit, Fovissste para Todos and your own funds. We'll walk you through the requirements of each option at no cost."
@@ -165,9 +169,11 @@ modelos:
   - "Zen garden"
   - "Trails connecting 3 parks"
   "modelos":
-  - "descripcion": "Everything on the ground floor: main bedroom with walk-in closet and full bathroom, second bedroom with bathroom, living-dining room, kitchen with island, interior garden, covered laundry area and terrace."
+  - "entrega": "April 2027 (1 home) · August 2027 (10 homes)"
+    "descripcion": "Everything on the ground floor: main bedroom with walk-in closet and full bathroom, second bedroom with bathroom, living-dining room, kitchen with island, interior garden, covered laundry area and terrace."
     "adicionales": "Covered carport, covered terrace, pool and up to 2 bedrooms on an upper floor."
-  - "descripcion": "Living room, dining room and kitchen with granite bar, guest half bath, terrace, laundry area and storage space on the ground floor; upstairs, a bedroom with walk-in closet and bathroom and a second bedroom with bathroom."
+  - "entrega": "Immediate to August 2027"
+    "descripcion": "Living room, dining room and kitchen with granite bar, guest half bath, terrace, laundry area and storage space on the ground floor; upstairs, a bedroom with walk-in closet and bathroom and a second bedroom with bathroom."
     "adicionales": "Covered carport, covered terrace, pool, upstairs main bedroom, and a ground-floor bedroom with walk-in closet and bathroom."
   - "descripcion": "Three bedrooms on a single floor, each with a full bathroom; the main bedroom has a walk-in closet. Living room, dining room, kitchen with island and granite bar, and an interior garden."
     "adicionales": "Covered carport, covered terrace and pool."
@@ -178,10 +184,10 @@ modelos:
 
     You can choose from four home models, one or two stories and 2 to 4 bedrooms, on 253 m² lots (11 × 23 m). All are delivered with lower kitchen cabinets and bathroom vanities, and you can customize them with extras such as a pool, covered terrace, covered carport or additional bedrooms.
 
-    Some homes are available with immediate deed transfer, and others are in pre-sale with phased delivery. We'll help you compare models, available lots and payment plans.
+    Some homes are available with immediate deed transfer, and others are in pre-sale with phased delivery through August 2027. We'll help you compare models, available lots and payment plans.
 ---
 Una privada pensada para vivir en armonía al norte de Mérida. Su casa club y tres parques, conectados por senderos, suman más de 15 amenidades para el día a día: hacer ejercicio, pasear a tu mascota, organizar una parrillada o simplemente disfrutar del entorno natural.
 
 Puedes elegir entre cuatro modelos de casa, de una o dos plantas y de 2 a 4 recámaras, en terrenos de 253 m² (11 × 23 m). Todas se entregan con carpintería en gavetas inferiores de cocina y vanity en los baños, y puedes personalizarlas con adicionales como piscina, terraza techada, cochera techada o recámaras extra.
 
-Hay casas con escrituración inmediata y otras en preventa con entrega escalonada por etapa. Te ayudamos a comparar modelos, lotes disponibles y esquemas de pago.
+Hay casas con escrituración inmediata y otras en preventa con entrega escalonada por etapa, hasta agosto de 2027. Te ayudamos a comparar modelos, lotes disponibles y esquemas de pago.
