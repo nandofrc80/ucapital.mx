@@ -10,7 +10,7 @@ estatus: "Preventa"
 zona: "Chelem"
 privada: ""  # "si" = privada residencial (seguridad/pluma) · "no" = a pie de calle · "" = sin confirmar
 ciudad: "Costa de Yucatán"
-mapa: ""
+mapa: "https://maps.app.goo.gl/hiXbHMG4TLeZqSMW7"
 precio: 0
 precio_desde: true
 entrega: "Inmediata (villa 1) · 6 meses (villas 2 y 3)"
