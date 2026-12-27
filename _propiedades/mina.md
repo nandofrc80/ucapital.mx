@@ -1,5 +1,6 @@
 ---
 nombre: "Mina"
+id_interno: UC-D-005
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: Casa Ónix · Corteza
+id_interno: UC-C-067
 publicado: true
 destacado: false
 datos_de_ejemplo: false

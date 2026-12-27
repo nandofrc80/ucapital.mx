@@ -1,5 +1,6 @@
 ---
 nombre: "Maimará"
+id_interno: UC-D-004
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Alma Residencial"
+id_interno: UC-L-002
 publicado: true
 destacado: false
 datos_de_ejemplo: false

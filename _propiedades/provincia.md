@@ -1,5 +1,6 @@
 ---
 nombre: "Provincia"
+id_interno: UC-C-045
 publicado: true
 destacado: false
 datos_de_ejemplo: false

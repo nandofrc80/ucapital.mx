@@ -1,5 +1,6 @@
 ---
 nombre: "Alzáre 7"
+id_interno: UC-C-027
 publicado: true
 destacado: false
 datos_de_ejemplo: false

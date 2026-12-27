@@ -1,5 +1,6 @@
 ---
 nombre: Zitá
+id_interno: UC-D-058
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Kimakol"
+id_interno: UC-C-015
 publicado: true
 destacado: false
 datos_de_ejemplo: false

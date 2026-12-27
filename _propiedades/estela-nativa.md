@@ -1,5 +1,6 @@
 ---
 nombre: "Estela Nativa"
+id_interno: UC-C-002
 publicado: true
 destacado: true
 datos_de_ejemplo: false

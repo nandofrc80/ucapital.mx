@@ -1,5 +1,6 @@
 ---
 nombre: "Vaus"
+id_interno: UC-D-021
 publicado: true
 destacado: false
 datos_de_ejemplo: false

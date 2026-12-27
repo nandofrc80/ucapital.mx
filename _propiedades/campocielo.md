@@ -1,5 +1,6 @@
 ---
 nombre: "Campocielo"
+id_interno: UC-C-022
 publicado: true
 destacado: false
 datos_de_ejemplo: false

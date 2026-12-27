@@ -1,5 +1,6 @@
 ---
 nombre: "Soluna"
+id_interno: UC-C-044
 publicado: true
 destacado: false
 datos_de_ejemplo: false
@@ -101,6 +102,7 @@ modelos:
       - "/fotos/soluna/temisto-19-planta-alta.jpg"
   - nombre: "Himalia 22"
     ref_interna: "S-AB"
+    id_interno: UC-C-044-B
     niveles: "2 plantas"
     plantas: 2
     recamara_pb: "no"

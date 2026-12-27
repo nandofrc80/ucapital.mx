@@ -1,5 +1,6 @@
 ---
 nombre: Bellavista Plus
+id_interno: UC-L-010
 publicado: true
 destacado: false
 datos_de_ejemplo: false

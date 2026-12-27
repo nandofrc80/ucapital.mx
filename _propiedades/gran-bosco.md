@@ -1,5 +1,6 @@
 ---
 nombre: "Gran Bosco"
+id_interno: UC-C-006
 publicado: true
 destacado: false
 datos_de_ejemplo: false

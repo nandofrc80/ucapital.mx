@@ -1,5 +1,6 @@
 ---
 nombre: "Aleva 71"
+id_interno: UC-D-008
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Azul Telchac"
+id_interno: UC-P-002
 publicado: true
 destacado: false
 playa: true

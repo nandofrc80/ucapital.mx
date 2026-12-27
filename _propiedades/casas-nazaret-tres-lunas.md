@@ -1,5 +1,6 @@
 ---
 nombre: Casas Nazaret · Tres Lunas
+id_interno: UC-C-047
 publicado: true
 destacado: false
 datos_de_ejemplo: false

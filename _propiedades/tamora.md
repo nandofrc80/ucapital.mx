@@ -1,5 +1,6 @@
 ---
 nombre: "Tamora"
+id_interno: UC-C-042
 publicado: true
 destacado: false
 datos_de_ejemplo: false
@@ -67,6 +68,7 @@ modelos:
       - "/fotos/tamora/planta-alta.jpg"
   - nombre: Casa Mati (lote 12)
     ref_interna: S-SL
+    id_interno: UC-C-042-B
     niveles: 1 planta
     plantas: 1
     recamara_pb: si

@@ -1,5 +1,6 @@
 ---
 nombre: Itera
+id_interno: UC-D-060
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Agustina"
+id_interno: UC-C-021
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Verna"
+id_interno: UC-C-028
 publicado: true
 destacado: false
 datos_de_ejemplo: false

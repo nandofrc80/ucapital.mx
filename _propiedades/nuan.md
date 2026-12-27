@@ -1,5 +1,6 @@
 ---
 nombre: "Nuan"
+id_interno: UC-D-006
 publicado: true
 destacado: false
 datos_de_ejemplo: false

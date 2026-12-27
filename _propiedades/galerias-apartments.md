@@ -1,5 +1,6 @@
 ---
 nombre: "Galerías Apartments"
+id_interno: UC-D-045
 publicado: true
 destacado: false
 datos_de_ejemplo: false

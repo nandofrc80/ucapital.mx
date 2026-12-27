@@ -72,6 +72,16 @@ for f in sorted(glob.glob("_propiedades/*.md")):
             elif (h - hoy).days <= 3:
                 avisos.append(f"**{nombre}**: la promoción vence el {h.isoformat()}.")
 
+# Identificador interno (UC-C, UC-D, UC-L, UC-P): obligatorio y sin repetir
+vistos = {}
+for d in props:
+    n = d.get("nombre", d["_slug"]); i = d.get("id_interno")
+    if not re.fullmatch(r"UC-[CDLP]-\d{3}", str(i or "")):
+        errores.append(f"**{n}**: falta el identificador interno (id_interno) o está mal escrito."); continue
+    for k in [i] + [m["id_interno"] for m in d.get("modelos") or [] if m.get("id_interno")]:
+        if k in vistos: errores.append(f"**{n}**: el identificador {k} ya lo usa {vistos[k]}.")
+        vistos[k] = n
+
 # Pisos de los anuncios de Google Ads
 for piso in R.get("pisos_anuncios", []):
     n = sum(1 for d in props if all(d.get(k) == piso[k] for k in ("tipo", "zona", "estatus") if k in piso))

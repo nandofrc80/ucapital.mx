@@ -1,5 +1,6 @@
 ---
 nombre: Casa Aura Plus · Morera
+id_interno: UC-C-069
 publicado: true
 destacado: false
 datos_de_ejemplo: false

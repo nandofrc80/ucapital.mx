@@ -1,5 +1,6 @@
 ---
 nombre: "Adara"
+id_interno: UC-C-003
 publicado: true
 destacado: true
 datos_de_ejemplo: false

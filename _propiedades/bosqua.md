@@ -1,5 +1,6 @@
 ---
 nombre: "Bosqüa"
+id_interno: UC-D-054
 publicado: true
 destacado: false
 datos_de_ejemplo: false

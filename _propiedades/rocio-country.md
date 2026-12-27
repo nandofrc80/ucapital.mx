@@ -1,5 +1,6 @@
 ---
 nombre: "Rocío Country Living"
+id_interno: UC-C-018
 publicado: true
 destacado: false
 datos_de_ejemplo: false

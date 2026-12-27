@@ -1,5 +1,6 @@
 ---
 nombre: "Tábita"
+id_interno: UC-D-050
 publicado: true
 destacado: false
 datos_de_ejemplo: false

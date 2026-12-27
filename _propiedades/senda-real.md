@@ -1,5 +1,6 @@
 ---
 nombre: "Senda Real"
+id_interno: UC-C-039
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: Casa Vida · Viladiú
+id_interno: UC-C-068
 publicado: true
 destacado: false
 datos_de_ejemplo: false

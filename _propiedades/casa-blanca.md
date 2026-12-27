@@ -1,5 +1,6 @@
 ---
 nombre: Casa Blanca
+id_interno: UC-C-059
 publicado: true
 destacado: false
 datos_de_ejemplo: false

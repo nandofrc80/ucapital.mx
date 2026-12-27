@@ -1,5 +1,6 @@
 ---
 nombre: "Alura Residencial"
+id_interno: UC-L-003
 publicado: true
 destacado: false
 datos_de_ejemplo: false

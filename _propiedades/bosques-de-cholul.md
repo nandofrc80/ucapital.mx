@@ -1,5 +1,6 @@
 ---
 nombre: "Bosques de Cholul"
+id_interno: UC-C-034
 publicado: true
 destacado: false
 datos_de_ejemplo: false

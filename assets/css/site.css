@@ -610,6 +610,8 @@ p { margin: 0 0 1em; }
 .migas--claro, .migas--claro a, .migas--claro span { color: rgba(255,255,255,.75); }
 .migas--claro a:hover { color: #fff; }
 .migas--claro span[aria-current] { color: #fff; }
+.ficha__id { margin: -8px 0 14px; font-size: .74rem; letter-spacing: .06em; color: var(--ink-soft); }
+.modelo__title + .ficha__id { margin: 2px 0 8px; }
 .ficha__zona { display: inline-flex; align-items: center; gap: 6px; margin: -4px 0 18px; font-size: .9rem; color: var(--gold-dark); font-weight: 500; }
 .ficha__zona:hover { color: var(--navy); }
 .page-head h1 em { font-style: italic; color: var(--gold-dark); }

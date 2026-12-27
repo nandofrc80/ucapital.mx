@@ -1,5 +1,6 @@
 ---
 nombre: Casa Luz
+id_interno: UC-C-066
 publicado: true
 destacado: false
 datos_de_ejemplo: false

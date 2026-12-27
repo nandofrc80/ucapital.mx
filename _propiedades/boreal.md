@@ -1,5 +1,6 @@
 ---
 nombre: "Boreal"
+id_interno: UC-C-009
 publicado: true
 destacado: false
 datos_de_ejemplo: false

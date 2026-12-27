@@ -40,6 +40,7 @@ for tipo,titulo in [('Casa','CASAS (incluye townhouses)'),('Departamento','DEPAR
         if not modelos: continue
         precios=[m.get('precio') for m in modelos if m.get('precio')]
         out.append(f"### {p['nombre']} · {p.get('zona','')}")
+        if p.get('id_interno'): out.append(f"- ID: {p['id_interno']}")
         linea=[f"Estatus: {p.get('estatus','')}", f"Entrega: {p.get('entrega','')}"]
         if p.get('privada')=='si': linea.append("Privada con seguridad")
         if precios: linea.append(f"Desde {money(min(precios))}")

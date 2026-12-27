@@ -1,5 +1,6 @@
 ---
 nombre: Temozón Park
+id_interno: UC-D-042
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Muretto"
+id_interno: UC-D-037
 publicado: true
 destacado: false
 datos_de_ejemplo: false

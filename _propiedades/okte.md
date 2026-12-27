@@ -1,5 +1,6 @@
 ---
 nombre: "Okté Townhouses"
+id_interno: UC-C-052
 publicado: true
 destacado: false
 datos_de_ejemplo: false

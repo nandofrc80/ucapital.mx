@@ -1,5 +1,6 @@
 ---
 nombre: "Búa"
+id_interno: UC-D-002
 publicado: true
 destacado: false
 datos_de_ejemplo: false

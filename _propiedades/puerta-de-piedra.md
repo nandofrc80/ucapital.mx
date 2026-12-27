@@ -1,5 +1,6 @@
 ---
 nombre: "Puerta de Piedra"
+id_interno: UC-C-032
 publicado: true
 destacado: false
 datos_de_ejemplo: false

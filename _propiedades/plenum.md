@@ -1,5 +1,6 @@
 ---
 nombre: Plenum Residencial
+id_interno: UC-C-048
 publicado: true
 destacado: false
 datos_de_ejemplo: false

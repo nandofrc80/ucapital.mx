@@ -1,5 +1,6 @@
 ---
 nombre: "Asensa"
+id_interno: UC-C-053
 publicado: true
 destacado: false
 datos_de_ejemplo: false

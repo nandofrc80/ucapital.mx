@@ -1,5 +1,6 @@
 ---
 nombre: "Terrenos Azul Telchac"
+id_interno: UC-P-003
 publicado: true
 destacado: false
 playa: true

@@ -1,5 +1,6 @@
 ---
 nombre: "Solea"
+id_interno: UC-C-057
 publicado: true
 destacado: false
 datos_de_ejemplo: false

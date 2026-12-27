@@ -1,5 +1,6 @@
 ---
 nombre: "Amam San Ramón Norte"
+id_interno: UC-C-012
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Azura Residencial"
+id_interno: UC-C-031
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Alto Dzityá"
+id_interno: UC-C-024
 publicado: true
 destacado: false
 datos_de_ejemplo: false

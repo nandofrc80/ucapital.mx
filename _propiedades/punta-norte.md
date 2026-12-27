@@ -1,5 +1,6 @@
 ---
 nombre: "Punta Norte"
+id_interno: UC-D-032
 publicado: true
 destacado: false
 datos_de_ejemplo: false

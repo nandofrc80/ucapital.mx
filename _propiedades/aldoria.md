@@ -1,5 +1,6 @@
 ---
 nombre: "Aldoria"
+id_interno: UC-C-001
 publicado: true
 destacado: true
 datos_de_ejemplo: false

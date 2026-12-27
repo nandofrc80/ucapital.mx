@@ -1,5 +1,6 @@
 ---
 nombre: "Slaka"
+id_interno: UC-D-056
 publicado: true
 destacado: false
 datos_de_ejemplo: false

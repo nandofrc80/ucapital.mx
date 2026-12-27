@@ -1,5 +1,6 @@
 ---
 nombre: "Macora 86"
+id_interno: UC-C-040
 publicado: true
 destacado: false
 datos_de_ejemplo: false

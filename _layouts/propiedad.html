@@ -49,6 +49,7 @@ body_class: pagina-propiedad
       <p class="card__tipo">{{ p_tipo }}{% if p.estatus %} · {{ p_est }}{% endif %}{% if n_modelos > 0 and es_lote == false %} · {{ n_modelos }} {% if n_modelos == 1 %}{{ T.modelo | downcase }}{% else %}{{ T.modelos }}{% endif %}{% endif %}</p>
       <h1 class="ficha__title">{{ p.nombre }}<span class="ficha__sub">{{ T.tipos_venta[p.tipo] | default: p_tipo }} {{ T.en_zona }} {{ p.zona }}</span></h1>
       <p class="card__loc">{% include icono.html n="pin" %}{{ p.zona }}{% if p.ciudad %}, {{ p.ciudad }}{% endif %}</p>
+      {%- if p.id_interno %}<p class="ficha__id">ID {{ p.id_interno }}</p>{% endif %}
       {%- if L == "es" %}{% for z in site.data.zonas %}{% if z.coincide contains p.zona %}<a class="ficha__zona" href="{{ '/guia/' | append: z.nota | append: '/' | relative_url }}">Conoce la zona: {{ z.es.nombre }} {% include icono.html n="flecha" %}</a>{% break %}{% endif %}{% endfor %}{% endif %}
       {%- if L == "es" %}{% for ls in site.listados %}{% if ls.zonas %}{% if ls.tipo == nil or ls.tipo == p.tipo %}{% if ls.zonas contains p.zona %}<a class="ficha__zona" href="{{ ls.url | relative_url }}">Ver más {{ T.tipos_venta[p.tipo] | downcase }} en {{ ls.lugar }} {% include icono.html n="flecha" %}</a>{% break %}{% endif %}{% endif %}{% endif %}{% endfor %}{% endif %}
       {%- if p.mapa %}<a class="ficha__mapa" href="{{ p.mapa }}" target="_blank" rel="noopener">{% include icono.html n="pin" %}{{ T.ver_mapa }} {% include icono.html n="flecha" %}</a>{% endif %}
@@ -132,6 +133,7 @@ body_class: pagina-propiedad
         <div class="modelo__body">
           <p class="card__tipo">{% if es_lote %}{{ T.lote }}{% else %}{{ T.modelo }}{% endif %}{% if m.niveles %} · {{ m_niv }}{% endif %}</p>
           <h3 class="modelo__title">{{ m.nombre }}</h3>
+          {%- if m.id_interno %}<p class="ficha__id">ID {{ m.id_interno }}</p>{% endif %}
           <p class="precio">{% include precio.html p=p monto=m.precio desde=true %}</p>
           <ul class="specs specs--modelo">
             {%- if m.recamaras %}

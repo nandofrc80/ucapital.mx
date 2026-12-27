@@ -1,5 +1,6 @@
 ---
 nombre: "Casa Inicial"
+id_interno: UC-C-007
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: "Montangelo"
+id_interno: UC-D-033
 publicado: true
 destacado: false
 datos_de_ejemplo: false

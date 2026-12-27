@@ -1,5 +1,6 @@
 ---
 nombre: "Torre Triada"
+id_interno: UC-D-020
 publicado: true
 destacado: false
 datos_de_ejemplo: false

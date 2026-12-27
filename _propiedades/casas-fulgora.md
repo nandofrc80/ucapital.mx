@@ -1,5 +1,6 @@
 ---
 nombre: Casas Fulgora
+id_interno: UC-C-062
 publicado: true
 destacado: false
 datos_de_ejemplo: false

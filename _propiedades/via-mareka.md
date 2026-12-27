@@ -1,5 +1,6 @@
 ---
 nombre: "Vía Mareka"
+id_interno: UC-C-037
 publicado: true
 destacado: false
 datos_de_ejemplo: false

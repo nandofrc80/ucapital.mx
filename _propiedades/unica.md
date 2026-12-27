@@ -1,5 +1,6 @@
 ---
 nombre: "Única Living"
+id_interno: UC-C-020
 publicado: true
 destacado: false
 datos_de_ejemplo: false
@@ -87,6 +88,7 @@ modelos:
       - "/fotos/unica/64-plano-pa.jpg"
   - nombre: "Lote 45"
     ref_interna: "S-AB"
+    id_interno: UC-C-020-B
     niveles: "2 plantas"
     plantas: 2
     recamara_pb: "si"

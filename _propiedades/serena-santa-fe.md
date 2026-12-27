@@ -1,5 +1,6 @@
 ---
 nombre: "Serena Santa Fe"
+id_interno: UC-L-009
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: Privada Adana
+id_interno: UC-L-011
 publicado: true
 destacado: false
 datos_de_ejemplo: false

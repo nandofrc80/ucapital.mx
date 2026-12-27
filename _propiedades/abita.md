@@ -1,5 +1,6 @@
 ---
 nombre: "Ábita"
+id_interno: UC-D-001
 publicado: true
 destacado: false
 datos_de_ejemplo: false

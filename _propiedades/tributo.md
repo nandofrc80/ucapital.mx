@@ -1,5 +1,6 @@
 ---
 nombre: "Tributo"
+id_interno: UC-D-026
 publicado: true
 destacado: false
 datos_de_ejemplo: false

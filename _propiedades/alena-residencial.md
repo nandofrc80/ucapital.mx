@@ -1,5 +1,6 @@
 ---
 nombre: "Alena Residencial"
+id_interno: UC-C-025
 publicado: true
 destacado: false
 datos_de_ejemplo: false

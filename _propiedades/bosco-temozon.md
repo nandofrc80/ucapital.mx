@@ -1,5 +1,6 @@
 ---
 nombre: "Bosco Temozón"
+id_interno: UC-D-022
 publicado: true
 destacado: false
 datos_de_ejemplo: false

@@ -1,5 +1,6 @@
 ---
 nombre: Casa Arbelia 8
+id_interno: UC-C-063
 publicado: true
 destacado: false
 datos_de_ejemplo: false

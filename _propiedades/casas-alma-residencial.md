@@ -1,5 +1,6 @@
 ---
 nombre: Casas en Alma Residencial
+id_interno: UC-C-050
 publicado: true
 destacado: false
 datos_de_ejemplo: false

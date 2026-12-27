@@ -1,5 +1,6 @@
 ---
 nombre: "Villas Kikal"
+id_interno: UC-P-004
 publicado: true
 destacado: false
 playa: true

@@ -1,5 +1,6 @@
 ---
 nombre: "Fulgora"
+id_interno: UC-L-005
 publicado: true
 destacado: false
 datos_de_ejemplo: false

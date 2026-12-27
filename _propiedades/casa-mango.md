@@ -1,5 +1,6 @@
 ---
 nombre: Casa Mango
+id_interno: UC-C-064
 publicado: true
 destacado: false
 datos_de_ejemplo: false

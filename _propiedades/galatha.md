@@ -1,5 +1,6 @@
 ---
 nombre: "Galatha"
+id_interno: UC-D-014
 publicado: true
 destacado: false
 datos_de_ejemplo: false

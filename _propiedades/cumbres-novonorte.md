@@ -1,5 +1,6 @@
 ---
 nombre: "Cumbres Novonorte"
+id_interno: UC-C-004
 publicado: true
 destacado: true
 datos_de_ejemplo: false

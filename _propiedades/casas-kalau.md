@@ -1,5 +1,6 @@
 ---
 nombre: Casas Kalau
+id_interno: UC-C-058
 publicado: true
 destacado: false
 datos_de_ejemplo: false

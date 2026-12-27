@@ -1,5 +1,6 @@
 ---
 nombre: "NAIA"
+id_interno: UC-C-005
 publicado: true
 destacado: true
 datos_de_ejemplo: false

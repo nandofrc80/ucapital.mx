@@ -1,5 +1,6 @@
 ---
 nombre: Hera Residencial
+id_interno: UC-C-051
 publicado: true
 destacado: false
 datos_de_ejemplo: false

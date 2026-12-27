@@ -1,5 +1,6 @@
 ---
 nombre: Casa Ciprés · Parque Central
+id_interno: UC-C-065
 publicado: true
 destacado: false
 datos_de_ejemplo: false

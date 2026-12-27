@@ -1,5 +1,6 @@
 ---
 nombre: "Jade"
+id_interno: UC-C-014
 publicado: true
 destacado: false
 datos_de_ejemplo: false

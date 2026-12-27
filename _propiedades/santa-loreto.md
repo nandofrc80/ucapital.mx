@@ -1,5 +1,6 @@
 ---
 nombre: "Santa Loreto"
+id_interno: UC-C-019
 publicado: true
 destacado: false
 datos_de_ejemplo: false

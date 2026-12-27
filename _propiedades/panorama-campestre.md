@@ -1,5 +1,6 @@
 ---
 nombre: "Panorama Campestre"
+id_interno: UC-D-029
 publicado: true
 destacado: false
 datos_de_ejemplo: false

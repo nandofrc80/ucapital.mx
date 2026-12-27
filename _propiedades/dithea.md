@@ -1,5 +1,6 @@
 ---
 nombre: "Dithéa Temozón"
+id_interno: UC-D-012
 publicado: true
 destacado: false
 datos_de_ejemplo: false

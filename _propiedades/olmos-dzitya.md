@@ -1,5 +1,6 @@
 ---
 nombre: "Olmos Dzityá"
+id_interno: UC-C-017
 publicado: true
 destacado: false
 datos_de_ejemplo: false

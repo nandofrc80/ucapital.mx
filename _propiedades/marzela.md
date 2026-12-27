@@ -1,5 +1,6 @@
 ---
 nombre: "Marzela"
+id_interno: UC-L-006
 publicado: true
 destacado: false
 datos_de_ejemplo: false

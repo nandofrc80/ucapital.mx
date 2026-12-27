@@ -1,5 +1,6 @@
 ---
 nombre: "Covalia"
+id_interno: UC-D-038
 publicado: true
 destacado: false
 datos_de_ejemplo: false

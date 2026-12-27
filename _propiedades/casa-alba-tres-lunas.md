@@ -1,5 +1,6 @@
 ---
 nombre: "Casa Alba · Tres Lunas"
+id_interno: UC-C-036
 publicado: true
 destacado: false
 datos_de_ejemplo: false

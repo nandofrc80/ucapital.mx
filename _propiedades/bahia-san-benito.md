@@ -1,5 +1,6 @@
 ---
 nombre: "Bahía San Benito"
+id_interno: UC-P-001
 publicado: true
 destacado: false
 playa: true
