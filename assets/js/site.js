@@ -133,13 +133,38 @@
       if (!c._mods) c._mods = (c.dataset.mods || "").split("|").filter(Boolean).map(function (x) { var p = x.split("::"); return [norm(p[0]), p[1]]; });
       return c._mods;
     };
+    /* Identificador interno: "UC-C-010", "uc c 10", "ucc010" o "c-010" → "uc-c-010"; null si no parece un ID */
+    var idDe = function (q) {
+      var m = /^(uc)?[\s\-]*([cdlp])[\s\-]*(\d{1,3})[\s\-]*(b)?$/.exec(q);
+      if (!m || (!m[1] && m[3].length < 3)) return null;
+      return "uc-" + m[2] + "-" + ("00" + m[3]).slice(-3) + (m[4] ? "-b" : "");
+    };
+    /* IDs de cada tarjeta: [[id, ancla del modelo o ""], ...] */
+    var idsDe = function (c) {
+      if (!c._ids) c._ids = (c.dataset.ids || "").split("|").filter(Boolean).map(function (x) { var p = x.split("::"); return [norm(p[0]), p[1] || ""]; });
+      return c._ids;
+    };
+    var porId = function (q) {
+      var id = idDe(q), url = null;
+      if (id) cards.some(function (c) {
+        var x = idsDe(c).filter(function (y) { return y[0] === id; })[0];
+        if (x) url = $("a", c).href + (x[1] ? "#modelo-" + x[1] : "");
+        return !!x;
+      });
+      return url;
+    };
     /* Busca en nombre y zona; con 3+ letras también en los nombres de los modelos (ej. "kita" → Cumbres Novonorte) */
     var coincide = function (c, q) {
+      var id = idDe(q);
+      if (id && idsDe(c).some(function (x) { return x[0] === id; })) return true;
+      if (/^uc[\s\-]/.test(q) && idsDe(c).some(function (x) { return x[0].indexOf(q.replace(/\s+/g, "-")) === 0; })) return true;
       if (norm(c.dataset.nombre + " " + c.dataset.zona).indexOf(q) !== -1) return true;
       return q.length >= 3 && modsDe(c).some(function (m) { return m[0].indexOf(q) !== -1; });
     };
     /* Destino al buscar: la página del desarrollo, o directo al modelo si se buscó un modelo */
     var destino = function (q) {
+      var directo = porId(q);
+      if (directo) return directo;
       var exacta = cards.filter(function (c) { return norm(c.dataset.nombre) === q; });
       if (exacta.length === 1) return $("a", exacta[0]).href;
       var vis = cards.filter(function (c) { return !c.hidden; });
