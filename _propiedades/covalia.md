@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Marzo 2028"
 resumen: "Conjunto de 56 departamentos de 1 y 2 recámaras en Temozón Norte, con dos elevadores, alberca, terraza, salón social, área zen, pet park y amplias áreas verdes. Preventa con entrega en marzo de 2028."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "25% de enganche y el saldo contra entrega, a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

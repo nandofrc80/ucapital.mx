@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a enero 2027"
 resumen: "Casas de lujo de 3 recámaras con alberca en Soluna Residencial, comunidad planeada de 69 hectáreas en Temozón Norte con dos casas club. Una casa con entrega inmediata y dos para enero de 2027."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $150,000 MXN. Himalia 22: $50,000 MXN (válido por 10 días naturales)."
 enganche: "20% a la firma de la promesa de compraventa y el saldo contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

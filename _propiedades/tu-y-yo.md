@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Verano 2028"
 resumen: "Edificio de 24 departamentos en Temozón Norte con lofts de 1 recámara y departamentos de 2 recámaras disponibles, elevador, recepción y amenidades de hotel boutique: piscina y bar en el rooftop, café bar, coworking, private lounge, cardio fitness y gaming room."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (si solicitas la devolución, el reembolso tarda hasta 65 días naturales)."
 enganche: "20% de enganche y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

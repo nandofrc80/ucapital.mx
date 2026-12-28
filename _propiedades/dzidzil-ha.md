@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a junio 2027"
 resumen: "Casas de una planta con 3 recámaras, alberca y cuarto de servicio, en terrenos de 890 a 1,000 m², dentro de una privada con lago, casa club y canchas sobre la carretera a Progreso. Hay casas listas para entregar y en preventa."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 promociones:
   - texto: "Cierre de año en entrega inmediata: las casas Haana y Ka'an, en terreno de 1,000 m², ahora incluyen paneles solares con batería, refrigerador French Door, estufa, campana y tanque de gas instalado, en $8,200,000. Solo 2 casas. Aplican restricciones."
     en: "Year-end move-in ready offer: the Haana and Ka'an homes, on 1,000 m² lots, now include solar panels with battery, French-door refrigerator, stove, range hood and installed gas tank for $8,200,000 MXN. Only 2 homes. Restrictions apply."

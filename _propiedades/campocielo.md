@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Privada residencial en Royal del Parque, entre Temozón y Dzityá, con acceso por la carretera Mérida–Progreso. Última casa Confort de 2 recámaras, con recámara en planta baja, cochera techada para 2 autos y 198 m² de terreno, con parques, acceso controlado y seguridad 24/7."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 promociones:
   - texto: "Precio especial de $100,000 menos sobre el precio de lista: $3,450,000 (lista $3,550,000) en la casa 247."
     en: "Special price, $100,000 off the list price: $3,450,000 (list $3,550,000) for home 247."

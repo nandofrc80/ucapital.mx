@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero a marzo 2027 (estimada)"
 resumen: "Edificio boutique de 26 departamentos en Temozón Norte, rodeado de vegetación: departamentos de 1 y 2 recámaras con piso de mármol travertino, cocina equipada y estacionamiento techado, con azotea social, caseta de vigilancia y portón eléctrico."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (válido por 10 días naturales; si solicitas la devolución, el reembolso tarda hasta 60 días naturales)."
 enganche: "10% de enganche y el 90% restante contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Etapa 1: enero 2027 · Etapa 2: marzo 2027"
 resumen: "Conjunto de 70 departamentos en Temozón Norte, cerca de la Universidad Anáhuac Mayab, La Isla y The Harbor. Alberca con solárium, rooftop con bar-grill, sala de proyección, pet park y área de calistenia. Últimas unidades disponibles, de 1 recámara en dos plantas."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "25% a la firma de la promesa de compraventa y el saldo el día de la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
