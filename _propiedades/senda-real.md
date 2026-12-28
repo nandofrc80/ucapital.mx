@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (lote 12) · Etapa 2: febrero a agosto de 2027"
 resumen: "Privada de 25 casas en Conkal con parque central, zen park, pet park, terraza grill y juegos infantiles. Casas de 2 y 3 recámaras con posibilidad de crecer, desde $2,650,000. Una casa con entrega inmediata y la etapa 2 en preventa. Acepta Infonavit y Cofinavit."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "15% del valor de la vivienda; el saldo con tu crédito o recursos propios a la escrituración."
 financiamiento: "Crédito bancario, Infonavit total, Cofinavit o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

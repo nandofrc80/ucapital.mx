@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero 2027"
 resumen: "Torre de 24 departamentos en Montes de Amé con alberca, gimnasio, coworking y rooftop con asador. Último departamento disponible: 1 recámara + estudio, con pisos de mármol."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "15% del valor del departamento."
 financiamiento: "Crédito bancario, recursos propios o Infonavit (solo en el modelo Pico). Te asesoramos sin costo con las opciones y requisitos."

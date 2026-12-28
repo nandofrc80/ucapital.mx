@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero a abril 2027"
 resumen: "Casas de 3 recámaras con alberca en una privada al norte de Mérida, a 500 m de la carretera a Progreso, con casa club, canal de nado, gimnasio, pádel y kids club."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "30% de enganche y el 70% restante a la entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

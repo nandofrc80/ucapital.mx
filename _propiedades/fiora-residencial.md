@@ -13,9 +13,9 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/p9GP4WgoRG7jqwr46"
 precio: 0
 precio_desde: true
-entrega: "Marzo y abril de 2027"
+entrega: "Mayo y octubre de 2027"
 resumen: "Casas modelo Amena en Fiora Residencial, privada familiar de 37 lotes en Cholul, a 5 km del Periférico norte. Terrenos de 363 m², 348 m² de construcción, 3 recámaras, 3.5 baños, piscina y terraza techada. Casa club con salón de eventos, pádel, gimnasio y palapa."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $30,000 MXN. El apartado es reembolsable durante los 7 días naturales siguientes a la emisión del recibo."
 enganche: "30% a la firma de la promesa de compraventa y el 70% contra entrega, a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -59,7 +59,7 @@ modelos:
     terreno: 363
     estacionamientos: 2
     precio: 5190000
-    entrega: "Lote 26: 30 de marzo de 2027 · Lote 27: 30 de abril de 2027"
+    entrega: "Lote 26: 30 de mayo de 2027 · Lote 27: 30 de octubre de 2027"
     disponibles: 2
     descripcion: "Planta baja: estacionamiento para 2 autos, pasillo de acceso, baño de visitas, sala-comedor, cocina, recámara con baño completo, terraza techada, cuarto de servicio, jardín y piscina. Planta alta: recámara principal con walk-in closet y baño completo, recámara secundaria con walk-in closet y baño completo, y family room."
     adicionales: "Disponibles los lotes 26 y 27, de 363 m² cada uno. Materiales personalizables según el catálogo de la constructora. Las fotos interiores son de casas del mismo modelo ya entregadas en otras privadas."
@@ -71,7 +71,7 @@ modelos:
       - "/fotos/fiora-residencial/bano.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "March and April 2027"
+  "entrega": "May and October 2027"
   "apartado": "Reserve with $30,000 MXN. The reservation is refundable within 7 calendar days after the receipt is issued."
   "enganche": "30% when signing the purchase agreement and 70% on delivery, at the deed signing."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
@@ -88,7 +88,7 @@ modelos:
   - "Pet park"
   "modelos":
   - "niveles": "2 floors"
-    "entrega": "Lot 26: March 30, 2027 · Lot 27: April 30, 2027"
+    "entrega": "Lot 26: May 30, 2027 · Lot 27: October 30, 2027"
     "descripcion": "Ground floor: parking for 2 cars, entry hall, guest bathroom, living-dining room, kitchen, bedroom with full bathroom, covered terrace, maid's room, garden and pool. Upstairs: primary bedroom with walk-in closet and full bathroom, second bedroom with walk-in closet and full bathroom, and family room."
     "adicionales": "Lots 26 and 27 available, 363 m² each. Customizable materials from the builder's catalog. Interior photos show homes of the same model already delivered in other gated communities."
   "descripcion": |-

@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Townhouses de 2 recámaras y 2.5 baños con rooftop y cochera para 2 autos, listos para entregar en Kima, la etapa 3 de Seremos, en Dzityá. Alberca tipo laguna, comedor de amigos, cowork, pet garden y seguridad 24/7."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $15,000 MXN por 7 días naturales. Es reembolsable mientras no se haya enviado la promesa de compraventa."
 enganche: "10% a la firma de la promesa de compraventa y el 90% restante a la firma de escrituras."
 financiamiento: "Crédito bancario o recursos propios. Infonavit, Banjercito y Pemex pueden aplicar con costo adicional y previa confirmación del desarrollo. Te asesoramos sin costo con las opciones y requisitos."
@@ -56,9 +56,9 @@ modelos:
     precio: 3360000
     precio_max: 3690000
     entrega: "Inmediata"
-    disponibles: 5
+    disponibles: 4
     descripcion: "Townhouse de 160 m² en total sobre un terreno de 5.75 × 13.45 m: sala, cocina con meseta, área de lavado, patio (se entrega terraceado), 2 recámaras (la principal con vestidor), 2.5 baños, rooftop con balcón y cochera para 2 vehículos."
-    adicionales: "El precio cambia según lo que incluye: $3,360,000 con carpintería de cocina completa y parrilla eléctrica de regalo; $3,450,000; $3,485,000 con carpintería de cocina y 2 clósets; $3,550,000 con baño en el rooftop, carpintería de cocina y 2 clósets; y $3,690,000 totalmente equipado (carpintería de cocina, clósets en ambas recámaras, 3 aires acondicionados, cancel de baño, parrilla y calentador eléctricos)."
+    adicionales: "El precio cambia según lo que incluye: $3,360,000 con carpintería de cocina completa y parrilla eléctrica de regalo; $3,450,000; $3,485,000 con carpintería de cocina y 2 clósets; y $3,690,000 totalmente equipado (carpintería de cocina, clósets en ambas recámaras, 3 aires acondicionados, cancel de baño, parrilla y calentador eléctricos)."
     fotos:
       - "/fotos/seremos-kima/th-comedor.jpg"
       - "/fotos/seremos-kima/th-recamara.jpg"
@@ -88,7 +88,7 @@ modelos:
   - "niveles": "2 floors + rooftop"
     "entrega": "Move-in ready"
     "descripcion": "Townhouse with 160 m² in total on a 5.75 × 13.45 m lot: living room, kitchen with countertop, laundry area, patio (delivered leveled), 2 bedrooms (the main one with walk-in closet), 2.5 bathrooms, rooftop with balcony and a 2-car garage."
-    "adicionales": "The price depends on what is included: $3,360,000 MXN with full kitchen cabinetry and a free electric cooktop; $3,450,000 MXN; $3,485,000 MXN with kitchen cabinetry and 2 closets; $3,550,000 MXN with a rooftop bathroom, kitchen cabinetry and 2 closets; and $3,690,000 MXN fully equipped (kitchen cabinetry, closets in both bedrooms, 3 air conditioners, shower panel, electric cooktop and water heater)."
+    "adicionales": "The price depends on what is included: $3,360,000 MXN with full kitchen cabinetry and a free electric cooktop; $3,450,000 MXN; $3,485,000 MXN with kitchen cabinetry and 2 closets; and $3,690,000 MXN fully equipped (kitchen cabinetry, closets in both bedrooms, 3 air conditioners, shower panel, electric cooktop and water heater)."
   "descripcion": |-
     Kima is phase 3 of Seremos, a residential corridor on the main avenue of Dzityá, in northern Mérida, designed with hotel-style amenities. The townhouses are finished and ready to move in.
 

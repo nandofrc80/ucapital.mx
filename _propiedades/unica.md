@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a junio 2027"
 resumen: "Últimas 3 residencias de 4 recámaras en Única Living, privada en la Zona Country, al norte de Mérida, con alberca propia y casa club con canal de nado, cancha de pádel, fitness club y kids club."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días). Lote 45: $30,000 MXN (válido por 7 días)."
 enganche: "10% mínimo a la firma de la promesa. Lote 45: 20%."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

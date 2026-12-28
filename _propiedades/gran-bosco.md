@@ -18,7 +18,7 @@ resumen: "Privada residencial sobre la carretera a Chicxulub con más de 10,000 
 apartado: "Aparta con $10,000 MXN."
 enganche: "10% del valor de la casa."
 financiamiento: "Crédito bancario, recursos propios, Infonavit Total o Cofinavit. Te asesoramos sin costo con las opciones y requisitos."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 portada: /fotos/gran-bosco/acceso.jpg
 fotos:
   - /fotos/gran-bosco/acceso.jpg
@@ -65,32 +65,13 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 2470000
-    entrega: "Enero a septiembre 2028"
-    disponibles: 10
+    entrega: "Diciembre 2027 a septiembre 2028"
+    disponibles: 11
     descripcion: "Casa de una planta: media cochera techada para 2 autos, sala, comedor, cocina al frente, recámara con espacio para clóset y baño completo, segunda recámara con espacio para clóset y baño completo, área de lavado techada y alberca."
     fotos:
       - "/fotos/gran-bosco/a-104-1.jpg"
       - "/fotos/gran-bosco/a-104-2.jpg"
       - "/fotos/gran-bosco/a-104-3.jpg"
-  - nombre: "A-9-126"
-    niveles: "2 plantas"
-    plantas: 2
-    recamara_pb: "no"
-    alberca: "si"
-    cochera_techada: "si"
-    recamaras: 2
-    banos: 2.5
-    construccion: 126
-    terreno: 225
-    terreno_desde: true
-    estacionamientos: 2
-    precio: 2710000
-    entrega: "Inmediata"
-    disponibles: 1
-    descripcion: "Planta baja: cochera semitechada para 2 autos, sala, comedor, medio baño de visitas, cocina, terraza descubierta, área de lavado techada y alberca. Planta alta: recámara principal con clóset vestidor y baño completo, y recámara secundaria con área de clóset y baño completo."
-    fotos:
-      - "/fotos/gran-bosco/a-126-1.jpg"
-      - "/fotos/gran-bosco/a-126-2.jpg"
   - nombre: "A-9-139"
     niveles: "2 plantas"
     plantas: 2
@@ -104,8 +85,8 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 2775000
-    entrega: "Inmediata"
-    disponibles: 4
+    entrega: "Inmediata (1 casa) y febrero 2027"
+    disponibles: 5
     descripcion: "Planta baja: cochera semitechada para 2 autos, sala, comedor, medio baño de visitas, cocina, terraza techada, área de lavado techada y alberca. Planta alta: recámara principal con clóset vestidor y baño completo, y recámara secundaria con área de clóset y baño completo."
     fotos:
       - "/fotos/gran-bosco/a-139-1.jpg"
@@ -143,7 +124,7 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 2820000
-    entrega: "Inmediata (1 casa) y de octubre 2027 a agosto 2028"
+    entrega: "Febrero 2027 (1 casa) y de octubre 2027 a agosto 2028"
     disponibles: 5
     descripcion: "Planta baja: cochera techada para 2 autos, sala, comedor, cocina, medio baño de visitas, terraza descubierta, área de lavado techada y alberca. Planta alta: recámara principal con clóset vestidor y baño completo, y recámara secundaria con área de clóset y baño completo."
     fotos:
@@ -327,15 +308,13 @@ modelos:
   - "Green areas"
   "modelos":
   - "descripcion": "One-story home: half-covered carport for 2 cars, living room, dining room, kitchen at the front, bedroom with closet space and full bathroom, second bedroom with closet space and full bathroom, covered laundry area and pool."
-    "entrega": "January to September 2028"
-  - "descripcion": "Ground floor: semi-covered carport for 2 cars, living room, dining room, guest half bath, kitchen, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and a second bedroom with closet area and full bathroom."
-    "entrega": "Move-in ready"
+    "entrega": "December 2027 to September 2028"
   - "descripcion": "Ground floor: semi-covered carport for 2 cars, living room, dining room, guest half bath, kitchen, covered terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and a second bedroom with closet area and full bathroom."
-    "entrega": "Move-in ready"
+    "entrega": "Move-in ready (1 home) and February 2027"
   - "descripcion": "Ground floor: semi-covered carport for 2 cars, living room, dining room, guest half bath, kitchen, open terrace, laundry room, storage room and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and a second bedroom with closet area and a shared full bathroom. 11 m frontage."
     "entrega": "Move-in ready to July 2027"
   - "descripcion": "Ground floor: covered carport for 2 cars, living room, dining room, kitchen, guest half bath, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and a second bedroom with closet area and full bathroom."
-    "entrega": "Move-in ready (1 home) and October 2027 to August 2028"
+    "entrega": "February 2027 (1 home) and October 2027 to August 2028"
   - "descripcion": "Ground floor: covered carport for 2 cars, living room, dining room, kitchen, second bedroom with closet area, shared full bathroom, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom."
     "entrega": "March 2028"
   - "descripcion": "One-story home with 10 m frontage: semi-covered carport for 2 cars, living room, dining room, kitchen, covered laundry area, pool, main bedroom with walk-in closet and full bathroom, a second bedroom with closet area and full bathroom, and a third bedroom with closet area and shared full bathroom."

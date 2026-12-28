@@ -13,9 +13,9 @@ ciudad: "Mérida, Yucatán"
 mapa: "https://maps.app.goo.gl/bziDa9qYQHF39XgW8"
 precio: 0
 precio_desde: true
-entrega: "Diciembre 2028 a junio 2029"
+entrega: "Diciembre 2028 a marzo 2029"
 resumen: "Edificio de 76 departamentos en Temozón Norte con alberca, rooftop, cowork, cava y family kitchen. De 1 y 2 recámaras, de 39 a 65 m²; en planta baja hay opciones con jardín y alberca privada."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa y otro 10% diferido a 24 meses; el saldo a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -83,8 +83,8 @@ modelos:
     estacionamientos: 1
     precio: 2780000
     precio_max: 2980000
-    entrega: "Diciembre 2028 a junio 2029"
-    disponibles: 7
+    entrega: "Diciembre 2028 a marzo 2029"
+    disponibles: 6
     descripcion: "Departamento de 65 m²: cocina, comedor, sala, baño de visitas, área de lavado, recámara principal con clóset vestidor y baño completo, y recámara secundaria con clóset vestidor. Incluye 1 cajón de estacionamiento."
     adicionales: "Nivel 3 con bodega desde $2,980,000."
     fotos:
@@ -94,7 +94,7 @@ modelos:
       - "/fotos/mina/recamara-65.jpg"
 # ---- Traducción al inglés (páginas /en/) ----
 "en":
-  "entrega": "December 2028 to June 2029"
+  "entrega": "December 2028 to March 2029"
   "apartado": "Reserve with $10,000 MXN (refundable if requested within 7 days)."
   "enganche": "10% when signing the purchase agreement and another 10% over 24 months; balance at closing."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
@@ -119,7 +119,7 @@ modelos:
     "descripcion": "44 m² apartment: kitchen, dining area, living room, guest half bath, laundry area, bedroom with walk-in closet and full bathroom. Includes 1 parking space."
     "adicionales": "Ground floor with garden and private pool from $2,760,000; level 3 with storage room from $2,290,000."
   - "niveles": "2 bedrooms"
-    "entrega": "December 2028 to June 2029"
+    "entrega": "December 2028 to March 2029"
     "descripcion": "65 m² apartment: kitchen, dining area, living room, guest half bath, laundry area, main bedroom with walk-in closet and full bathroom, and second bedroom with walk-in closet. Includes 1 parking space."
     "adicionales": "Level 3 with storage room from $2,980,000."
   "descripcion": |-
@@ -127,10 +127,10 @@ modelos:
 
     The amenities are designed for working and socializing: a pool with wet bar, a rooftop with bar and grill, co-work and meeting room, entertainment lounge, family kitchen, private wine cellar, multipurpose terrace, pet park and bike area, plus two elevators, package reception and EV chargers. Apartments have travertine marble floors, oak-finish kitchen cabinets with white granite, electric cooktop and water heater.
 
-    There are three layouts: 39 m² and 44 m² with 1 bedroom, and 65 m² with 2 bedrooms and 2.5 bathrooms. Ground-floor units have a garden with a private pool, and level 3 units include a storage room. Pre-sale with delivery in phases from December 2028 to June 2029.
+    There are three layouts: 39 m² and 44 m² with 1 bedroom, and 65 m² with 2 bedrooms and 2.5 bathrooms. Ground-floor units have a garden with a private pool, and level 3 units include a storage room. Pre-sale with delivery in phases from December 2028 to March 2029.
 ---
 Mina es un edificio de 76 departamentos en Temozón Norte, una de las zonas de mayor crecimiento al norte de Mérida.
 
 Sus amenidades están pensadas para trabajar y convivir: alberca con wet bar, rooftop con bar y área grill, cowork y sala de juntas, entertainment lounge, family kitchen, cava privada, terraza de usos múltiples, pet park y área para bicicletas, además de dos elevadores, recepción de paquetería y cargadores para autos eléctricos. Los departamentos tienen piso de mármol travertino, cocina con gavetas color roble y granito blanco, parrilla y calentador eléctricos.
 
-Hay tres modelos: 39 m² y 44 m² de 1 recámara, y 65 m² de 2 recámaras y 2.5 baños. Los departamentos de planta baja tienen jardín con alberca privada y los del nivel 3 incluyen bodega. Preventa con entregas por etapas de diciembre de 2028 a junio de 2029.
+Hay tres modelos: 39 m² y 44 m² de 1 recámara, y 65 m² de 2 recámaras y 2.5 baños. Los departamentos de planta baja tienen jardín con alberca privada y los del nivel 3 incluyen bodega. Preventa con entregas por etapas de diciembre de 2028 a marzo de 2029.

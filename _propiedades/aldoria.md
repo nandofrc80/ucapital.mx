@@ -15,10 +15,10 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a agosto 2027"
 resumen: "Casas en privada con casa club y tres parques con más de 15 amenidades. Cuatro modelos de 2 a 4 recámaras al norte de Mérida, con casas listas para escriturar y la nueva etapa 3.2 en preventa."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 promociones:
-  - texto: "Nueva etapa 3.2 en preventa: 12 casas de los modelos Aurea y Anara con precio especial desde $3,210,000 hasta el 31 de enero de 2027. Los precios suben el 1 de febrero. Terminación de obra en agosto de 2027."
-    en: "New Phase 3.2 in pre-sale: 12 Aurea and Anara homes at special prices from $3,210,000 MXN through January 31, 2027. Prices go up on February 1. Construction completed in August 2027."
+  - texto: "Nueva etapa 3.2 en preventa: quedan 11 casas de los modelos Aurea y Anara con precio especial desde $3,210,000 hasta el 31 de enero de 2027. Los precios suben el 1 de febrero. Terminación de obra en agosto de 2027."
+    en: "New Phase 3.2 in pre-sale: 11 Aurea and Anara homes left at special prices from $3,210,000 MXN through January 31, 2027. Prices go up on February 1. Construction completed in August 2027."
     hasta: "2027-01-31"
   - texto: "Cierre de año en la Etapa 2.4: $60,000 MXN de descuento, más aires acondicionados inverter de regalo en las habitaciones. Solo quedan 3 de 4 promociones. Vigente al 31 de diciembre o hasta agotar las cuatro."
     en: "Year-end offer on Phase 2.4: $60,000 MXN off, plus free inverter air conditioners in the bedrooms. Only 3 of 4 offers left. Valid through December 31 or until all four are taken."
@@ -66,8 +66,8 @@ modelos:
     estacionamientos: 2
     precio: 3245000
     precio_max: 3345000
-    disponibles: 11
-    entrega: "Abril 2027 (1 casa) · agosto 2027 (10 casas)"
+    disponibles: 10
+    entrega: "Abril 2027 (1 casa) · agosto 2027 (9 casas)"
     descripcion: "Todo en planta baja: recámara principal con clóset vestidor y baño completo, recámara secundaria con baño, sala-comedor, cocina con isla, jardín interior, área de lavado techada y terraza."
     adicionales: "Cochera techada, terraza techada, piscina y hasta 2 recámaras en planta alta."
     fotos:
@@ -170,7 +170,7 @@ modelos:
   - "Zen garden"
   - "Trails connecting 3 parks"
   "modelos":
-  - "entrega": "April 2027 (1 home) · August 2027 (10 homes)"
+  - "entrega": "April 2027 (1 home) · August 2027 (9 homes)"
     "descripcion": "Everything on the ground floor: main bedroom with walk-in closet and full bathroom, second bedroom with bathroom, living-dining room, kitchen with island, interior garden, covered laundry area and terrace."
     "adicionales": "Covered carport, covered terrace, pool and up to 2 bedrooms on an upper floor."
   - "entrega": "Immediate to August 2027"

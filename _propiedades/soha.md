@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Marzo 2027"
 resumen: "Edificio de 53 departamentos y estudios al norte de Mérida, rumbo a Dzibilchaltún, que se entregan equipados: estudios de 1 recámara, departamentos de 2 recámaras (algunos en planta baja con patio y alberca privada) y Duflex con área flex, con rooftop, alberca, coffee bar, coworking, elevador y social garden."
-precios_actualizados: "22 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN (si solicitas la devolución, el reembolso tarda hasta 45 días naturales). La promesa de compraventa se firma dentro de los 7 días siguientes al apartado."
 enganche: "20% de enganche y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."
@@ -58,10 +58,9 @@ modelos:
     construccion: 37
     estacionamientos: 1
     precio: 1865000
-    precio_max: 1940000
     entrega: "Marzo 2027"
-    disponibles: 3
-    descripcion: "Estudio de 36.6 m² con cocineta, sala-comedor, recámara con división y clóset, baño completo y balcón, con 1 cajón de estacionamiento. Disponibles en el segundo nivel: Solo 14 equipado ($1,940,000) y Solo 16 y 17 sin amueblado ni equipo ($1,865,000). El equipamiento incluye cocina equipada, refrigerador, microondas, cafetera, minisplits y carpintería; amueblado completo con sala, comedor, cama y TV por un costo adicional."
+    disponibles: 2
+    descripcion: "Estudio de 36.6 m² con cocineta, sala-comedor, recámara con división y clóset, baño completo y balcón, con 1 cajón de estacionamiento. Disponibles en el segundo nivel: Solo 16 y 17, sin amueblado ni equipo ($1,865,000)."
     fotos:
       - "/fotos/soha/13-recamara.jpg"
       - "/fotos/soha/11-departamento.jpg"
@@ -74,8 +73,8 @@ modelos:
     estacionamientos: 1
     precio: 2750000
     entrega: "Marzo 2027"
-    disponibles: 9
-    descripcion: "Departamento de 65.3 m² con cocineta, sala-comedor, 2 recámaras completas con clóset y baño, y balcón, con 1 cajón de estacionamiento. Con el precio especial se entrega equipado y amueblado: cocina equipada con refrigerador, microondas, cafetera, parrilla y campana; comedor para 4, sala con sofá y TV de 50\", 2 camas matrimoniales, cortinas blackout y minisplits. Disponibles: 8, 9 y 10 (nivel 1), 12, 13 y 15 (nivel 2) y 18, 19 y 20 (nivel 3)."
+    disponibles: 8
+    descripcion: "Departamento de 65.3 m² con cocineta, sala-comedor, 2 recámaras completas con clóset y baño, y balcón, con 1 cajón de estacionamiento. Con el precio especial se entrega equipado y amueblado: cocina equipada con refrigerador, microondas, cafetera, parrilla y campana; comedor para 4, sala con sofá y TV de 50\", 2 camas matrimoniales, cortinas blackout y minisplits. Disponibles: 8 y 9 (nivel 1), 12, 13 y 15 (nivel 2) y 18, 19 y 20 (nivel 3)."
     fotos:
       - "/fotos/soha/11-departamento.jpg"
       - "/fotos/soha/12-departamento-esquina.jpg"
@@ -152,7 +151,7 @@ modelos:
   "modelos":
   - "niveles": "1 bedroom · Studio"
     "entrega": "March 2027"
-    "descripcion": "36.6 m² studio with kitchenette, living-dining area, bedroom with partition and closet, full bathroom and balcony, with 1 parking space. Available on the second level: Solo 14 equipped ($1,940,000) and Solo 16 and 17 without furniture or appliances ($1,865,000). The equipment package includes an equipped kitchen, refrigerator, microwave, coffee maker, mini-splits and cabinetry; full furniture with living room, dining set, bed and TV at an extra cost."
+    "descripcion": "36.6 m² studio with kitchenette, living-dining area, bedroom with partition and closet, full bathroom and balcony, with 1 parking space. Available on the second level: Solo 16 and 17, without furniture or appliances ($1,865,000)."
   - "niveles": "2 bedrooms · Levels 1 to 3"
     "entrega": "March 2027"
     "descripcion": "65.3 m² apartment with kitchenette, living-dining area, 2 bedrooms with closet and en-suite bathroom, and balcony, with 1 parking space. At the special price it comes equipped and furnished: kitchen with refrigerator, microwave, coffee maker, cooktop and hood; dining set for 4, sofa and 50\" TV, 2 full beds, blackout curtains and mini-splits. Available: 8, 9 and 10 (level 1), 12, 13 and 15 (level 2) and 18, 19 and 20 (level 3)."

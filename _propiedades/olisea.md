@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a junio 2027"
 resumen: "Privada de 25 residencias de 3 y 4 recámaras en Cholul, con alberca, paneles solares y casa club con gimnasio, canal de nado de 18 m, sport bar y salón infantil climatizados. Casas listas para entregar y en construcción."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 promociones:
   - texto: "Promoción navideña: con tu casa recibes aires acondicionados minisplit inverter instalados (1 de 24,000 BTU y 3 de 12,000 BTU) y clóset en la recámara principal."
     en: "Christmas promotion: your home comes with installed inverter mini-split air conditioners (one 24,000 BTU and three 12,000 BTU) and a closet in the primary bedroom."
@@ -61,10 +61,10 @@ modelos:
     estacionamientos: 2
     precio: 4430000
     precio_max: 4660000
-    entrega: "Junio 2027"
-    disponibles: 3
+    entrega: "Enero 2027 (1 casa) y junio 2027"
+    disponibles: 4
     descripcion: "Planta baja: cochera techada para 2 autos, jardinera con árbol de chaká, sala a doble altura, comedor, cocina abierta con barra, bodega bajo escalera, recámara o estudio con baño completo, área de lavado y tendido, terraza techada, asoleadero, alberca y baño exterior. Planta alta: recámara con espacio para clóset y baño completo, y recámara principal con clóset vestidor y baño completo con doble lavabo con vista a la alberca."
-    adicionales: "Lote 8 (273 m²): $4,430,000. Lote 9 (320 m²): $4,590,000. Lote 7 (336 m²): $4,660,000. En este modelo el enganche es de 15%."
+    adicionales: "Entrega junio 2027: lote 8 (273 m²), $4,430,000; lote 9 (320 m²), $4,590,000, y lote 7 (336 m²), $4,660,000. Entrega enero 2027: lote 10 (320 m²), $4,590,000. En este modelo el enganche es de 15%."
     fotos:
       - "/fotos/olisea/nodox-fachada.jpg"
       - "/fotos/olisea/nodox-pb.jpg"
@@ -86,16 +86,14 @@ modelos:
     cochera_techada: "si"
     recamaras: 3
     banos: 4.5
-    construccion: 230
-    construccion_max: 253
+    construccion: 241
     terreno: 320
     estacionamientos: 2
-    precio: 4800000
-    precio_max: 4990000
+    precio: 4900000
     entrega: "Inmediata"
-    disponibles: 3
+    disponibles: 1
     descripcion: "Planta baja: cochera techada para 2 autos con jardín frontal, sala-comedor a doble altura, cocina con barra desayunadora, cuarto de servicio con baño, recámara o sala de TV con baño completo, medio baño de visitas, bodega, alberca con chapoteadero, asoleadero, terraza con pérgola y jardín posterior. Planta alta: recámara con baño completo y terraza, recámara principal con clóset vestidor y baño completo, y clóset de blancos."
-    adicionales: "Tipo A, 230 m²: $4,800,000. Tipo B, 241 m²: $4,900,000. Tipo C, 253 m²: $4,990,000."
+    adicionales: "Última casa Olivos: lote 13, tipo B, 241 m²."
     fotos:
       - "/fotos/olisea/olivos-fachada.jpg"
       - "/fotos/olisea/olivos-plano.jpg"
@@ -151,13 +149,13 @@ modelos:
   - "Outdoor shower, restrooms and walkway"
   "modelos":
   - "niveles": "2 floors"
-    "entrega": "June 2027"
+    "entrega": "January 2027 (1 home) and June 2027"
     "descripcion": "Ground floor: covered parking for 2 cars, planter with a chaká tree, double-height living room, dining room, open kitchen with bar, storage under the stairs, bedroom or study with full bathroom, laundry and drying area, covered terrace, sun deck, pool and outdoor bathroom. Upper floor: bedroom with closet space and full bathroom, and primary bedroom with walk-in closet and full bathroom with double sink overlooking the pool."
-    "adicionales": "Lot 8 (273 m²): $4,430,000 MXN. Lot 9 (320 m²): $4,590,000 MXN. Lot 7 (336 m²): $4,660,000 MXN. The down payment for this model is 15%."
+    "adicionales": "Delivery June 2027: lot 8 (273 m²), $4,430,000 MXN; lot 9 (320 m²), $4,590,000 MXN; and lot 7 (336 m²), $4,660,000 MXN. Delivery January 2027: lot 10 (320 m²), $4,590,000 MXN. The down payment for this model is 15%."
   - "niveles": "2 floors"
     "entrega": "Immediate"
     "descripcion": "Ground floor: covered parking for 2 cars with front garden, double-height living and dining room, kitchen with breakfast bar, service room with bathroom, bedroom or TV room with full bathroom, guest half bath, storage, pool with wading area, sun deck, pergola terrace and back garden. Upper floor: bedroom with full bathroom and terrace, primary bedroom with walk-in closet and full bathroom, and linen closet."
-    "adicionales": "Type A, 230 m²: $4,800,000 MXN. Type B, 241 m²: $4,900,000 MXN. Type C, 253 m²: $4,990,000 MXN."
+    "adicionales": "Last Olivos home: lot 13, type B, 241 m²."
   - "niveles": "2 floors"
     "entrega": "January 2027"
     "descripcion": "The 4-bedroom version of the Nodox model: double-height living room, open kitchen with bar, ground-floor bedroom or study with full bathroom, covered terrace, sun deck, pool and outdoor bathroom; upstairs, three bedrooms with full bathrooms, the primary with walk-in closet and pool view."

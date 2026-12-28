@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a noviembre 2027"
 resumen: "Casas de 2 y 3 recámaras a unos metros del periférico en Caucel, alrededor de un gran parque central con canchas de pádel, skate park, yoga park, pet park y juegos infantiles. Casas listas para entregar en Privada Zamná y en preventa en Privada Balám."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 promociones:
   - texto: "Descuento en la Privada Zamná: modelo A a $2,699,000 (antes $2,910,000) y modelo A2 a $2,799,000 (antes $2,975,000)."
     en: "Discount in Privada Zamná: model A at $2,699,000 MXN (was $2,910,000) and model A2 at $2,799,000 MXN (was $2,975,000)."
