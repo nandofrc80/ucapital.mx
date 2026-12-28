@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (lotes 9 y 24) · Julio a diciembre 2027"
 resumen: "Privada residencial en Santa Rita Cholul, zona de Altabrisa, a 5 minutos de Plaza Altabrisa y cerca del Periférico. Casas de 3 y 4 recámaras con family room y cuarto de servicio, y townhouse de 2 recámaras. Dos casas listas para escriturar. Alberca, cancha de pádel, terraza y juegos infantiles."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 promociones:
   - texto: "Cierre de año: en las casas en preventa y el townhouse, el 10% de enganche se paga en dos partes, $250,000 en diciembre y el resto en marzo de 2027. Las dos casas listas para escriturar (lotes 9 y 24) se aseguran con $250,000 de enganche en diciembre."
     en: "Year-end offer: on pre-sale homes and the townhouse, the 10% down payment is split in two, $250,000 MXN in December and the rest in March 2027. The two homes ready to close (lots 9 and 24) can be secured with a $250,000 MXN down payment in December."
@@ -140,14 +140,12 @@ modelos:
     banos: 5.5
     construccion: 241
     terreno: 265
-    terreno_max: 337
     estacionamientos: 2
     precio: 4895000
-    precio_max: 5330000
     entrega: "Agosto 2027"
-    disponibles: 2
+    disponibles: 1
     descripcion: "Planta baja: recibidor con doble altura, sala, comedor, cocina, baño de visitas, recámara con clóset y baño, cuarto de servicio con baño y área de lavado, patio de tendido, bodega y patio posterior. Planta alta: family room, recámara principal con clóset vestidor y baño, y dos recámaras con clóset vestidor y baño. Cochera techada para 2 autos."
-    adicionales: "Lote 15 (265 m²): $4,895,000. Lote 39 (337 m², esquina con terreno excedente): $5,330,000."
+    adicionales: "Lote 15 (265 m²): $4,895,000."
     fotos:
       - "/fotos/macora-86/c1-01.jpg"
       - "/fotos/macora-86/c1-02.jpg"
@@ -191,7 +189,7 @@ modelos:
   - "niveles": "2 floors"
     "entrega": "August 2027"
     "descripcion": "Ground floor: double-height entry, living room, dining room, kitchen, guest bathroom, bedroom with closet and bathroom, maid's room with bathroom and laundry area, drying patio, storage room and back patio. Upstairs: family room, primary bedroom with walk-in closet and bathroom, and two bedrooms with walk-in closet and bathroom. Covered carport for 2 cars."
-    "adicionales": "Lot 15 (265 m²): $4,895,000 MXN. Lot 39 (337 m², corner lot with extra land): $5,330,000 MXN."
+    "adicionales": "Lot 15 (265 m²): $4,895,000 MXN."
   "descripcion": |-
     Macora 86 is a residential gated community in Santa Rita Cholul, in the Altabrisa area of northern Mérida, 5 minutes from Plaza Altabrisa and close to the Manuel Berzunza ring road, Uptown, La Isla, The Harbor, Star Médica, CÉNIT Medical Center and Faro del Mayab Hospital.
 

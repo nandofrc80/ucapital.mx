@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: Inmediata
 resumen: Complejo privado de solo 6 townhouses y 12 departamentos en Temozón Norte, alrededor de un jardín central, con alberca, terraza bar-grill, salón de usos múltiples y caseta de vigilancia. Último departamento disponible, de 1 recámara en el tercer nivel, con roof garden privado, amueblado, equipado y listo para entregar.
-precios_actualizados: 21 de diciembre de 2026
+precios_actualizados: "28 de diciembre de 2026"
 apartado: Aparta con $15,000 MXN (el apartado tiene vigencia de 7 días naturales).
 enganche: 30% a la firma de la promesa y 70% a la entrega, o directo a escritura sin enganche.
 financiamiento: Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos.

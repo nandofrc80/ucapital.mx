@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (Nazaret) · Enero 2027 (Nazaret Plus)"
 resumen: "Privada residencial en Conkal con caseta de vigilancia, pista de jogging, cancha de fútbol, media cancha de baloncesto y terraza techada. Casas de 3 y 4 recámaras en terrenos de 324 m², todas con alberca y cochera techada para 2 autos, con entrega inmediata y en enero de 2027."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN."
 enganche: "30% a la firma de la promesa de compraventa y el 70% restante a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Otros créditos se validan con el desarrollo según tu perfil. Te asesoramos sin costo con las opciones y requisitos."
@@ -49,7 +49,7 @@ modelos:
     construccion: 227
     terreno: 324
     estacionamientos: 2
-    precio: 3969900
+    precio: 4029900
     entrega: "Inmediata"
     disponibles: 3
     descripcion: "Planta baja: sala, comedor, cocina separada con isla de granito, medio baño de visitas, habitación que puede usarse como estudio, terraza techada y área de lavado. Planta alta: 3 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum. Disponibles los lotes 15, 52 y 53. Incluye pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares. Imágenes de referencia (renders)."
@@ -71,7 +71,7 @@ modelos:
     construccion: 232
     terreno: 324
     estacionamientos: 2
-    precio: 4049900
+    precio: 4149900
     entrega: "Enero 2027"
     disponibles: 1
     descripcion: "Planta baja: sala, comedor, cocina separada con isla de granito, recámara, medio baño de visitas, terraza techada y área de lavado. Planta alta: 3 recámaras y baños completos. Cochera techada para 2 autos y alberca de 3 x 5 m con acabado de chukum. Disponible el lote 51. Incluye pisos cerámicos de 60 x 60, mesetas de baño de mármol, llaves monomando, preparación para aires acondicionados y paneles solares."

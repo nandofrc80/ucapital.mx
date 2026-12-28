@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata a enero 2027"
 resumen: "Casas de 2 y 3 recámaras con alberca y cochera techada para 2 autos en Tamora, privada residencial de Conkal con casa club, alberca con canal de nado, gimnasio, cancha de pádel y seguridad 24/7. Entrega inmediata y enero 2027."
-precios_actualizados: "26 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Nazaret: aparta con $20,000 MXN. Casa Mati: $10,000 MXN (devolución dentro de 8 días)."
 enganche: "Nazaret: 30% a la firma de la promesa y 70% a la escrituración. Casa Mati: 20% (negociable)."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
