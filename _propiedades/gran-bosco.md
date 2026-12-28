@@ -144,9 +144,10 @@ modelos:
     terreno_desde: true
     estacionamientos: 2
     precio: 2970000
-    entrega: "Marzo 2028"
-    disponibles: 3
-    descripcion: "Planta baja: cochera techada para 2 autos, sala, comedor, cocina, recámara secundaria con área de clóset, baño completo compartido, terraza descubierta, área de lavado techada y alberca. Planta alta: recámara principal con clóset vestidor y baño completo."
+    precio_max: 3300000
+    entrega: "Inmediata (casa muestra amueblada) y marzo 2028"
+    disponibles: 4
+    descripcion: "Planta baja: cochera techada para 2 autos, sala, comedor, cocina, recámara secundaria con área de clóset, baño completo compartido, terraza descubierta, área de lavado techada y alberca. Planta alta: recámara principal con clóset vestidor y baño completo. El lote 1 es la casa muestra: se vende amueblada, con entrega inmediata, en $3,300,000. Las otras 3 casas, en $2,970,000, se entregan en marzo de 2028."
     fotos:
       - "/fotos/gran-bosco/b-147-1.jpg"
       - "/fotos/gran-bosco/b-147-2.jpg"
@@ -315,8 +316,8 @@ modelos:
     "entrega": "Move-in ready to July 2027"
   - "descripcion": "Ground floor: covered carport for 2 cars, living room, dining room, kitchen, guest half bath, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and a second bedroom with closet area and full bathroom."
     "entrega": "February 2027 (1 home) and October 2027 to August 2028"
-  - "descripcion": "Ground floor: covered carport for 2 cars, living room, dining room, kitchen, second bedroom with closet area, shared full bathroom, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom."
-    "entrega": "March 2028"
+  - "descripcion": "Ground floor: covered carport for 2 cars, living room, dining room, kitchen, second bedroom with closet area, shared full bathroom, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom. Lot 1 is the model home, sold furnished with immediate delivery: $3,300,000 MXN. The other 3 homes, $2,970,000 MXN, are delivered in March 2028."
+    "entrega": "Move-in ready (furnished model home) and March 2028"
   - "descripcion": "One-story home with 10 m frontage: semi-covered carport for 2 cars, living room, dining room, kitchen, covered laundry area, pool, main bedroom with walk-in closet and full bathroom, a second bedroom with closet area and full bathroom, and a third bedroom with closet area and shared full bathroom."
     "entrega": "January to August 2028"
   - "descripcion": "Ground floor: covered carport for 2 cars, living room, dining room, kitchen, bedroom with closet area, shared full bathroom, open terrace, covered laundry area and pool. Upstairs: main bedroom with walk-in closet and full bathroom, and another bedroom with closet area and full bathroom."

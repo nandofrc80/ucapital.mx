@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Enero 2029"
 resumen: "45 departamentos de 1, 2 y 3 recámaras en Temozón Norte, con casa club con piscina, jardín central, cowork, game room, gimnasio y pet park. Opciones en planta baja con jardín privado y un esquema de enganche diferido a 24 meses."
-precios_actualizados: "21 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
 enganche: "10% a la firma de la promesa, otro 10% diferido en 24 meses y el saldo a la escritura."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
@@ -52,12 +52,12 @@ modelos:
     banos: 1
     construccion: 38
     estacionamientos: 1
-    precio: 1590000
+    precio: 1690000
     precio_max: 1890000
     entrega: "Enero 2029"
-    disponibles: 4
+    disponibles: 3
     descripcion: "Departamento de 38 m² en niveles 1 a 4: cocina con isla, clóset de lavado, sala y comedor, y recámara con clóset y baño. Incluye 1 cajón de estacionamiento."
-    adicionales: "Precio según nivel: de $1,590,000 a $1,890,000."
+    adicionales: "Precio según nivel: de $1,690,000 a $1,890,000."
     fotos:
       - "/fotos/vaus/planta-a.jpg"
       - "/fotos/vaus/recamara-3.jpg"
@@ -197,7 +197,7 @@ modelos:
   - "niveles": "1 bedroom"
     "entrega": "January 2029"
     "descripcion": "38 m² apartment on levels 1 to 4: kitchen with island, laundry closet, living and dining area, and bedroom with closet and bathroom. Includes 1 parking space."
-    "adicionales": "Price depends on the level: from $1,590,000 to $1,890,000 MXN."
+    "adicionales": "Price depends on the level: from $1,690,000 to $1,890,000 MXN."
   - "niveles": "1 bedroom · with balcony"
     "entrega": "January 2029"
     "descripcion": "43 m² apartment plus a 4.5 m² balcony on levels 1 to 4: kitchen with island, laundry closet, living and dining area facing the balcony, and bedroom with closet and bathroom. Includes 1 parking space."
