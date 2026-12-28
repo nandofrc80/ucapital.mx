@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (casa 13) · 4 a 6 meses (las demás)"
 resumen: "Privada de 14 residencias en Temozón Norte alrededor de un parque central, con casa club, alberca y vigilancia 24/7. Casas de 4 recámaras y unos 316 m², con piscina, cuarto de servicio y cochera techada para 3 autos. Una lista para entregar y seis con entrega en 4 a 6 meses."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN por 7 días naturales, reembolsables dentro de ese plazo."
 enganche: "20% a la firma de la promesa de compraventa y el resto a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

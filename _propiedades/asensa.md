@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "4 meses a partir de la firma de la promesa"
 resumen: "Última casa disponible en Asensa, privada de solo 8 casas en Temozón Norte: 2 recámaras con clóset vestidor y baño propio, cuarto de servicio, alberca y cochera para 2 autos, con opción de agregar una tercera recámara. Mármol travertino, granito y muros de piedra."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN por 7 días naturales, reembolsables dentro de ese plazo."
 enganche: "20% a la firma de la promesa de compraventa y el resto a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

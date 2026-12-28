@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Septiembre 2027 a enero 2028"
 resumen: "Privada residencial de solo 18 casas en Santa Rita Cholul, a 5 minutos del hospital Faro del Mayab. Casas de 3 y 4 recámaras, de una y dos plantas, en terrenos desde 254 m², todas con recámara en planta baja. Preventa con entrega en septiembre de 2027 y enero de 2028."
-precios_actualizados: "24 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Pregúntanos por el monto del apartado."
 enganche: "Pregúntanos por el esquema de enganche y pagos vigente."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

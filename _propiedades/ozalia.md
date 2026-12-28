@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Noviembre 2029"
 resumen: "Departamentos amueblados y equipados de 1 y 2 recámaras en Temozón Norte, a 2 minutos de The Sky. Preventa de la etapa 3 con 15% de enganche y pagos durante la obra. Alberca con canal de nado, cancha de pickleball, casa club, coworking y plaza verde."
-precios_actualizados: "24 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Pregúntanos por el monto del apartado."
 enganche: "15% de enganche, hasta 36 mensualidades ($5,900 en 1 recámara o $9,900 en 2 recámaras), 3 pagos extra durante la obra y el resto contra entrega, cerca de la mitad del precio."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

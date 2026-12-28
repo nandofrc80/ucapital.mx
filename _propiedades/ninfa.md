@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Últimos 2 penthouses en Ninfa, edificio de 20 departamentos en Temozón Norte. Dos plantas, 142 m², 3 recámaras con baño propio, sala a doble altura y 2 cajones de estacionamiento. Rooftop con alberca, elevador, coworking y seguridad 24 horas. Entrega inmediata."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN, reembolsables durante 7 días naturales."
 enganche: "15% de enganche y el resto contra entrega, o directo a escritura."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

@@ -16,7 +16,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata (villa 1) · 6 meses (villas 2 y 3)"
 resumen: "Solo 3 villas frente al mar en Chelem, en la costa de Progreso, con 4 recámaras, 4.5 baños, alberca y terraza a la orilla de la playa. 219 m² de construcción en terrenos de 168 m². Una lista para entregar y dos con entrega en 6 meses."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN por 7 días naturales, reembolsables dentro de ese plazo."
 enganche: "15% a la firma de la promesa de compraventa y el resto contra entrega."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

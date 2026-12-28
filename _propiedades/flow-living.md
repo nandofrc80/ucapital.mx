@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "6 meses después de pagar el enganche"
 resumen: "Edificio de solo 12 departamentos en Temozón Norte, a 3 minutos de la Universidad Marista. Departamentos de 1 y 2 recámaras con cocina integral, mármol travertino y aires acondicionados incluidos. Rooftop con asador, wellness deck, jardín central y pago de 20% diferido en 5 meses."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN, reembolsables durante 10 días hábiles."
 enganche: "10% de enganche, 20% diferido en 5 meses y 70% a la entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

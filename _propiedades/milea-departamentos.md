@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Departamentos de 1 recámara y 1.5 baños listos para entregar en la Zona Country, cerca de la Universidad Anáhuac Mayab. De 62.59 y 74.3 m², con pisos de mármol travertino, cocina equipada, bodega y estacionamiento techado, en un conjunto de solo 8 departamentos y 8 villas con casa club y alberca."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN por 7 días naturales, reembolsables dentro de ese plazo."
 enganche: "20% a la firma de la promesa de compraventa y el 80% a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

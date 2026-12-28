@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Villas de 2 y 3 recámaras listas para entregar en la Zona Country, a unos 5 minutos de la Universidad Anáhuac Mayab. Conjunto de 8 villas y 8 departamentos con casa club, alberca, asadores y vigilancia 24/7; cada villa tiene alberca propia y cochera techada para 2 autos."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN por 7 días naturales, reembolsables dentro de ese plazo."
 enganche: "20% a la firma de la promesa de compraventa y el 80% a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."

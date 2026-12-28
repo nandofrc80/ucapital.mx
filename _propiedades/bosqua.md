@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Últimos 3 departamentos de 1 recámara y 60 m² en Bosqüa, privada arbolada en la colonia Buenavista, dentro de la ciudad y cerca de Prolongación Montejo. Equipamiento inteligente, elevadores, alberca, cafetería, área infantil y seguridad 24/7. Entrega inmediata."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "El apartado es reembolsable durante 7 días hábiles. Pregúntanos por el monto vigente."
 enganche: "Al ser de entrega inmediata, se paga de contado o con crédito bancario a la escrituración. Pregúntanos por las condiciones vigentes."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

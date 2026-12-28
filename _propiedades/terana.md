@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Conjunto de 39 departamentos en Temozón Norte, terminado y listo para entregar. Últimas 6 unidades: cinco de 1 recámara y una de 2 recámaras con balcones. Alberca, terraza bar, gimnasio, sala de TV, sala de juntas y seguridad 24/7."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN, reembolsables durante 10 días naturales."
 enganche: "20% a la firma de la promesa de compraventa y 80% a la escrituración."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

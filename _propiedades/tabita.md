@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Junio 2027"
 resumen: "Conjunto de solo 11 departamentos en Temozón Norte, de 1 y 2 recámaras, entre 42 y 70 m², con estacionamiento propio. Hay opciones amuebladas y equipadas, listas para habitar o rentar, y opciones sin muebles. Mantenimiento aproximado de $900 al mes."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $10,000 MXN, reembolsables durante 7 días naturales."
 enganche: "20% de enganche y el resto contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Torre de departamentos en San Ramón Norte, a unas cuadras del Periférico, con lobby, concierge, alberca, bar y seguridad 24/7. Últimas 2 unidades de 2 recámaras: una en el primer nivel con terraza y jardín de 70 m², y otra en el piso 8 con terraza y vista a la ciudad. Entrega inmediata."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $100,000 MXN, reembolsables durante 7 días."
 enganche: "Directo a escritura por ser de entrega inmediata. Si necesitas tiempo para tus trámites, se pide 20% de enganche."
 financiamiento: "Recursos propios, crédito bancario o Infonavit. Te asesoramos sin costo con las opciones y requisitos."

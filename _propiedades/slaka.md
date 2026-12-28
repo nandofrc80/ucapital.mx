@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Dos torres terminadas en Santa Gertrudis Copó, con departamentos amueblados y equipados de entrega inmediata: estudio, 1 y 2 recámaras y penthouse. Dos albercas (una en rooftop), sports bar, gimnasio, business center, pista de jogging y vigilancia 24/7."
-precios_actualizados: "24 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN por 10 días."
 enganche: "25% de enganche y el saldo contra entrega."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

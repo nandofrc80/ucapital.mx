@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "2028"
 resumen: "Edificio de 29 departamentos de 1 recámara y 39 m² en preventa, dentro de la privada Linari, en Conkal. Con 6% de enganche, 9% en 18 mensualidades sin intereses y el resto contra entrega. Casa club con alberca, pet park, depto club y un cajón de estacionamiento por departamento."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Pregúntanos por el monto vigente del apartado."
 enganche: "6% de enganche, 9% en 18 mensualidades sin intereses y 85% contra entrega. El 6% también se puede dividir en 3 pagos: en los meses 1, 2 y 3, o en los meses 1, 6 y 12."
 financiamiento: "Crédito bancario o recursos propios para el saldo contra entrega. Te asesoramos sin costo con las opciones y requisitos."

@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Inmediata"
 resumen: "Edificio de solo 16 departamentos en Altabrisa, a minutos de hospitales, escuelas y plazas comerciales. Unidades de 1, 2 y 3 recámaras, de 102 a 194 m², con terraza, pisos de mármol y carpintería de cedro. Alberca, gimnasio, caseta de vigilancia y estacionamiento techado. Entrega inmediata."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $50,000 MXN, reembolsables durante 7 días naturales."
 enganche: "20% a la firma de la promesa de compraventa y el resto a la escrituración."
 financiamiento: "Recursos propios o crédito bancario. Te asesoramos sin costo con las opciones y requisitos."

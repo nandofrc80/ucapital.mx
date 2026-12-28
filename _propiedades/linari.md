@@ -15,7 +15,7 @@ precio: 0
 precio_desde: true
 entrega: "Primavera 2027"
 resumen: "Casas de una sola planta en una privada de Conkal con solo 6 casas, casa club y alberca. 150 m² de construcción con 3 recámaras (una como family room), 4 baños y cuarto de servicio, en terrenos de 225 y 252 m², con entrega en primavera de 2027."
-precios_actualizados: "23 de diciembre de 2026"
+precios_actualizados: "28 de diciembre de 2026"
 apartado: "Aparta con $20,000 MXN por 7 días naturales, reembolsables dentro de ese plazo."
 enganche: "20% a la firma de la promesa de compraventa y el resto a la escrituración."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
