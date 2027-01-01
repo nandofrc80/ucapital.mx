@@ -21,7 +21,7 @@ promociones:
     en: "Move-in ready apartments with 0% down payment, fully furnished: two 12,000 BTU air conditioners, 2 fans, electric water heater, electric cooktop and microwave, 14 cu ft refrigerator, double bed, 2 nightstands, two 50\" TVs and TV stand, bathroom mirrors and fixed shower glass, and curtains in the living-dining room and primary bedroom."
     hasta: "2026-12-31"
 apartado: "Aparta con $10,000 MXN (puedes solicitar la devolución en un plazo máximo de 7 días)."
-enganche: "10% del valor del departamento (este mes, 0% en las torres de entrega inmediata)."
+enganche: "10% del valor del departamento."
 financiamiento: "Crédito bancario o recursos propios. Te asesoramos sin costo con las opciones y requisitos."
 portada: /fotos/aquince/fachada-dia.jpg
 fotos:
@@ -62,7 +62,7 @@ modelos:
 "en":
   "entrega": "Immediate to April 2027"
   "apartado": "Reserve with $10,000 MXN (refundable if requested within 7 days)."
-  "enganche": "10% of the apartment's price (0% this month in the move-in-ready towers)."
+  "enganche": "10% of the apartment's price."
   "financiamiento": "Bank mortgage or your own funds. We'll walk you through the options and requirements at no cost."
   "resumen": "Three towers with 45 apartments in Dzityá and a rooftop with two pools, grill zone and social terrace. 1-bedroom units, move-in ready or delivering April 2027."
   "amenidades":

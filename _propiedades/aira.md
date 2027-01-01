@@ -60,7 +60,7 @@ modelos:
     precio_max: 1373643
     entrega: "Inmediata"
     disponibles: 4
-    descripcion: "Lotes de 279.94 a 323.21 m² con frente de 11.20 m, en la etapa con caseta de acceso, barda perimetral, calles de concreto hidráulico, banquetas, alumbrado y servicios subterráneos de luz, agua, voz y datos. Precio de contado a $4,250 por m²; a 12 meses, desde $1,256,931 con la promoción de diciembre."
+    descripcion: "Lotes de 279.94 a 323.21 m² con frente de 11.20 m, en la etapa con caseta de acceso, barda perimetral, calles de concreto hidráulico, banquetas, alumbrado y servicios subterráneos de luz, agua, voz y datos. Precio de contado a $4,250 por m²; también hay planes a 12, 18 y 24 meses."
     fotos:
       - "/fotos/aira/acceso.jpg"
       - "/fotos/aira/aerea.jpg"
@@ -73,7 +73,7 @@ modelos:
     precio_max: 1338283
     entrega: "Inmediata"
     disponibles: 34
-    descripcion: "Lotes de 252.90 a 314.89 m²; la mayoría de 11 × 25 m (275 m²). Precio de contado a $4,250 por m²; a 12 meses, desde $1,135,521 con la promoción de diciembre. Listos para escriturar; la casa club y los servicios de esa zona se entregan a más tardar en julio de 2027."
+    descripcion: "Lotes de 252.90 a 314.89 m²; la mayoría de 11 × 25 m (275 m²). Precio de contado a $4,250 por m²; también hay planes a 12, 18 y 24 meses. Listos para escriturar; la casa club y los servicios de esa zona se entregan a más tardar en julio de 2027."
     fotos:
       - "/fotos/aira/canchas-aerea.jpg"
       - "/fotos/aira/alberca.jpg"
@@ -101,10 +101,10 @@ modelos:
   "modelos":
   - "niveles": "11.20 m frontage"
     "entrega": "Immediate"
-    "descripcion": "Lots from 279.94 to 323.21 m² with 11.20 m frontage, in the phase with gated entry, perimeter wall, concrete streets, sidewalks, street lighting and underground power, water, phone and data lines. Cash price $4,250 per m²; over 12 months, from $1,256,931 with the December offer."
+    "descripcion": "Lots from 279.94 to 323.21 m² with 11.20 m frontage, in the phase with gated entry, perimeter wall, concrete streets, sidewalks, street lighting and underground power, water, phone and data lines. Cash price $4,250 per m²; 12-, 18- and 24-month plans are also available."
   - "niveles": "11 to 15.47 m frontage"
     "entrega": "Immediate"
-    "descripcion": "Lots from 252.90 to 314.89 m²; most are 11 × 25 m (275 m²). Cash price $4,250 per m²; over 12 months, from $1,135,521 with the December offer. Ready to deed; the clubhouse and the services in that area will be delivered by July 2027 at the latest."
+    "descripcion": "Lots from 252.90 to 314.89 m²; most are 11 × 25 m (275 m²). Cash price $4,250 per m²; 12-, 18- and 24-month plans are also available. Ready to deed; the clubhouse and the services in that area will be delivered by July 2027 at the latest."
   "descripcion": |-
     Aira is a gated community of 99 residential lots in Cholul, north Mérida, designed around nature: tree-lined walkways, green areas and amenities in the middle of the development. It's a few minutes from top hospitals, universities and shopping thanks to the new road linking the Chicxulub highway with Cabo Norte — under 10 km to Plaza La Isla and Hospital Faro del Mayab — and about 30 km from the Yucatán coast.
 
